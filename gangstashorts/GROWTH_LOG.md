@@ -10,3 +10,4 @@
 | Date (UTC) | YouTube subs | YouTube views (28 d) | TikTok followers | TikTok likes | TikTok videos | Facebook | Notes |
 |---|---|---|---|---|---|---|---|
 | 2026-11-28 03:55 | 164 | 8 (2 engaged) | 390 | 1.9K | 110 | n/a (no analytics access) | Baseline before the first gangstashorts myth posts |
+| 2026-11-28 04:35 | 164 | 8 (2 engaged) | 390 | 1.9K | 110 | 0 new subs | On-demand "growth" check; first scheduled post goes live tonight |

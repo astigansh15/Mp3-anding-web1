@@ -74,3 +74,6 @@
 
 ## 2026-11-28 — Standing posting approval
 - "post all according to the schedule dont ask me pls": publish every finished video at its slot on all 3 platforms without asking; report after.
+
+## 2026-11-28 — Video length 61–70 s ("yes 61")
+- New videos run 61–70 s (script ~160–175 words) so they qualify for TikTok Creator Rewards (videos must be over 1 minute). Existing videos unchanged.
