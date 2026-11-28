@@ -83,3 +83,4 @@
 
 ## 2026-11-28 — Always use the user's time (PHT)
 - All times shown to the user in Philippine time (UTC+8). Slots: 1:00 AM and 8:00 AM PHT.
+- Update: times follow the iPhone's current time zone (default PHT); hub schedule auto-converts to the phone's zone.

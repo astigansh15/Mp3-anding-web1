@@ -151,6 +151,19 @@ def channel_kit():
 </div>'''
 
 
+def schedule_block():
+    sp = os.path.join(ROOT, 'schedule.json')
+    if not os.path.exists(sp):
+        return ''
+    data = json.dumps(json.load(open(sp))).replace('<', '\\u003c')
+    return f'''<div class="vid" id="sched"><h2>Posting schedule</h2>
+<div class="muted" style="margin-bottom:10px">Shown in <b>your phone's current time zone</b> (<span id="tzname"></span>). It updates automatically if you travel.</div>
+<div id="schedrows"></div></div>
+<script>(function(){{const d={data};const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;document.getElementById('tzname').textContent=tz;
+const now=Date.now();const f=new Intl.DateTimeFormat(undefined,{{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}});
+document.getElementById('schedrows').innerHTML=d.map(x=>{{const t=new Date(x.utc);const done=t.getTime()<now;return '<div style="display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid rgba(127,127,127,.25)"><span>'+(done?'✅ ':'🕒 ')+x.title.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span><b style="white-space:nowrap">'+f.format(t)+'</b></div>';}}).join('');}})();</script>'''
+
+
 latest, earlier = VIDS[0], VIDS[1:]
 body = f'''<title>gangstashorts Download Hub</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -166,6 +179,7 @@ body = f'''<title>gangstashorts Download Hub</title>
   {HUB_NOTE}
   <div class="expiry">Links on this page do not expire. They stay private to you until you share or delete the page.<br>{esc(latest['speko_expiry'])}</div>
 </header>
+{schedule_block()}
 {video_block(latest, 0)}
 {channel_kit()}
 <h2>Earlier videos</h2>

@@ -137,3 +137,4 @@ Done: #1 first rap record, #10 Eminem saved Rihanna. Remaining: #2 Kool Herc inv
 
 ## User's time zone
 - The user is in the **Philippines (PHT, UTC+8)**. Always state times in PHT first (e.g. "8:00 AM PHT"); add ET only when it helps explain why a slot was chosen (audience is mostly US). Posting slots 12 pm ET / 7 pm ET = **1:00 AM / 8:00 AM PHT** next day.
+- Update: times follow the **time zone the user's iPhone is currently set to** (default PHT). If the user mentions travel, or a screenshot's clock shows a different zone, switch to it. The hub's "Posting schedule" (from schedule.json) is shown automatically in the phone's own time zone; keep schedule.json updated with every new post.
