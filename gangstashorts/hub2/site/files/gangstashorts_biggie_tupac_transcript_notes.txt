@@ -1,0 +1,67 @@
+GANGSTASHORTS — MYTH BUSTED: TUPAC & BIGGIE WERE FRIENDS FIRST — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat', soft New York tour-guide delivery
+Edit: pauses trimmed to 0.5 s, no tempo change. Narration 55.2 s; video 55.6 s + 0.3 s cover frame = 55.9 s.
+Music: original boom-bap instrumental (ElevenLabs Music), mixed to the gangstashorts audio standard (-14 LUFS, beat 15-19 dB under the voice).
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio. SRT times include the 0.3 s cover frame.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Gangster Shorts' -> gangstashorts
+  'hip hop legend stories' -> Hip Hop legends' stories!
+  'Runnin'' shown in quotes as the song title
+
+HOOK STYLE (random this time): "Few people know this: ..."
+
+SLIDE TIMING (seconds, before the cover frame):
+  01_hook                   0.00 –   6.40   BEFORE THE BEEF
+  02_los_angeles            6.40 –  17.40   LOS ANGELES
+  03_stay_with_puff        17.40 –  28.75   THE ADVICE
+  04_the_garden            28.75 –  38.75   SIDE BY SIDE
+  05_manhattan_1994        38.75 –  47.40   NOVEMBER 1994
+  06_the_split             47.40 –  51.25   THE SPLIT
+  07_stay_tuned            51.25 –  55.60   STAY TUNED
+
+SUBTITLE LINES:
+    0.05 →   1.55  Few people know this:
+    1.55 →   2.97  before the most famous
+    2.95 →   4.27  beef in hip hop,
+    4.25 →   5.37  Tupac and Biggie were
+    5.35 →   6.45  friends.
+    6.45 →   7.47  Los Angeles,
+    7.45 →   8.75  1993.
+    9.05 →  10.27  A young Brooklyn rapper
+   10.25 →  11.97  named Biggie Smalls meets
+   11.95 →  12.77  Tupac,
+   12.75 →  14.07  who keeps playing Biggie's
+   14.05 →  15.77  debut single and hands
+   15.75 →  16.37  him a bottle of
+   16.35 →  17.25  Hennessy.
+   17.45 →  19.07  When Biggie visited LA,
+   19.05 →  20.47  he reportedly crashed at
+   20.45 →  21.77  Tupac's house.
+   21.75 →  22.87  He even asked Tupac
+   22.85 →  24.07  to be his manager.
+   24.05 →  25.87  Tupac said no: stay
+   25.85 →  26.97  with Puff,
+   26.95 →  27.57  he'll make you a
+   27.55 →  28.45  star.
+   28.83 →  29.75  That October,
+   29.73 →  31.53  at Madison Square Garden,
+   31.53 →  32.65  Big Daddy Kane brings
+   32.63 →  33.95  them both on stage,
+   33.93 →  35.35  and they freestyle side
+   35.33 →  36.23  by side.
+   36.53 →  37.85  They also recorded "Runnin'"
+   37.83 →  38.73  together.
+   38.81 →  39.51  Then,
+   39.51 →  41.43  in November 1994,
+   41.41 →  42.63  Tupac is shot in
+   42.61 →  43.23  the lobby of a
+   43.21 →  44.73  Manhattan studio,
+   44.71 →  45.83  and comes to believe
+   45.81 →  47.53  Biggie's camp was involved.
+   47.51 →  49.23  Biggie always denied it.
+   49.21 →  51.21  The friendship never recovered.
+   51.33 →  52.95  Stay tuned to gangstashorts
+   52.93 →  53.95  for more Hip Hop
+   53.93 →  55.33  legends' stories!

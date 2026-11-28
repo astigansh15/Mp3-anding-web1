@@ -106,6 +106,58 @@
     "game-show scoreboard callback",
     "spinning 45 outro"
    ]
+  },
+  {
+   "topic": "Myth: Tupac and Biggie were always enemies",
+   "date": "2026-11-28",
+   "hook_style": "Few people know this:",
+   "hook": "Few people know this: before the most famous beef in hip hop, Tupac and Biggie were friends.",
+   "theme": "gold/red/black",
+   "music": "original boom-bap, nostalgic turning somber",
+   "settings": [
+    "Brooklyn brownstone stoop at dusk",
+    "LA backyard pool at sunset with boombox",
+    "LA living room at night with city window",
+    "Madison Square Garden concert stage 1993",
+    "Manhattan night street with police lights (non-graphic)",
+    "split-screen back to back with a crack",
+    "two mic stands under spotlights outro"
+   ]
+  },
+  {
+   "topic": "Myth: the B-word in 99 Problems is a woman",
+   "date": "2026-11-28",
+   "hook_style": "You've been hearing this hook wrong.",
+   "hook": "You've been hearing this hook wrong. In \"99 Problems,\" most fans think the B-word means a woman. Jay-Z says it doesn't.",
+   "theme": "gold/red/black",
+   "music": "original boom-bap with rock guitar stab, cool/tense then triumphant",
+   "settings": [
+    "karaoke bar",
+    "brick-wall comedy club",
+    "amp-stack rehearsal room",
+    "New Jersey highway shoulder at night with K-9",
+    "lecture-hall talk stage",
+    "press-room step-and-repeat wall with flashes",
+    "night highway exit sign outro"
+   ]
+  },
+  {
+   "topic": "Myth: Dr. Dre discovered Eminem at the Rap Olympics",
+   "date": "2026-11-28",
+   "hook_style": "The real story starts with a loss.",
+   "hook": "The real story starts with a loss. Fans say Dr. Dre discovered Eminem at the Rap Olympics. He didn't.",
+   "theme": "gold/pink/purple",
+   "music": "synthesized boom-bap (beatmaker.py), triumphant",
+   "settings": [
+    "city bus interior debate",
+    "Rap Olympics battle stage",
+    "venue stage door at night",
+    "label mailroom with demo-tape shelves",
+    "garage home studio with string lights",
+    "label signing table + platinum plaque",
+    "city bus callback",
+    "cassette tape outro"
+   ]
   }
  ]
 }

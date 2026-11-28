@@ -2,9 +2,16 @@
 import os, json, html, re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE = os.path.join(ROOT, 'site')
+SITE = os.path.join(ROOT, os.environ.get('HUB_SITE', 'site'))
 F = os.path.join(SITE, 'files')
 VIDS = json.load(open(os.path.join(ROOT, 'videos.json')))
+if os.environ.get('HUB_PREFIXES'):
+    _keep = os.environ['HUB_PREFIXES'].split(',')
+    VIDS = [v for v in VIDS if v['prefix'] in _keep]
+elif os.environ.get('HUB_EXCLUDE'):
+    _drop = os.environ['HUB_EXCLUDE'].split(',')
+    VIDS = [v for v in VIDS if v['prefix'] not in _drop]
+HUB_NOTE = os.environ.get('HUB_NOTE', '')
 old = open(os.path.join(ROOT, 'tupac-death/site/index.html')).read()
 STYLE = old[old.index('<style>'):old.index('</style>') + 8]
 STYLE = STYLE.replace('</style>', '''
@@ -154,6 +161,7 @@ body = f'''<title>gangstashorts Download Hub</title>
   <div class="eyebrow">gangstashorts · latest video · {esc(latest['date'])}</div>
   <h1>{latest['headline']}</h1>
   <div class="meta">{esc(latest['meta'])}</div>
+  {HUB_NOTE}
   <div class="expiry">Links on this page do not expire. They stay private to you until you share or delete the page.<br>{esc(latest['speko_expiry'])}</div>
 </header>
 {video_block(latest, 0)}
