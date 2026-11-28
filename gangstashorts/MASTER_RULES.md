@@ -128,3 +128,9 @@ Done: #1 first rap record, #10 Eminem saved Rihanna. Remaining: #2 Kool Herc inv
 
 ## Standing posting approval (2026-11-28)
 - The user said: "post all according to the schedule dont ask me pls". Every finished video is published straight to TikTok, YouTube Shorts and Facebook Reels at its scheduled slot with no confirmation question. Only report afterwards (post check + growth report).
+
+## Growth automation (user: "automate 1-4", 2026-11-28)
+1. **Follow call-to-action:** every caption (Facebook, TikTok, YouTube) ends with a follow line, e.g. "Follow for a new hip hop myth busted every day 🎤". Vary the wording each video.
+2. **Daily posting:** handled by the posting slots + standing approval (no gaps).
+3. **Story / group sharing:** not possible through the posting tools (Facebook does not let apps post to Stories or Groups). The user does this by hand when they can; reminded in growth reports only occasionally.
+4. **Comment replies (YouTube, standing approval):** at each post check, read new YouTube comments (vidiq_video_comments, order=time) on the newest videos and reply to the ones the channel hasn't answered: short (1-2 sentences), friendly, in the gangstashorts voice, facts only from that video's sources, ask a follow-up question when natural. Never argue, never reply to spam, hate or self-promo, never reply twice to a thread, at most 10 replies per check, never after an uncertain result. TikTok and Facebook replies aren't possible through the tools; mention notable comments there in the report instead.

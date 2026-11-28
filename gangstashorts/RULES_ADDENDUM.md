@@ -77,3 +77,6 @@
 
 ## 2026-11-28 — Video length 61–70 s ("yes 61")
 - New videos run 61–70 s (script ~160–175 words) so they qualify for TikTok Creator Rewards (videos must be over 1 minute). Existing videos unchanged.
+
+## 2026-11-28 — Growth automation ("automate 1-4")
+- Follow CTA in every caption; daily posting already automatic; Story/group sharing not automatable (manual); auto-reply to YouTube comments at each post check under standing approval (short, friendly, factual, max 10/check, no spam/hate/arguments).
