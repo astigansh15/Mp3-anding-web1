@@ -80,3 +80,6 @@
 
 ## 2026-11-28 — Growth automation ("automate 1-4")
 - Follow CTA in every caption; daily posting already automatic; Story/group sharing not automatable (manual); auto-reply to YouTube comments at each post check under standing approval (short, friendly, factual, max 10/check, no spam/hate/arguments).
+
+## 2026-11-28 — Always use the user's time (PHT)
+- All times shown to the user in Philippine time (UTC+8). Slots: 1:00 AM and 8:00 AM PHT.
