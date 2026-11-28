@@ -1,0 +1,223 @@
+GANGSTASHORTS — TUPAC DEATH — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat' (female, warm)
+Edit: pauses over 0.38 s shortened, then tempo x1.07 (pitch kept). Final narration = 58.22 s; video = 59.00 s.
+Transcription: Speko audio.transcribe (word timestamps), remapped onto the edited audio.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Gangster Shorts' -> gangstashorts
+  'Dwayne' -> Duane
+  'Keffe' (D dropped) -> Keffe D
+  'the book' -> a book (script wording)
+  'hip-hop legend stories' -> Hip Hop legends' stories!
+  '30' -> thirty
+
+SLIDE TIMING (seconds):
+  01_hook                  0.00 –   9.32   DID YOU KNOW?
+  02_fight_night           9.32 –  19.62   FIGHT NIGHT
+  03_caught_on_camera     19.62 –  26.75   CAUGHT ON CAMERA
+  04_red_light            26.75 –  36.90   THE RED LIGHT
+  05_six_days             36.90 –  42.70   SIX DAYS
+  06_cold_case            42.70 –  49.80   COLD CASE
+  07_the_verdict          49.80 –  54.35   THE VERDICT
+  08_stay_tuned           54.35 –  59.00   STAY TUNED
+
+SUBTITLE LINES (start → end):
+  00:00.000 → 00:00.724  Did you know?
+  00:00.903 → 00:02.419  It took nearly thirty
+  00:02.399 → 00:03.166  years,
+  00:03.146 → 00:04.101  a memoir,
+  00:04.081 → 00:05.970  and TV interviews before
+  00:05.950 → 00:07.372  anyone was convicted of
+  00:07.352 → 00:09.247  killing Tupac Shakur.
+  00:09.296 → 00:10.437  September 7th,
+  00:10.417 → 00:12.032  1996.
+  00:12.193 → 00:13.708  Tupac is ringside at
+  00:13.688 → 00:14.923  the MGM Grand in
+  00:14.903 → 00:16.419  Las Vegas as Mike
+  00:16.399 → 00:18.007  Tyson knocks out Bruce
+  00:17.987 → 00:19.602  Seldon in round one.
+  00:19.744 → 00:20.606  Leaving the fight,
+  00:20.586 → 00:21.634  Tupac and his Death
+  00:21.614 → 00:22.662  Row crew are caught
+  00:22.642 → 00:23.970  on camera attacking a
+  00:23.950 → 00:25.559  man named Orlando Anderson
+  00:25.539 → 00:26.500  in the lobby.
+  00:26.847 → 00:27.521  Hours later,
+  00:27.501 → 00:28.549  Tupac rides in a
+  00:28.529 → 00:30.045  black BMW driven by
+  00:30.025 → 00:30.986  Suge Knight.
+  00:31.352 → 00:32.213  At a red light,
+  00:32.193 → 00:33.334  a white Cadillac pulls
+  00:33.314 → 00:34.269  alongside,
+  00:34.249 → 00:35.490  and shots ring out.
+  00:35.632 → 00:36.873  Suge survives.
+  00:37.034 → 00:38.176  Tupac fights for six
+  00:38.156 → 00:38.830  days,
+  00:38.810 → 00:39.764  and passes away on
+  00:39.744 → 00:41.172  September 13th.
+  00:41.296 → 00:42.724  He was just 25.
+  00:42.754 → 00:43.615  For decades,
+  00:43.595 → 00:45.116  the case went cold.
+  00:45.184 → 00:46.419  Then Duane Keffe D
+  00:46.399 → 00:47.727  Davis bragged about that
+  00:47.707 → 00:49.035  night in interviews and
+  00:49.015 → 00:49.789  a book.
+  00:49.857 → 00:51.185  In 2026,
+  00:51.165 → 00:52.120  a jury found him
+  00:52.100 → 00:52.967  guilty.
+  00:53.071 → 00:54.313  He says he'll appeal.
+  00:54.473 → 00:55.989  Stay tuned to gangstashorts
+  00:55.969 → 00:57.017  for more Hip Hop
+  00:56.997 → 00:58.238  legends' stories!
+
+WORD TIMESTAMPS (start–end):
+   0.000– 0.187  Did
+   0.187– 0.280  you
+   0.280– 0.374  know?
+   0.953– 1.047  It
+   1.047– 1.421  took
+   1.421– 1.888  nearly
+   1.888– 2.449  thirty
+   2.449– 3.103  years,
+   3.196– 3.290  a
+   3.290– 4.037  memoir,
+   4.131– 4.318  and
+   4.318– 4.785  TV
+   4.785– 5.533  interviews
+   5.533– 6.000  before
+   6.000– 6.467  anyone
+   6.467– 6.654  was
+   6.654– 7.215  convicted
+   7.308– 7.402  of
+   7.402– 7.869  killing
+   7.869– 8.430  Tupac
+   8.430– 8.897  Shakur.
+   9.346– 9.813  September
+   9.813–10.374  7th,
+  10.467–11.682  1996.
+  12.243–12.710  Tupac
+  12.804–12.991  is
+  12.991–13.645  ringside
+  13.645–13.738  at
+  13.738–13.925  the
+  13.925–14.393  MGM
+  14.393–14.860  Grand
+  14.860–14.953  in
+  14.953–15.234  Las
+  15.234–15.701  Vegas
+  16.168–16.262  as
+  16.262–16.449  Mike
+  16.449–17.009  Tyson
+  17.009–17.477  knocks
+  17.477–17.757  out
+  17.757–18.037  Bruce
+  18.037–18.598  Seldon
+  18.598–18.785  in
+  18.785–19.065  round
+  19.065–19.252  one.
+  19.794–20.075  Leaving
+  20.075–20.168  the
+  20.168–20.636  fight,
+  20.636–21.103  Tupac
+  21.103–21.196  and
+  21.196–21.383  his
+  21.383–21.664  Death
+  21.664–21.757  Row
+  21.757–22.224  crew
+  22.224–22.411  are
+  22.411–22.692  caught
+  22.692–22.879  on
+  22.879–23.346  camera
+  23.346–23.907  attacking
+  23.907–24.000  a
+  24.000–24.187  man
+  24.187–24.467  named
+  24.467–25.028  Orlando
+  25.028–25.589  Anderson
+  25.589–25.776  in
+  25.776–25.776  the
+  25.776–26.150  lobby.
+  26.897–27.178  Hours
+  27.178–27.551  later,
+  27.551–28.112  Tupac
+  28.112–28.393  rides
+  28.393–28.486  in
+  28.486–28.579  a
+  28.579–28.953  black
+  28.953–29.607  BMW
+  29.701–29.981  driven
+  29.981–30.075  by
+  30.075–30.355  Suge
+  30.355–30.636  Knight.
+  31.402–31.402  At
+  31.402–31.495  a
+  31.495–31.682  red
+  31.682–32.150  light,
+  32.243–32.336  a
+  32.336–32.523  white
+  32.523–33.084  Cadillac
+  33.084–33.364  pulls
+  33.364–34.112  alongside,
+  34.299–34.486  and
+  34.486–34.766  shots
+  34.766–34.953  ring
+  34.953–35.140  out.
+  35.682–35.963  Suge
+  35.963–36.523  survives.
+  37.084–37.458  Tupac
+  37.458–37.738  fights
+  37.738–37.832  for
+  37.832–38.206  six
+  38.206–38.673  days,
+  38.860–38.953  and
+  38.953–39.327  passes
+  39.327–39.701  away
+  39.701–39.794  on
+  39.794–40.355  September
+  40.355–40.822  13th.
+  41.346–41.346  He
+  41.346–41.533  was
+  41.533–41.720  just
+  41.720–42.374  25.
+  42.804–42.897  For
+  42.897–43.551  decades,
+  43.645–43.738  the
+  43.738–44.206  case
+  44.206–44.393  went
+  44.393–44.766  cold.
+  45.234–45.607  Then
+  45.701–46.075  Duane
+  46.075–46.262  Keffe
+  46.262–46.449  D
+  46.449–47.009  Davis
+  47.009–47.383  bragged
+  47.383–47.664  about
+  47.664–47.757  that
+  47.757–48.131  night
+  48.131–48.318  in
+  48.318–48.879  interviews
+  48.879–49.065  and
+  49.065–49.159  a
+  49.159–49.439  book.
+  49.907–50.000  In
+  50.000–51.028  2026,
+  51.215–51.308  a
+  51.308–51.682  jury
+  51.682–51.963  found
+  51.963–52.150  him
+  52.150–52.617  guilty.
+  53.121–53.215  He
+  53.215–53.495  says
+  53.495–53.589  he'll
+  53.589–53.963  appeal.
+  54.523–54.710  Stay
+  54.710–55.084  tuned
+  55.084–55.178  to
+  55.178–56.019  gangstashorts
+  56.019–56.206  for
+  56.206–56.486  more
+  56.486–56.766  Hip
+  56.766–57.047  Hop
+  57.047–57.327  legends'
+  57.327–57.888  stories!

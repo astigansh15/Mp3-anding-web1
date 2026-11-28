@@ -1,0 +1,71 @@
+GANGSTASHORTS — MISSY ELLIOTT: "THE RAIN" TO VENUS — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat', steered to a soft tour-guide delivery with a New York accent
+Edit: pauses trimmed to 0.4 s, tempo x1.04. Narration 57.92 s; video 58.6 s + 0.3 s cover frame = 58.9 s.
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio. Subtitle times in the SRT include the 0.3 s cover frame.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Gangsta Shorts' -> gangstashorts
+  'hip-hop' -> hip hop
+  'hip-hop legend stories' -> Hip Hop legends' stories!
+
+HOOK STYLE (random this time): "Picture this: ..."
+
+SLIDE TIMING (seconds, before the cover frame):
+  01_hook                 0.00 –   9.80   PICTURE THIS
+  02_supa_dupa_fly        9.80 –  15.50   1997
+  03_the_rain            15.50 –  24.70   "THE RAIN"
+  04_number_one          24.70 –  29.10   NUMBER ONE
+  05_hall_of_fame        29.10 –  37.50   HALL OF FAME
+  06_the_dish            37.50 –  46.50   NASA
+  07_venus               46.50 –  53.80   14 MINUTES
+  08_stay_tuned          53.80 –  58.60   STAY TUNED
+
+SUBTITLE LINES:
+    0.05 →   1.46  Picture this: a hip
+    1.44 →   4.20  hop song racing 158
+    4.18 →   6.12  million miles through space,
+    6.20 →   6.80  all the way to
+    6.78 →   7.74  Venus.
+    7.72 →   8.70  The artist?
+    8.68 →   9.85  Missy Elliott.
+    9.85 →  11.80  It starts in 1997,
+   11.78 →  12.76  when Missy drops her
+   12.74 →  13.82  debut album,
+   13.80 →  15.54  Supa Dupa Fly.
+   15.55 →  16.43  For her first solo
+   16.41 →  17.01  video,
+   16.99 →  18.64  "The Rain," director Hype
+   18.62 →  19.61  Williams puts her in
+   19.59 →  20.28  a giant,
+   20.26 →  21.80  puffed-up black suit,
+   21.78 →  22.37  one of the most
+   22.35 →  23.62  famous looks in music
+   23.60 →  24.77  video history.
+   24.76 →  26.22  Rolling Stone later ranked
+   26.20 →  27.18  it the number one
+   27.16 →  28.33  rap video of all
+   28.31 →  29.20  time.
+   29.18 →  30.36  In 2023,
+   30.34 →  31.70  Queen Latifah inducted
+   31.68 →  32.47  her into the Rock
+   32.45 →  33.24  and Roll Hall of
+   33.22 →  34.00  Fame,
+   33.99 →  35.35  making Missy the first
+   35.34 →  36.70  female rapper ever to
+   36.68 →  37.56  get in.
+   37.57 →  37.97  Then,
+   37.95 →  39.03  on July 12th,
+   39.01 →  40.37  2024,
+   40.35 →  41.91  NASA beamed "The Rain"
+   41.89 →  43.07  from a giant dish
+   43.05 →  45.28  in California toward Venus,
+   45.26 →  46.62  her favorite planet.
+   46.60 →  47.59  It was the first
+   47.57 →  48.84  hip hop song ever
+   48.82 →  50.75  sent into deep space,
+   50.74 →  51.82  and it reached Venus
+   51.80 →  53.83  in about 14 minutes.
+   53.87 →  55.72  Stay tuned to gangstashorts
+   55.70 →  56.81  for more Hip Hop
+   56.79 →  58.02  legends' stories!

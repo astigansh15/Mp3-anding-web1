@@ -1,0 +1,214 @@
+GANGSTASHORTS — EMINEM / RIHANNA / JAY-Z RUMOR — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat'
+Edit: none. Natural pace, 55.33 s, loudness normalized. Video = 56.00 s.
+Transcription: Speko audio.transcribe with word timestamps.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Gangsta Shorts' -> gangstashorts
+  '3:00' -> three
+  'hip-hop legend stories' -> Hip Hop legends' stories!
+  Names checked: Eminem, Rihanna, Jay-Z, Def Jam, L.A. Reid, Pon de Replay, Barbados
+
+SLIDE TIMING (seconds):
+  01_hook                  0.00 –   9.20   DID YOU KNOW?
+  02_the_audition          9.20 –  17.75   THE AUDITION
+  03_three_am_deal        17.75 –  24.80   THE 3 A.M. DEAL
+  04_pon_de_replay        24.80 –  28.30   PON DE REPLAY
+  05_studio_2010          28.30 –  35.20   LOVE THE WAY YOU LIE
+  06_the_monster          35.20 –  39.75   THE MONSTER
+  07_fan_theory           39.75 –  45.00   THE FAN THEORY
+  08_fact_check           45.00 –  51.30   FACT CHECK
+  09_stay_tuned           51.30 –  56.00   STAY TUNED
+
+SUBTITLE LINES:
+  00:00.000 → 00:00.870  Did you know?
+  00:00.850 → 00:02.370  The viral story that
+  00:02.350 → 00:04.270  Eminem saved Rihanna from
+  00:04.250 → 00:06.170  Jay-Z has no proof
+  00:06.150 → 00:07.550  behind it at all.
+  00:07.650 → 00:09.270  Here's what really happened.
+  00:09.250 → 00:10.470  In 2005,
+  00:10.450 → 00:11.770  a teenage Rihanna from
+  00:11.750 → 00:13.270  Barbados auditioned at
+  00:13.250 → 00:13.870  Def Jam in New
+  00:13.850 → 00:15.270  York for Jay-Z,
+  00:15.250 → 00:16.670  the label's new president,
+  00:16.650 → 00:17.170  and L.A.
+  00:17.150 → 00:17.870  Reid.
+  00:17.850 → 00:19.670  Both Rihanna and Jay-Z
+  00:19.650 → 00:20.870  later said she didn't
+  00:20.850 → 00:21.970  leave the office until
+  00:21.950 → 00:23.470  her contract was signed,
+  00:23.450 → 00:24.070  at three in the
+  00:24.050 → 00:24.850  morning.
+  00:24.950 → 00:25.670  That year,
+  00:25.650 → 00:27.070  Pon de Replay made
+  00:27.050 → 00:28.050  her a star.
+  00:28.650 → 00:29.770  In 2010,
+  00:29.750 → 00:30.970  Eminem brought Rihanna
+  00:30.950 → 00:32.070  onto Love the Way
+  00:32.050 → 00:33.470  You Lie, which spent
+  00:33.450 → 00:34.570  seven weeks at number
+  00:34.550 → 00:35.350  one.
+  00:35.350 → 00:36.570  In 2013,
+  00:36.550 → 00:37.870  they reunited for The
+  00:37.850 → 00:39.270  Monster, another number
+  00:39.250 → 00:39.870  one.
+  00:39.850 → 00:40.870  Years later,
+  00:40.850 → 00:42.170  fans online claimed The
+  00:42.150 → 00:43.670  Monster hid a secret
+  00:43.650 → 00:45.070  rescue message.
+  00:45.050 → 00:46.170  But there's no record
+  00:46.150 → 00:47.570  of Eminem or Rihanna
+  00:47.550 → 00:48.850  ever saying that.
+  00:48.850 → 00:50.170  It's a fan theory,
+  00:50.150 → 00:51.350  not history.
+  00:51.550 → 00:53.070  Stay tuned to gangstashorts
+  00:53.050 → 00:54.170  for more Hip Hop
+  00:54.150 → 00:55.450  legends' stories!
+
+WORD TIMESTAMPS:
+   0.000– 0.200  Did
+   0.200– 0.300  you
+   0.300– 0.800  know?
+   0.900– 1.000  The
+   1.000– 1.400  viral
+   1.400– 2.000  story
+   2.000– 2.300  that
+   2.400– 3.100  Eminem
+   3.100– 3.600  saved
+   3.600– 4.100  Rihanna
+   4.100– 4.300  from
+   4.300– 5.000  Jay-Z
+   5.100– 5.400  has
+   5.400– 5.800  no
+   5.800– 6.200  proof
+   6.200– 6.600  behind
+   6.600– 6.700  it
+   6.700– 6.800  at
+   6.800– 7.200  all.
+   7.700– 8.000  Here's
+   8.000– 8.200  what
+   8.200– 8.500  really
+   8.500– 9.000  happened.
+   9.300– 9.400  In
+   9.400–10.400  2005,
+  10.500–10.600  a
+  10.600–11.100  teenage
+  11.100–11.600  Rihanna
+  11.600–11.800  from
+  11.800–12.500  Barbados
+  12.600–13.100  auditioned
+  13.100–13.300  at
+  13.300–13.500  Def
+  13.500–13.800  Jam
+  13.800–13.800  in
+  13.800–13.900  New
+  13.900–14.300  York
+  14.300–14.500  for
+  14.500–15.100  Jay-Z,
+  15.300–15.400  the
+  15.400–15.800  label's
+  15.800–15.900  new
+  15.900–16.600  president,
+  16.700–17.000  and
+  17.000–17.200  L.A.
+  17.200–17.600  Reid.
+  17.900–18.200  Both
+  18.200–18.700  Rihanna
+  18.700–19.100  and
+  19.100–19.600  Jay-Z
+  19.700–20.000  later
+  20.000–20.300  said
+  20.300–20.500  she
+  20.500–20.900  didn't
+  20.900–21.100  leave
+  21.100–21.300  the
+  21.300–21.700  office
+  21.700–22.000  until
+  22.000–22.200  her
+  22.200–22.700  contract
+  22.700–22.800  was
+  22.800–23.300  signed,
+  23.500–23.700  at
+  23.700–23.900  three
+  23.900–24.000  in
+  24.000–24.100  the
+  24.100–24.500  morning.
+  25.000–25.300  That
+  25.300–25.600  year,
+  25.700–26.000  Pon
+  26.000–26.100  de
+  26.100–26.700  Replay
+  26.800–27.100  made
+  27.100–27.200  her
+  27.200–27.300  a
+  27.300–27.700  star.
+  28.700–28.900  In
+  28.900–29.600  2010,
+  29.800–30.300  Eminem
+  30.300–30.600  brought
+  30.600–31.000  Rihanna
+  31.000–31.500  onto
+  31.600–31.800  Love
+  31.800–32.000  the
+  32.000–32.100  Way
+  32.100–32.300  You
+  32.300–32.700  Lie,
+  33.000–33.200  which
+  33.200–33.500  spent
+  33.500–33.900  seven
+  33.900–34.300  weeks
+  34.300–34.400  at
+  34.400–34.600  number
+  34.600–35.000  one.
+  35.400–35.500  In
+  35.500–36.300  2013,
+  36.600–36.800  they
+  36.800–37.400  reunited
+  37.400–37.800  for
+  37.800–37.900  The
+  37.900–38.500  Monster,
+  38.700–39.000  another
+  39.000–39.300  number
+  39.300–39.600  one.
+  39.900–40.400  Years
+  40.400–40.800  later,
+  40.900–41.300  fans
+  41.300–41.700  online
+  41.700–42.100  claimed
+  42.100–42.200  The
+  42.200–42.800  Monster
+  42.800–43.000  hid
+  43.000–43.100  a
+  43.100–43.700  secret
+  43.700–44.200  rescue
+  44.200–44.800  message.
+  45.100–45.500  But
+  45.500–45.700  there's
+  45.700–45.900  no
+  45.900–46.200  record
+  46.200–46.400  of
+  46.400–46.900  Eminem
+  46.900–47.100  or
+  47.100–47.600  Rihanna
+  47.600–47.900  ever
+  47.900–48.200  saying
+  48.200–48.500  that.
+  48.900–49.100  It's
+  49.100–49.200  a
+  49.200–49.400  fan
+  49.400–49.900  theory,
+  50.200–50.400  not
+  50.400–51.000  history.
+  51.600–51.900  Stay
+  51.900–52.200  tuned
+  52.200–52.200  to
+  52.200–53.100  gangstashorts
+  53.100–53.300  for
+  53.300–53.600  more
+  53.600–53.900  Hip
+  53.900–54.200  Hop
+  54.200–54.500  legends'
+  54.500–55.100  stories!

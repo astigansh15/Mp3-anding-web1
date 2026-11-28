@@ -1,0 +1,111 @@
+{
+ "videos": [
+  {
+   "topic": "Tupac death",
+   "date": "2026-11-26",
+   "hook": "It took nearly thirty years, a memoir, and TV interviews before anyone was convicted of killing Tupac Shakur.",
+   "theme": "gold/red/black",
+   "settings": [
+    "Las Vegas Strip night",
+    "boxing arena ringside",
+    "hotel lobby elevators CCTV",
+    "night street intersection + cars",
+    "hospital exterior vigil",
+    "detective cold-case office",
+    "courtroom",
+    "vinyl record outro"
+   ]
+  },
+  {
+   "topic": "Eminem saved Rihanna from Jay-Z (debunk)",
+   "date": "2026-11-26",
+   "hook": "The viral story that Eminem saved Rihanna from Jay-Z has no proof behind it at all.",
+   "theme": "pink/silver/black",
+   "settings": [
+    "subway car with viral phone post",
+    "label office audition NYC window",
+    "late-night conference table with wall clock",
+    "nightclub stage + DJ",
+    "recording studio booth/console",
+    "city plaza digital billboard",
+    "teen bedroom computer",
+    "library archive",
+    "graffiti alley boombox outro"
+   ]
+  },
+  {
+   "topic": "Proof, Eminem's best friend, death and tribute song",
+   "date": "2026-11-26",
+   "hook": "Eminem's best friend Proof used to sneak him into his Detroit high school lunchroom, just so he could battle rap.",
+   "theme": "army green/gold/black",
+   "settings": [
+    "high-school lunchroom battle",
+    "Hip-Hop Shop store open mic",
+    "Detroit rooftop D12 graffiti at dusk",
+    "winter wedding reception",
+    "music-video soundstage",
+    "8 Mile Road club exterior with police tape",
+    "street memorial mural",
+    "funeral chapel with stained glass",
+    "Detroit riverfront at night",
+    "empty stage single mic outro"
+   ]
+  },
+  {
+   "topic": "How Tupac made Hit 'Em Up",
+   "date": "2026-11-27",
+   "hook": "Here's something most fans miss: the beat behind Tupac's most savage diss track came from a 1984 love song.",
+   "hook_style": "Here's something most fans miss",
+   "theme": "gold/red/black + looping multicolor gangstashorts border",
+   "settings": [
+    "record store crate digging",
+    "Manhattan newsstand with cabs and steam",
+    "press conference with flashes",
+    "prison rec room with radio",
+    "prison gate at dawn with white limo",
+    "producer's beat room with turntable and drum machine",
+    "wood-paneled live room recording",
+    "LA boulevard sunset with lowrider",
+    "hip-hop history museum exhibit",
+    "glowing jukebox outro"
+   ]
+  },
+  {
+   "topic": "Missy Elliott: The Rain to Venus",
+   "date": "2026-11-27",
+   "hook_style": "Picture this:",
+   "hook": "Picture this: a hip hop song racing 158 million miles through space, all the way to Venus.",
+   "theme": "purple/silver/black",
+   "settings": [
+    "planetarium dome with Earth-Venus projection",
+    "electronics-store TV wall window",
+    "fisheye-lens rain video set",
+    "barbershop with mirror and barber pole",
+    "arena induction stage with light beams",
+    "desert radio-telescope dish at dusk",
+    "mission control wall screen",
+    "Venus orbit outro"
+   ]
+  },
+  {
+   "topic": "Myth: Rapper's Delight was the first rap record",
+   "date": "2026-11-27",
+   "hook_style": "Myth question + \"Here's the twist\"",
+   "hook": "Ask anyone for the first rap record, and they'll say \"Rapper's Delight.\" Here's the twist: they're wrong.",
+   "theme": "orange/brown 1979 disco",
+   "music": "original boom-bap, playful twist mood",
+   "settings": [
+    "TV game show stage",
+    "1979 roller-disco rink",
+    "diner jukebox",
+    "New Jersey record-label storefront",
+    "wood-paneled vocal booth with reel-to-reel",
+    "songwriting credit sheet + Bronx park bench at night",
+    "radio station chart board + ON AIR booth",
+    "Library of Congress marble hall display case",
+    "game-show scoreboard callback",
+    "spinning 45 outro"
+   ]
+  }
+ ]
+}

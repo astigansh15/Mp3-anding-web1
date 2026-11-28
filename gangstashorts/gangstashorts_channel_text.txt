@@ -1,0 +1,64 @@
+GANGSTASHORTS — YOUTUBE CHANNEL KIT
+Paste each part into YouTube Studio → Customization (or the YouTube app → Your channel → pencil icon).
+
+==================================================
+1) CHANNEL NAME (Customization → Profile → Name)
+==================================================
+gangstashorts
+
+==================================================
+2) HANDLE (Customization → Profile → Handle) — first one that's free
+==================================================
+@gangstashorts
+@gangstashortsofficial
+@gangstashortstv
+@gangstashorts.hiphop
+
+==================================================
+3) CHANNEL DESCRIPTION (Customization → Profile → Description) — about 720 characters, limit is 1,000
+==================================================
+Hip hop history in under 60 seconds. 🎤
+
+gangstashorts tells the real stories behind hip hop's biggest legends: the songs, the beefs, the deals, the tributes and the moments fans miss. Every Short is researched and fact-checked, and when a story is only a rumor, we say so.
+
+🔥 What you'll find here:
+• True stories of rap legends, from the 1979 pioneers to today
+• Myths busted: viral hip hop "facts" that aren't true
+• The real story behind classic songs, albums and diss tracks
+• Tributes to the artists we lost
+
+🎬 New Shorts every week. Hit Subscribe and turn on the bell so you never miss a story.
+
+Stay tuned to gangstashorts for more Hip Hop legends' stories!
+
+#gangstashorts #HipHopHistory #RapLegends #HipHop #Shorts
+
+==================================================
+4) CHANNEL KEYWORDS (Settings → Channel → Basic info → Keywords)
+==================================================
+gangstashorts, hip hop history, rap history, hip hop facts, rap legends, hip hop legends, hip hop stories, rapper stories, old school hip hop, 90s hip hop, hip hop documentary, rap facts, hip hop myths, Tupac, Eminem, Missy Elliott, diss tracks, hip hop shorts, rap shorts, music history
+
+==================================================
+5) LINKS (Customization → Profile → Links) — add the ones you have
+==================================================
+TikTok: https://www.tiktok.com/@gangstashorts   ← check this matches your TikTok username
+Facebook: (paste your gangstashorts Page link)
+
+==================================================
+6) IMAGES (Customization → Profile)
+==================================================
+• Picture:      gangstashorts_channel_logo_800x800.png  (solo rapper silhouette with mic + GANGSTASHORTS ribbon; YouTube crops it to a circle and everything important is inside)
+• Banner image: gangstashorts_channel_banner_2560x1440.jpg (lineup of hip hop crew silhouettes; the name and tagline sit inside the 1546×423 area that shows on phones, TVs and computers)
+• Video watermark: gangstashorts_channel_watermark_150x150.png (Customization → Branding → Video watermark → Display time: Entire video)
+
+==================================================
+7) BEFORE YOU PUBLISH — CHECKLIST
+==================================================
+☐ Delete or hide (set to Private) old DugongTV videos that don't fit gangstashorts
+☐ Name and handle can only be changed twice every 14 days. Type carefully.
+☐ If DugongTV has a verification checkmark, changing the name removes it
+☐ Old @dugongtv15 links stop working after a while
+☐ Settings → Channel → Basic info → Country: set your country
+☐ Settings → Channel → Advanced → Audience: "No, set this channel as not made for kids"
+☐ Settings → Upload defaults → Description: paste the last two lines of the description above, so every upload has them
+☐ Click PUBLISH at the top right of Customization when everything is in

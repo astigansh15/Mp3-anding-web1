@@ -1,0 +1,76 @@
+GANGSTASHORTS — MYTH BUSTED: THE FIRST RAP RECORD — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat', soft New York tour-guide delivery
+Edit: pauses trimmed to 0.35 s, tempo x1.05. Narration 59.2 s; video 59.5 s + 0.3 s cover frame = 59.8 s.
+Music: original boom-bap instrumental (ElevenLabs Music), ducked under the voice, fade in 0.6 s / fade out 2.2 s.
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio. SRT times include the 0.3 s cover frame.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Fat Back' -> Fatback
+  'King Tim III' (spoken 'the Third') -> King Tim the Third / "King Tim III" (song title)
+  'Master G' -> Master Gee
+  'Gangsta Shorts' -> gangstashorts
+  'hip-hop legend stories' -> Hip Hop legends' stories!
+
+HOOK STYLE (random this time): myth-buster question + "Here's the twist: they're wrong."
+
+SLIDE TIMING (seconds, before the cover frame):
+  01_hook                 0.00 –   6.50   MYTH BUSTED
+  02_king_tim             6.50 –  13.60   1979
+  03_b_side              13.60 –  19.10   THE B-SIDE
+  04_sugar_hill          19.10 –  29.05   SUGAR HILL
+  05_one_take            29.05 –  34.60   ONE TAKE
+  06_the_credit          34.60 –  41.35   THE CREDIT
+  07_the_charts          41.35 –  47.60   THE CHARTS
+  08_preserved           47.60 –  51.05   PRESERVED
+  09_the_verdict         51.05 –  55.05   THE VERDICT
+  10_stay_tuned          55.05 –  59.50   STAY TUNED
+
+SUBTITLE LINES:
+    0.04 →   1.02  Ask anyone for the
+    1.00 →   2.26  first rap record,
+    2.24 →   3.49  and they'll say "Rapper's
+    3.47 →   5.59  Delight." Here's the twist:
+    5.57 →   6.51  they're wrong.
+    6.49 →   8.23  It's 1979.
+    8.21 →   8.99  The New York funk
+    8.97 →  10.13  band Fatback lets a
+   10.11 →  11.46  DJ named King Tim
+   11.44 →  12.61  the Third rhyme over
+   12.59 →  13.56  their groove.
+   13.64 →  15.28  "King Tim III (Personality
+   15.25 →  17.08  Jock)" comes out first,
+   17.06 →  17.75  tucked away on the
+   17.73 →  19.08  B-side of a single.
+   19.11 →  19.99  Soon after,
+   19.97 →  21.23  in New Jersey,
+   21.21 →  22.75  Sylvia Robinson of Sugar
+   22.73 →  24.27  Hill Records puts together
+   24.25 →  26.07  three unknowns: Wonder
+   26.05 →  26.65  Mike,
+   26.63 →  28.27  Master Gee and Big
+   28.25 →  29.09  Bank Hank.
+   29.07 →  30.43  They cut "Rapper's Delight"
+   30.41 →  31.95  in a single take,
+   31.93 →  33.09  over a band replaying
+   33.07 →  34.89  Chic's "Good Times." Chic's
+   34.87 →  36.32  writers later got songwriting
+   36.30 →  37.08  credit,
+   37.06 →  37.94  and many of Hank's
+   37.92 →  39.27  rhymes came from Grandmaster
+   39.26 →  40.42  Caz's notebook,
+   40.40 →  41.37  uncredited.
+   41.35 →  42.70  The song hits number
+   42.68 →  44.04  four on the R&B
+   44.02 →  45.56  chart and becomes rap's
+   45.54 →  47.61  first Top 40 hit.
+   47.59 →  48.66  In 2012,
+   48.64 →  50.08  the Library of Congress
+   50.06 →  51.08  preserved it.
+   51.06 →  52.32  The first rap hit?
+   52.30 →  53.18  Yes.
+   53.16 →  54.51  The first rap record?
+   54.49 →  55.08  No.
+   55.07 →  56.90  Stay tuned to gangstashorts
+   56.88 →  58.01  for more Hip Hop
+   57.99 →  59.28  legends' stories!

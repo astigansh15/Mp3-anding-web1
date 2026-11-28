@@ -1,0 +1,205 @@
+GANGSTASHORTS — PROOF (EMINEM'S BEST FRIEND) — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat'
+Edit: pauses over 0.5 s shortened, tempo x1.02 (pitch kept). Narration 58.06 s; video 58.80 s.
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Gangsta Shorts' -> gangstashorts
+  'lunch room' -> lunchroom
+  'hip hop shop' -> Hip-Hop Shop
+  'hip hop legend stories' -> Hip Hop legends' stories!
+  Names checked: Eminem, Proof, D12, Like Toy Soldiers, 8 Mile Road, You're Never Over
+
+SLIDE TIMING (seconds):
+  01_hook                    0.00 –   8.30   DID YOU KNOW?
+  02_hip_hop_shop            8.30 –  16.50   THE HIP-HOP SHOP
+  03_d12                    16.50 –  18.85   D12
+  04_best_man               18.85 –  24.10   THE BEST MAN
+  05_like_toy_soldiers      24.10 –  31.15   LIKE TOY SOLDIERS
+  06_8_mile_road            31.15 –  38.70   8 MILE ROAD
+  07_memorial               38.70 –  41.90   GONE AT 32
+  08_the_funeral            41.90 –  48.05   THE FUNERAL
+  09_youre_never_over       48.05 –  53.75   YOU'RE NEVER OVER
+  10_stay_tuned             53.75 –  58.80   STAY TUNED
+
+SUBTITLE LINES:
+  00:00.000 → 00:01.134  Did you know?
+  00:01.225 → 00:03.205  Eminem's best friend Proof
+  00:03.185 → 00:04.088  used to sneak him
+  00:04.068 → 00:05.264  into his Detroit high
+  00:05.244 → 00:06.343  school lunchroom,
+  00:06.323 → 00:07.029  just so he could
+  00:07.009 → 00:07.997  battle rap.
+  00:08.421 → 00:10.107  Proof became a respected
+  00:10.087 → 00:11.774  battle rapper and hosted
+  00:11.754 → 00:12.950  open mics at Detroit's
+  00:12.930 → 00:14.127  Hip-Hop Shop,
+  00:14.107 → 00:15.205  where Eminem sharpened
+  00:15.185 → 00:16.370  his skills.
+  00:16.656 → 00:18.931  Together they formed D12,
+  00:18.911 → 00:21.174  and in January 2006,
+  00:21.166 → 00:22.264  Proof was the best
+  00:22.244 → 00:24.115  man at Eminem's wedding.
+  00:24.244 → 00:25.232  Eerily,
+  00:25.225 → 00:26.715  in the 2004 Like
+  00:26.695 → 00:28.370  Toy Soldiers video,
+  00:28.362 → 00:29.166  Proof had played a
+  00:29.146 → 00:31.115  character who dies.
+  00:31.283 → 00:31.794  Then,
+  00:31.774 → 00:33.068  on April 11th,
+  00:33.048 → 00:34.343  2006,
+  00:34.323 → 00:35.127  an argument at a
+  00:35.107 → 00:36.303  club on 8 Mile
+  00:36.283 → 00:38.644  Road turned into gunfire.
+  00:38.813 → 00:40.095  Proof was killed.
+  00:40.323 → 00:41.507  He was 32.
+  00:42.028 → 00:43.225  Thousands came to his
+  00:43.205 → 00:44.193  funeral,
+  00:44.185 → 00:45.578  where Eminem said there
+  00:45.558 → 00:47.048  would be no Eminem
+  00:47.028 → 00:48.213  without Proof.
+  00:48.205 → 00:49.401  Four years later,
+  00:49.381 → 00:50.872  he poured his heart
+  00:50.852 → 00:52.245  into a tribute song,
+  00:52.225 → 00:54.205  You're Never Over. Stay
+  00:54.185 → 00:55.774  tuned to gangstashorts
+  00:55.754 → 00:56.852  for more Hip Hop
+  00:56.832 → 00:58.115  legends' stories!
+
+WORD TIMESTAMPS:
+   0.000– 0.196  Did
+   0.196– 0.392  you
+   0.392– 0.784  know?
+   1.275– 1.863  Eminem's
+   1.863– 2.255  best
+   2.255– 2.549  friend
+   2.549– 3.235  Proof
+   3.235– 3.431  used
+   3.431– 3.627  to
+   3.627– 4.020  sneak
+   4.020– 4.118  him
+   4.118– 4.412  into
+   4.412– 4.608  his
+   4.608– 5.196  Detroit
+   5.196– 5.294  high
+   5.294– 5.686  school
+   5.686– 6.373  lunchroom,
+   6.373– 6.667  just
+   6.667– 6.765  so
+   6.765– 6.961  he
+   6.961– 7.059  could
+   7.059– 7.353  battle
+   7.353– 7.647  rap.
+   8.471– 8.863  Proof
+   8.863– 9.255  became
+   9.353– 9.353  a
+   9.353–10.137  respected
+  10.137–10.431  battle
+  10.431–11.020  rapper
+  11.216–11.412  and
+  11.412–11.804  hosted
+  11.804–12.098  open
+  12.098–12.392  mics
+  12.392–12.588  at
+  12.588–12.980  Detroit's
+  12.980–13.373  Hip-Hop
+  13.373–13.961  Shop,
+  14.157–14.255  where
+  14.255–14.745  Eminem
+  14.745–15.235  sharpened
+  15.235–15.431  his
+  15.431–16.020  skills.
+  16.706–17.196  Together
+  17.196–17.392  they
+  17.392–17.882  formed
+  17.882–18.667  D12,
+  18.961–19.157  and
+  19.157–19.255  in
+  19.255–19.843  January
+  19.843–20.824  2006,
+  21.216–21.706  Proof
+  21.706–21.902  was
+  21.902–22.000  the
+  22.000–22.294  best
+  22.294–22.686  man
+  22.784–22.882  at
+  22.882–23.373  Eminem's
+  23.373–23.765  wedding.
+  24.294–24.882  Eerily,
+  25.275–25.373  in
+  25.373–25.471  the
+  25.471–26.451  2004
+  26.451–26.745  Like
+  26.745–27.039  Toy
+  27.039–27.529  Soldiers
+  27.529–28.020  video,
+  28.412–28.706  Proof
+  28.706–28.902  had
+  28.902–29.098  played
+  29.098–29.196  a
+  29.196–29.882  character
+  29.980–30.078  who
+  30.078–30.765  dies.
+  31.333–31.725  Then,
+  31.824–32.020  on
+  32.020–32.412  April
+  32.412–33.098  11th,
+  33.098–34.078  2006,
+  34.373–34.471  an
+  34.471–35.059  argument
+  35.059–35.157  at
+  35.157–35.157  a
+  35.157–35.647  club
+  35.647–35.843  on
+  35.843–36.039  8
+  36.039–36.333  Mile
+  36.333–36.725  Road
+  37.118–37.510  turned
+  37.510–37.706  into
+  37.706–38.294  gunfire.
+  38.863–39.255  Proof
+  39.255–39.451  was
+  39.451–39.745  killed.
+  40.373–40.471  He
+  40.471–40.569  was
+  40.569–41.157  32.
+  42.078–42.667  Thousands
+  42.667–42.961  came
+  42.961–43.059  to
+  43.059–43.255  his
+  43.255–43.843  funeral,
+  44.235–44.431  where
+  44.431–44.824  Eminem
+  44.824–45.314  said
+  45.412–45.608  there
+  45.608–45.804  would
+  45.804–46.000  be
+  46.000–46.294  no
+  46.294–46.980  Eminem
+  47.078–47.373  without
+  47.373–47.863  Proof.
+  48.255–48.451  Four
+  48.451–48.745  years
+  48.745–49.235  later,
+  49.431–49.627  he
+  49.627–50.118  poured
+  50.118–50.314  his
+  50.314–50.804  heart
+  50.902–51.098  into
+  51.098–51.196  a
+  51.196–51.588  tribute
+  51.588–51.980  song,
+  52.275–52.471  You're
+  52.471–52.961  Never
+  52.961–53.353  Over.
+  53.941–54.235  Stay
+  54.235–54.627  tuned
+  54.627–54.725  to
+  54.725–55.608  gangstashorts
+  55.804–56.000  for
+  56.000–56.392  more
+  56.392–56.588  Hip
+  56.588–56.882  Hop
+  56.882–57.275  legends'
+  57.275–57.765  stories!
