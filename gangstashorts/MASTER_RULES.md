@@ -122,3 +122,6 @@ Done: #1 first rap record, #10 Eminem saved Rihanna. Remaining: #2 Kool Herc inv
 - Facebook Page analytics aren't readable with the current tools; report Facebook as "posted" with the link.
 ## Download hubs (added 28 Nov 2026)
 - Every video's full material (final MP4, slides, silent video, thumbnail, narration, script, subtitles, copy, songs, sources, beat) stays on the private, non-expiring download hubs: Hub 1 https://claude.ai/artifact/CRSqAkckGZAJQ3z2tf2j2d (first 6 videos + channel kit + rules) and Hub 2 https://claude.ai/artifact/9QYkTqUqPsGfmtfqeKCkkq (from Tupac & Biggie on). Start Hub 3 when Hub 2 nears 256 MB; every hub links to the others.
+
+## "growth" command
+- When the user says **"growth"**, immediately give the channel report: YouTube analytics for UCvh4BlNf4XD8e_Gu95cgWhw (last 28 days views, engaged views, subs gained/lost, top videos), TikTok profile @gangstashorts (followers, likes, videos), the posting status of the latest posts, change vs the last row of GROWTH_LOG.md, progress toward each monetization target, and 1-3 next-step suggestions. Append the snapshot to GROWTH_LOG.md. Keep it short and simple.

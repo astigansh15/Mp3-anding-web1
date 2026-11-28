@@ -68,3 +68,6 @@
 - Facebook Page analytics aren't readable with the current tools; report Facebook as "posted" with the link.
 ## Download hubs (added 28 Nov 2026)
 - Every video's full material (final MP4, slides, silent video, thumbnail, narration, script, subtitles, copy, songs, sources, beat) stays on the private, non-expiring download hubs: Hub 1 https://claude.ai/artifact/CRSqAkckGZAJQ3z2tf2j2d (first 6 videos + channel kit + rules) and Hub 2 https://claude.ai/artifact/9QYkTqUqPsGfmtfqeKCkkq (from Tupac & Biggie on). Start Hub 3 when Hub 2 nears 256 MB; every hub links to the others.
+
+## 2026-11-28 — "growth" command
+- Saying "growth" = instant channel report (YouTube + TikTok stats, latest post status, change since last report, monetization progress, 1-3 suggestions), logged to GROWTH_LOG.md.
