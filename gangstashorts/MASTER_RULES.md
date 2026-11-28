@@ -101,6 +101,7 @@ hook, 55–60 s script, narration, transcript + subtitles, vertical slide MP4s, 
 - Standing post settings (approved by me, reused every time): TikTok = Everyone, comments on, AI-generated label on, TikTok music terms accepted; YouTube = Public, category Music, tags; Facebook = public Page post.
 - Production capacity: one fully rule-compliant video takes a long working session (research, narration, beat, 8–10 animated slides, audit, Canva thumbnail, mix, copy). Produce in batches of about 3–6 videos per session and keep a queue; never cut fact-checking or audits to hit the daily number. If the queue runs low, post fewer that day rather than lower quality.
 - Resets: this workspace is temporary. The project (engine, scripts, rules, history.json, videos.json) must be backed up to GitHub so a new session can continue; the hub keeps all finished videos. Topics come from the myth list and new artist stories, never repeating a topic, hook or setting in history.json.
+- Music on all platforms = the original beat baked into the MP4 (option A, chosen 28 Nov 2026). Platform music libraries (TikTok sounds, YouTube Audio Library, Facebook Sound Collection) can't be added by posting tools and are licensed per app, so they aren't used. Only if asked for a specific video: send that TikTok copy to the inbox so a trending sound can be added in-app.
 - After each batch is scheduled, check status and report the live links; remind me that TikTok sometimes lands in drafts/inbox and needs a tap on Post.
 
 ## 13b. TOPIC QUEUE (myth list)
