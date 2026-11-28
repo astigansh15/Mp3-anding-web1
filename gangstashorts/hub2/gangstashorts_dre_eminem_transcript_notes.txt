@@ -1,0 +1,66 @@
+GANGSTASHORTS — MYTH BUSTED: DRE DIDN'T FIND EMINEM AT THE RAP OLYMPICS — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat', soft New York tour-guide delivery
+Edit: tempo x0.97 (slightly slower) so the video reaches 55 s; no pause trimming. Narration 54.8 s; video 55.2 s + 0.3 s cover frame = 55.5 s.
+Music: original boom-bap instrumental (ElevenLabs Music), mixed to the gangstashorts audio standard (-14 LUFS, beat 15-19 dB under the voice).
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio. SRT times include the 0.3 s cover frame.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Geislinger' -> Geistlinger
+  'Gangsta Shorts' -> gangstashorts
+  'hip-hop legend stories' -> Hip Hop legends' stories!
+
+HOOK STYLE (random this time): "The real story starts with a loss."
+
+SLIDE TIMING (seconds, before the cover frame):
+  01_hook                   0.00 –   8.30   THE MYTH
+  02_rap_olympics           8.30 –  16.55   SECOND PLACE
+  03_the_intern            16.55 –  23.85   THE INTERN
+  04_the_mailroom          23.85 –  30.45   THE TAPE
+  05_dres_house            30.45 –  35.70   DRE HEARS IT
+  06_the_deal              35.70 –  45.30   THE DEAL
+  07_the_truth             45.30 –  50.05   THE TRUTH
+  08_stay_tuned            50.05 –  55.20   STAY TUNED
+
+SUBTITLE LINES:
+    0.05 →   1.72  The real story starts
+    1.70 →   2.82  with a loss.
+    3.25 →   4.20  Fans say Dr.
+    4.18 →   5.54  Dre discovered Eminem at
+    5.52 →   6.95  the Rap Olympics.
+    6.96 →   7.77  He didn't.
+    8.30 →   9.35  Los Angeles,
+    9.33 →  10.76  1997.
+   10.88 →  12.03  A young Detroit rapper
+   12.01 →  13.37  named Eminem enters the
+   13.35 →  14.82  Rap Olympics battle and
+   14.79 →  16.23  finishes second.
+   16.55 →  17.70  But after the battle,
+   17.68 →  19.25  an Interscope intern named
+   19.23 →  20.69  Dean Geistlinger asks him
+   20.67 →  21.41  for a copy of
+   21.39 →  22.24  his tape,
+   22.22 →  23.89  the Slim Shady EP.
+   23.87 →  25.33  The intern passes it
+   25.31 →  26.77  to the label's boss,
+   26.75 →  28.19  Jimmy Iovine.
+   28.30 →  29.87  Iovine plays the tape
+   29.85 →  30.48  for Dr.
+   30.46 →  31.90  Dre at his house.
+   32.22 →  33.06  Dre had never heard
+   33.04 →  33.75  of him,
+   33.76 →  34.61  and asks to meet
+   34.59 →  35.09  him.
+   35.72 →  37.39  In 1998,
+   37.37 →  39.04  Dre signs Eminem to
+   39.02 →  40.04  Aftermath.
+   40.26 →  41.83  In 1999,
+   41.81 →  43.27  The Slim Shady LP
+   43.25 →  44.99  makes him a star.
+   45.31 →  46.88  So Dre didn't find
+   46.86 →  48.11  him at the battle.
+   48.09 →  49.04  A tape and an
+   49.02 →  50.07  intern did.
+   50.05 →  52.13  Stay tuned to gangstashorts
+   52.12 →  53.41  for more Hip Hop
+   53.39 →  54.89  legends' stories!

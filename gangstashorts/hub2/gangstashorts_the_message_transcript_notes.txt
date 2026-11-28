@@ -1,0 +1,66 @@
+GANGSTASHORTS — MYTH BUSTED: GRANDMASTER FLASH ISN'T ON "THE MESSAGE" — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat', soft New York tour-guide delivery
+Edit: pauses trimmed to 0.5 s, no tempo change. Narration 56.8 s; video 57.2 s + 0.3 s cover frame = 57.5 s.
+Music: original boom-bap instrumental (ElevenLabs Music), mixed to the gangstashorts audio standard (-14 LUFS, beat 15-19 dB under the voice).
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio. SRT times include the 0.3 s cover frame.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Gangsta Shorts' -> gangstashorts
+  'the message' -> "The Message" (song title)
+  'Flash is not on it' shown as spoken script 'Flash isn't on it'
+
+HOOK STYLE (random this time): "Read the label... Now listen closely."
+
+SLIDE TIMING (seconds, before the cover frame):
+  01_hook                   0.00 –   7.55   READ THE LABEL
+  02_sugar_hill             7.55 –  17.35   SUGAR HILL
+  03_the_session           17.35 –  27.65   THE SESSION
+  04_where_is_flash        27.65 –  35.80   WHERE'S FLASH?
+  05_the_legacy            35.80 –  52.80   THE LEGACY
+  06_stay_tuned            52.80 –  57.20   STAY TUNED
+
+SUBTITLE LINES:
+    0.00 →   1.87  Read the label: Grandmaster
+    1.85 →   3.37  Flash and the Furious
+    3.35 →   4.15  Five.
+    4.45 →   5.75  Now listen closely.
+    5.95 →   7.35  Flash isn't on it.
+    7.53 →   8.95  It's 1982,
+    8.93 →  10.15  at Sugar Hill Records
+   10.13 →  11.33  in New Jersey.
+   11.53 →  13.25  Label boss Sylvia Robinson
+   13.23 →  14.55  wants a serious song
+   14.53 →  15.85  about the struggles of
+   15.83 →  16.93  city life.
+   17.33 →  18.65  Session musician Duke Bootee
+   18.63 →  19.35  writes it,
+   19.33 →  20.45  and Melle Mel from
+   20.43 →  21.85  the Furious Five joins
+   21.83 →  22.35  him.
+   22.33 →  24.15  The two trade verses,
+   24.13 →  25.15  and the single drops
+   25.13 →  27.23  in July 1982.
+   27.65 →  28.87  Grandmaster Flash,
+   28.85 →  30.57  the group's famous DJ,
+   30.55 →  31.37  doesn't appear on the
+   31.35 →  32.35  recording.
+   32.47 →  33.19  He later said he
+   33.17 →  33.89  hated that it was
+   33.87 →  35.27  sold under his name.
+   35.77 →  37.39  But "The Message" changed
+   37.37 →  38.29  hip hop,
+   38.27 →  39.69  from party rhymes to
+   39.67 →  40.69  real life.
+   40.67 →  42.09  In 2002,
+   42.07 →  43.19  it became the first
+   43.17 →  44.69  hip hop recording added
+   44.67 →  45.69  to the Library of
+   45.67 →  47.59  Congress's National Recording
+   47.57 →  48.57  Registry.
+   48.57 →  49.99  Rolling Stone later ranked
+   49.97 →  50.99  it among the greatest
+   50.97 →  52.67  songs of all time.
+   52.79 →  54.61  Stay tuned to gangstashorts
+   54.59 →  55.51  for more Hip Hop
+   55.49 →  56.89  legends' stories!

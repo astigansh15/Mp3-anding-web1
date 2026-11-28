@@ -1,0 +1,69 @@
+GANGSTASHORTS — MYTH BUSTED: KOOL HERC INVENTED RAPPING — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat', soft New York tour-guide delivery
+Edit: tempo x0.985, no pause trimming. Narration 56.0 s; video 56.2 s + 0.3 s cover frame = 56.5 s.
+Music: original boom-bap instrumental (ElevenLabs Music), mixed to the gangstashorts audio standard (-14 LUFS, beat 15-19 dB under the voice).
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio. SRT times include the 0.3 s cover frame.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Gangster Shorts' -> gangstashorts
+  'hip-hop' -> hip hop
+  'hip-hop legend stories' -> Hip Hop legends' stories!
+
+HOOK STYLE (random this time): "Hip hop's founding father didn't do the rapping that night."
+
+SLIDE TIMING (seconds, before the cover frame):
+  01_hook                   0.00 –   4.00   THE MYTH
+  02_sedgwick_1973          4.00 –  17.20   THE BRONX, 1973
+  03_the_break             17.20 –  32.00   THE BIG IDEA
+  04_b_boys                32.00 –  35.80   B-BOYS
+  05_coke_la_rock          35.80 –  46.65   THE MIC
+  06_beat_and_voice        46.65 –  51.95   THE TRUTH
+  07_stay_tuned            51.95 –  56.20   STAY TUNED
+
+SUBTITLE LINES:
+    0.00 →   1.80  Hip hop's founding father
+    1.78 →   2.71  didn't do the rapping
+    2.69 →   3.60  that night.
+    4.01 →   5.25  August 11th,
+    5.23 →   7.05  1973.
+    7.06 →   9.01  1520 Sedgwick Avenue in
+    8.99 →  10.10  the Bronx.
+   10.10 →  11.34  Cindy Campbell throws a
+   11.32 →  12.66  back-to-school party in
+   12.64 →  14.08  her building's rec room,
+   14.06 →  15.00  and her big brother,
+   14.97 →  15.71  Clive,
+   15.69 →  17.10  plays the records.
+   17.21 →  17.84  You know him as
+   17.82 →  19.36  DJ Kool Herc,
+   19.34 →  20.48  a teenager who moved
+   20.46 →  21.29  to the Bronx from
+   21.27 →  22.61  Jamaica as a kid.
+   22.59 →  24.74  Herc's big idea: two
+   24.72 →  25.96  copies of the same
+   25.94 →  26.67  record,
+   26.65 →  27.79  switching between them
+   27.77 →  29.01  to stretch the drum
+   28.99 →  29.51  break,
+   29.49 →  30.63  so the dancers never
+   30.61 →  31.52  stop.
+   32.03 →  33.37  Those dancers became known
+   33.35 →  35.48  as b-boys and b-girls.
+   35.79 →  36.52  But the rhymes on
+   36.50 →  37.41  the mic?
+   37.51 →  38.75  Those are usually credited
+   38.73 →  39.77  to Herc's friend Coke
+   39.75 →  40.68  La Rock,
+   40.66 →  42.00  who shouted out names
+   41.98 →  43.12  and party lines over
+   43.10 →  44.01  the beat.
+   44.21 →  45.15  Many call him hip
+   45.13 →  46.67  hop's first MC.
+   46.65 →  47.84  So Herc gave hip
+   47.82 →  49.11  hop its beat.
+   49.09 →  50.43  Coke La Rock helped
+   50.41 →  51.82  give it its voice.
+   51.93 →  53.57  Stay tuned to gangstashorts
+   53.55 →  54.76  for more Hip Hop
+   54.74 →  56.09  legends' stories!

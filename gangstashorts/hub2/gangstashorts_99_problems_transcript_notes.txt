@@ -1,0 +1,67 @@
+GANGSTASHORTS — MYTH BUSTED: THE B-WORD IN "99 PROBLEMS" — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat', soft New York tour-guide delivery
+Edit: pauses trimmed to 0.5 s, no tempo change. Narration 55.3 s; video 55.7 s + 0.3 s cover frame = 56.0 s.
+Music: original boom-bap instrumental (ElevenLabs Music), mixed to the gangstashorts audio standard (-14 LUFS, beat 15-19 dB under the voice).
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio. SRT times include the 0.3 s cover frame.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Cornell West' -> Cornel West
+  'Gangsta Shorts' -> gangstashorts
+  'hip-hop legend stories' -> Hip Hop legends' stories!
+  'Producer' timestamp corrected (transcript glitch)
+
+HOOK STYLE (random this time): "You've been hearing this hook wrong."
+
+SLIDE TIMING (seconds, before the cover frame):
+  01_hook                   0.00 –   8.85   WRONG HOOK?
+  02_the_idea               8.85 –  16.35   THE IDEA
+  03_the_beat              16.35 –  24.55   THE BEAT
+  04_the_stop              24.55 –  38.40   THE STOP
+  05_double_meaning        38.40 –  47.00   DOUBLE MEANING
+  06_the_grammy            47.00 –  51.20   THE GRAMMY
+  07_stay_tuned            51.20 –  55.70   STAY TUNED
+
+SUBTITLE LINES:
+    0.00 →   0.97  You've been hearing this
+    0.95 →   2.05  hook wrong.
+    2.05 →   4.17  In "99 Problems," most
+    4.15 →   5.57  fans think the B-word
+    5.55 →   6.95  means a woman.
+    6.95 →   8.75  Jay-Z says it doesn't.
+    8.85 →  10.17  It starts with comedian
+   10.15 →  11.17  Chris Rock,
+   11.15 →  12.97  who pitches flipping Ice-T's
+   12.95 →  16.15  1993 song "99 Problems."
+   16.35 →  17.87  Producer Rick Rubin builds
+   17.85 →  18.57  a hard,
+   18.55 →  20.07  rock-heavy beat,
+   20.05 →  21.97  and in 2004 Jay-Z
+   21.95 →  22.77  releases it as a
+   22.75 →  23.87  single from The Black
+   23.85 →  24.57  Album.
+   24.55 →  25.67  The second verse is
+   25.65 →  26.67  based on a real
+   26.65 →  28.87  experience from the 1990s:
+   28.85 →  29.77  a traffic stop in
+   29.75 →  30.85  New Jersey.
+   30.95 →  31.97  The officer wants to
+   31.95 →  33.07  search the car and
+   33.05 →  34.07  calls for a police
+   34.05 →  34.85  dog.
+   34.95 →  36.37  That drug-sniffing dog
+   36.35 →  37.37  is the problem in
+   37.35 →  38.25  the hook.
+   38.41 →  39.63  In the last verse,
+   39.61 →  40.63  the word means a
+   40.61 →  41.61  coward.
+   41.71 →  43.03  Jay-Z explained the double
+   43.01 →  44.23  meaning himself,
+   44.21 →  45.63  in a 2010 talk
+   45.61 →  47.03  with Cornel West.
+   47.01 →  47.93  The song won the
+   47.91 →  49.53  Grammy for Best Rap
+   49.51 →  51.01  Solo Performance.
+   51.21 →  52.93  Stay tuned to gangstashorts
+   52.91 →  54.03  for more Hip Hop
+   54.01 →  55.31  legends' stories!

@@ -1,0 +1,767 @@
+<title>gangstashorts Hub 2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column, record-sleeve styling, the finished video first, then sections 1-5 */
+:root {
+  --bg:#0d0a09; --panel:#17110f; --line:#3a2a1e; --fg:#f6ecd9; --muted:#b9a88e;
+  --gold:#f2c14e; --red:#c1121f; --red-soft:#ff4d6d;
+  --display:"Anton","Impact","Arial Narrow",sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+body { background:var(--bg); color:var(--fg); font-family:var(--body); font-size:15px; line-height:1.5; }
+.wrap { max-width:760px; margin:0 auto; padding-block:28px 64px; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); display:grid; gap:28px; }
+header { border:3px solid var(--gold); outline:2px solid var(--red); outline-offset:-9px; border-radius:22px; padding:22px; background:linear-gradient(160deg,#241713,#0d0a09 70%); display:grid; gap:10px; }
+.eyebrow { font-family:var(--mono); font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+h1 { font-family:var(--display); font-weight:400; font-size:clamp(34px,7vw,52px); line-height:1.02; margin:0; letter-spacing:.01em; text-wrap:balance; }
+h1 em { font-style:normal; color:var(--gold); }
+.meta { color:var(--muted); font-size:14px; }
+.expiry { font-family:var(--mono); font-size:12.5px; color:var(--fg); background:#1f1612; border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+.hero { display:grid; grid-template-columns:minmax(0,220px) minmax(0,1fr); gap:20px; align-items:center; }
+.hero video { width:100%; aspect-ratio:9/16; border-radius:14px; border:2px solid var(--gold); background:#000; }
+.hero .side { display:grid; gap:12px; min-width:0; }
+.big { font:700 17px/1 var(--body); background:var(--gold); color:#1a1208; border:0; border-radius:999px; padding:18px 22px; cursor:pointer; box-shadow:0 0 0 3px var(--red) inset; }
+.big:hover { filter:brightness(1.08); }
+button:focus-visible, a:focus-visible { outline:3px solid var(--red-soft); outline-offset:2px; }
+.status { font-size:13px; color:var(--muted); min-height:1.2em; }
+section { display:grid; gap:12px; }
+h2 { font-family:var(--display); font-weight:400; font-size:28px; margin:0; display:flex; gap:12px; align-items:baseline; letter-spacing:.02em; }
+h2 .n { color:var(--red-soft); font-size:22px; }
+.files { display:grid; gap:8px; }
+.file { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:12px; align-items:center; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+.file .name { font-family:var(--mono); font-size:12.5px; word-break:break-all; color:var(--fg); }
+.file .desc { font-size:14px; font-weight:600; }
+.file .type { font-size:12.5px; color:var(--muted); }
+.dl { font:600 14px var(--body); background:transparent; color:var(--gold); border:1.5px solid var(--gold); border-radius:999px; padding:9px 16px; cursor:pointer; white-space:nowrap; }
+.dl:hover { background:var(--gold); color:#1a1208; }
+.dl[disabled] { opacity:.5; cursor:default; }
+pre.copy { white-space:pre-wrap; word-break:break-word; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; margin:0; font:14px/1.55 var(--body); }
+.row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.songs { display:grid; gap:8px; }
+.song { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; display:grid; gap:2px; }
+.song .when { font-family:var(--mono); font-size:12px; color:var(--gold); text-transform:uppercase; letter-spacing:.06em; }
+.song .t { font-weight:700; }
+.song .why { color:var(--muted); font-size:14px; }
+.note { border-left:3px solid var(--red); padding:4px 0 4px 12px; color:var(--fg); font-size:14px; }
+audio { width:100%; }
+ol, ul { margin:0; padding-left:20px; display:grid; gap:6px; }
+a { color:var(--gold); }
+.muted { color:var(--muted); font-size:13px; }
+@media (max-width:520px) { .hero { grid-template-columns:1fr; } .hero video { max-width:260px; margin:0 auto; } .file { grid-template-columns:1fr; } .dl { justify-self:start; } }
+@media (prefers-reduced-motion:reduce) { * { transition:none!important; } }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">gangstashorts · latest video · 28 Nov 2026</div>
+  <h1>Myth busted: Grandmaster Flash isn't on <em>"The Message"</em></h1>
+  <div class="meta">57.5 s (0.3 s cover frame + 57.2 s) · 6 slides · soft New York narration (Sulafat) · original Wu-Tang-style beat mixed in · vertical 1080×1920 · border flush to the frame edge</div>
+  <div class="meta">Hub 2 (newer videos). Earlier videos and the channel kit are on <a href="https://claude.ai/artifact/CRSqAkckGZAJQ3z2tf2j2d" target="_blank" rel="noopener">Hub 1</a>.</div>
+  <div class="expiry">Links on this page do not expire. They stay private to you until you share or delete the page.<br>Speko narration source link expired 04:08 UTC (11:08 UTC+7). The audio is saved here.</div>
+</header>
+
+<div class="vid" data-vid="v0">
+<div class="hero">
+  <video src="files/gangstashorts_the_message_FINAL.mp4" poster="files/gangstashorts_the_message_poster.jpg" controls playsinline preload="none"></video>
+  <div class="side">
+    <button class="big js-save" type="button" data-path="files/gangstashorts_the_message_FINAL.mp4" data-name="gangstashorts_the_message_FINAL.mp4">⬇ Download finished video (13.5 MB)</button>
+    <div class="status" role="status"></div>
+    <div class="muted">gangstashorts_the_message_FINAL.mp4 · MP4 · 1080×1920 · 57.5 s · narration + original beat mixed in</div>
+    <div class="note">The background beat is original (no vocals, no samples), so it's safe to post as is. If you add a song in-app, mute or lower the beat.</div>
+  </div>
+</div>
+<div class="js-sections" data-files="[{&quot;num&quot;: &quot;1&quot;, &quot;title&quot;: &quot;Video&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_the_message_FINAL.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 57.5 s \u00b7 with narration + beat&quot;, &quot;desc&quot;: &quot;Finished video, ready to upload&quot;, &quot;size&quot;: &quot;13.5 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_FINAL.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_slide01_hook.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 01 \u00b7 hook&quot;, &quot;size&quot;: &quot;1.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_slide01_hook.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_slide02_sugar_hill.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 02 \u00b7 sugar hill&quot;, &quot;size&quot;: &quot;1.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_slide02_sugar_hill.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_slide03_the_session.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 03 \u00b7 the session&quot;, &quot;size&quot;: &quot;1.9 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_slide03_the_session.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_slide04_where_is_flash.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 04 \u00b7 where is flash&quot;, &quot;size&quot;: &quot;1.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_slide04_where_is_flash.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_slide05_the_legacy.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 05 \u00b7 the legacy&quot;, &quot;size&quot;: &quot;3.6 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_slide05_the_legacy.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_slide06_stay_tuned.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 06 \u00b7 stay tuned&quot;, &quot;size&quot;: &quot;0.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_slide06_stay_tuned.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_silent_combined.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 57.5 s \u00b7 no audio&quot;, &quot;desc&quot;: &quot;All slides combined, silent&quot;, &quot;size&quot;: &quot;8.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_silent_combined.mp4&quot;}]}, {&quot;num&quot;: &quot;2&quot;, &quot;title&quot;: &quot;Thumbnails&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_the_message_thumbnail_vertical_1080x1920.jpg&quot;, &quot;type&quot;: &quot;JPG image \u00b7 1080\u00d71920&quot;, &quot;desc&quot;: &quot;Vertical thumbnail (Shorts / Reels / TikTok cover)&quot;, &quot;size&quot;: &quot;1.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_thumbnail_vertical_1080x1920.jpg&quot;}]}, {&quot;num&quot;: &quot;3&quot;, &quot;title&quot;: &quot;Narration&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_the_message_narration_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 56.8 s&quot;, &quot;desc&quot;: &quot;Narration audio (Sulafat voice)&quot;, &quot;size&quot;: &quot;1.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_narration_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_script.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Script, 140 words&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_script.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_transcript_notes.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Transcript notes: fixes, slide timing, word timestamps&quot;, &quot;size&quot;: &quot;3 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_transcript_notes.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_subtitles_srt.txt&quot;, &quot;type&quot;: &quot;Text (SRT format)&quot;, &quot;desc&quot;: &quot;Subtitle file: rename to .srt to use&quot;, &quot;size&quot;: &quot;2 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_subtitles_srt.txt&quot;}]}, {&quot;num&quot;: &quot;4&quot;, &quot;title&quot;: &quot;Copy&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_the_message_copy.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;TikTok, Facebook Reels and YouTube Shorts copy (title, description, hashtags)&quot;, &quot;size&quot;: &quot;3 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_copy.txt&quot;}]}, {&quot;num&quot;: &quot;5&quot;, &quot;title&quot;: &quot;Songs&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_the_message_background_beat_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 original instrumental&quot;, &quot;desc&quot;: &quot;Background beat on its own (no vocals, no samples)&quot;, &quot;size&quot;: &quot;1.3 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_background_beat_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_the_message_songs.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Background beat notes + optional in-app song picks&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_the_message_songs.txt&quot;}]}]"></div>
+<section class="plat">
+  <h2><span class="n">4</span>TikTok</h2><div class="field"><div class="flabel">Caption: title + description + hashtags</div><pre class="copy">Grandmaster Flash isn&#x27;t actually on &quot;The Message&quot; 🎙️
+
+It&#x27;s billed to Grandmaster Flash and the Furious Five, but the 1982 Sugar Hill single was written by session musician Duke Bootee, who traded verses with Melle Mel. Flash, the group&#x27;s DJ, isn&#x27;t on the recording, and he later said he hated that it was sold under his name. Still, it took hip hop from party rhymes to real life, and in 2002 it became the first hip hop recording in the Library of Congress&#x27;s National Recording Registry 📜
+
+#gangstashorts #GrandmasterFlash #TheMessage #MelleMel #HipHopHistory #OldSchoolHipHop #MythBusted #fyp</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy all</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>Facebook Reels</h2><div class="field"><div class="flabel">Title</div><pre class="copy">Myth Busted: Grandmaster Flash Isn&#x27;t on &quot;The Message&quot;</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">Read the label: Grandmaster Flash and the Furious Five. Now listen closely: Flash isn&#x27;t on it. In 1982 at Sugar Hill Records in New Jersey, label boss Sylvia Robinson wanted a serious song about the struggles of city life. Session musician Duke Bootee wrote it, and Melle Mel from the Furious Five joined him; the two traded verses, and the single came out in July 1982. Grandmaster Flash, the group&#x27;s famous DJ, doesn&#x27;t appear on the recording, and he later said he hated that it was sold under his name. But &quot;The Message&quot; changed hip hop, from party rhymes to real life. In 2002 it became the first hip hop recording added to the Library of Congress&#x27;s National Recording Registry, and Rolling Stone later ranked it among the greatest songs of all time. Follow gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #GrandmasterFlash #TheMessage #HipHopHistory #OldSchoolHipHop #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>YouTube Shorts</h2><div class="field"><div class="flabel">Title · 61/100 characters</div><pre class="copy">Grandmaster Flash Isn&#x27;t on &quot;The Message&quot;: Myth Busted #Shorts</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">It&#x27;s billed to Grandmaster Flash and the Furious Five, but Flash isn&#x27;t on the recording.
+
+1982, Sugar Hill Records (New Jersey): Sylvia Robinson wants a serious song about city life.
+Session musician Ed &quot;Duke Bootee&quot; Fletcher writes it; Melle Mel of the Furious Five joins him and they trade verses.
+July 1, 1982: the single is released.
+Flash later said he hated that it was sold under his name.
+2002: the first hip hop recording added to the Library of Congress&#x27;s National Recording Registry.
+Rolling Stone ranks it among the greatest songs of all time.
+
+Background beat: original instrumental, made for this video.
+Sources: Rolling Stone, Wikipedia, Library of Congress, Yahoo News.
+Subscribe to gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #Shorts #GrandmasterFlash #TheMessage #HipHopHistory #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section>
+  <h2><span class="n">5</span>Songs</h2>
+  <div class="songs"><div class="song"><div class="when">Background · 0:00–0:57</div><div class="t">"Original boom-bap beat" by synthesized for this video</div><div class="why">Already mixed in, no vocals, no samples.</div></div><div class="song"><div class="when">Opening · 0:00–0:36</div><div class="t">"The Message" by Grandmaster Flash and the Furious Five</div><div class="why">Optional in-app pick.</div></div><div class="song"><div class="when">Ending · 0:36–0:57</div><div class="t">"White Lines (Don&#x27;t Don&#x27;t Do It)" by Grandmaster Flash &amp; Melle Mel</div><div class="why">Optional in-app pick.</div></div></div>
+  <div class="note">The first row is the beat already in the video. The others are optional picks from each app's licensed library.</div>
+</section>
+<section>
+  <h2><span class="n">3</span>Listen to the narration</h2>
+  <audio controls preload="none" src="files/gangstashorts_the_message_narration.mp3"></audio>
+</section>
+<section>
+  <h2>Double-check these</h2>
+  <ol><li>Flash not on the record: widely documented (Melle Mel and Duke Bootee only); Flash&#x27;s 1997 quote about hating the billing is cited by Rolling Stone.</li><li>Some say Flash and other members refused to record it; that comes from weaker sources, so the script doesn&#x27;t claim it.</li><li>Released July 1, 1982 on Sugar Hill Records (Englewood, NJ). Writing credits include Fletcher, Melle Mel and Sylvia Robinson (producer).</li><li>National Recording Registry 2002 class (announced Jan 2003): first hip hop recording.</li><li>Rolling Stone: No. 59 on the 2021 &quot;500 Greatest Songs of All Time&quot;; the script says &quot;among the greatest songs of all time.&quot;</li><li>Depictions, not documented facts: the laundromat fan, block party poster, subway platform riders; looks approximate, not likenesses.</li></ol>
+</section>
+<section>
+  <h2>Sources</h2>
+  <ul><li><a href="https://en.wikipedia.org/wiki/The_Message_(Grandmaster_Flash_and_the_Furious_Five_song)" target="_blank" rel="noopener">The Message (Grandmaster Flash and the Furious Five song), Wikipedia</a></li><li><a href="https://www.pressreader.com/usa/rolling-stone-usa/20211005/283231626253403" target="_blank" rel="noopener">Rolling Stone, 500 Greatest Songs, No. 59 &quot;The Message&quot;</a></li><li><a href="https://webarchive.library.unt.edu/eot2008/20090110132958/http:/www.loc.gov/rr/record/nrpb/nrpb-2002reg.html" target="_blank" rel="noopener">Library of Congress National Recording Registry 2002 (archived list)</a></li><li><a href="https://news.yahoo.com/40-years-ago-groundbreaking-record-080606269.html" target="_blank" rel="noopener">Yahoo News, &quot;40 years ago, a groundbreaking record from Englewood changed hip-hop&quot;</a></li></ul>
+</section>
+</div>
+
+<h2>Earlier videos</h2>
+<details class="prev"><summary>Myth busted: Kool Herc was the DJ, not the rapper · 28 Nov 2026</summary><div class="muted" style="margin-bottom:16px">Speko narration source link expired 04:07 UTC (11:07 UTC+7). The audio is saved here.</div>
+<div class="vid" data-vid="v1">
+<div class="hero">
+  <video src="files/gangstashorts_kool_herc_FINAL.mp4" poster="files/gangstashorts_kool_herc_poster.jpg" controls playsinline preload="none"></video>
+  <div class="side">
+    <button class="big js-save" type="button" data-path="files/gangstashorts_kool_herc_FINAL.mp4" data-name="gangstashorts_kool_herc_FINAL.mp4">⬇ Download finished video (15.1 MB)</button>
+    <div class="status" role="status"></div>
+    <div class="muted">gangstashorts_kool_herc_FINAL.mp4 · MP4 · 1080×1920 · 56.5 s · narration + original beat mixed in</div>
+    <div class="note">The background beat is original (no vocals, no samples), so it's safe to post as is. If you add a song in-app, mute or lower the beat.</div>
+  </div>
+</div>
+<div class="js-sections" data-files="[{&quot;num&quot;: &quot;1&quot;, &quot;title&quot;: &quot;Video&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_kool_herc_FINAL.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 56.5 s \u00b7 with narration + beat&quot;, &quot;desc&quot;: &quot;Finished video, ready to upload&quot;, &quot;size&quot;: &quot;15.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_FINAL.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_slide01_hook.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 01 \u00b7 hook&quot;, &quot;size&quot;: &quot;0.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_slide01_hook.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_slide02_sedgwick_1973.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 02 \u00b7 sedgwick 1973&quot;, &quot;size&quot;: &quot;2.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_slide02_sedgwick_1973.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_slide03_the_break.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 03 \u00b7 the break&quot;, &quot;size&quot;: &quot;3.6 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_slide03_the_break.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_slide04_b_boys.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 04 \u00b7 b boys&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_slide04_b_boys.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_slide05_coke_la_rock.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 05 \u00b7 coke la rock&quot;, &quot;size&quot;: &quot;2.6 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_slide05_coke_la_rock.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_slide06_beat_and_voice.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 06 \u00b7 beat and voice&quot;, &quot;size&quot;: &quot;1.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_slide06_beat_and_voice.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_slide07_stay_tuned.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 07 \u00b7 stay tuned&quot;, &quot;size&quot;: &quot;0.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_slide07_stay_tuned.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_silent_combined.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 56.5 s \u00b7 no audio&quot;, &quot;desc&quot;: &quot;All slides combined, silent&quot;, &quot;size&quot;: &quot;8.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_silent_combined.mp4&quot;}]}, {&quot;num&quot;: &quot;2&quot;, &quot;title&quot;: &quot;Thumbnails&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_kool_herc_thumbnail_vertical_1080x1920.jpg&quot;, &quot;type&quot;: &quot;JPG image \u00b7 1080\u00d71920&quot;, &quot;desc&quot;: &quot;Vertical thumbnail (Shorts / Reels / TikTok cover)&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_thumbnail_vertical_1080x1920.jpg&quot;}]}, {&quot;num&quot;: &quot;3&quot;, &quot;title&quot;: &quot;Narration&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_kool_herc_narration_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 56.0 s&quot;, &quot;desc&quot;: &quot;Narration audio (Sulafat voice)&quot;, &quot;size&quot;: &quot;1.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_narration_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_script.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Script, 145 words&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_script.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_transcript_notes.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Transcript notes: fixes, slide timing, word timestamps&quot;, &quot;size&quot;: &quot;3 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_transcript_notes.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_subtitles_srt.txt&quot;, &quot;type&quot;: &quot;Text (SRT format)&quot;, &quot;desc&quot;: &quot;Subtitle file: rename to .srt to use&quot;, &quot;size&quot;: &quot;2 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_subtitles_srt.txt&quot;}]}, {&quot;num&quot;: &quot;4&quot;, &quot;title&quot;: &quot;Copy&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_kool_herc_copy.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;TikTok, Facebook Reels and YouTube Shorts copy (title, description, hashtags)&quot;, &quot;size&quot;: &quot;2 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_copy.txt&quot;}]}, {&quot;num&quot;: &quot;5&quot;, &quot;title&quot;: &quot;Songs&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_kool_herc_background_beat_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 original instrumental&quot;, &quot;desc&quot;: &quot;Background beat on its own (no vocals, no samples)&quot;, &quot;size&quot;: &quot;1.3 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_background_beat_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_kool_herc_songs.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Background beat notes + optional in-app song picks&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_kool_herc_songs.txt&quot;}]}]"></div>
+<section class="plat">
+  <h2><span class="n">4</span>TikTok</h2><div class="field"><div class="flabel">Caption: title + description + hashtags</div><pre class="copy">Kool Herc didn&#x27;t do the rapping at hip hop&#x27;s first party 🎤
+
+Aug 11, 1973, 1520 Sedgwick Avenue, the Bronx: Cindy Campbell threw a back-to-school party and her brother Clive, DJ Kool Herc, played the records. His big idea: two copies of the same record to stretch the drum break for the b-boys and b-girls 💿💿 The rhymes on the mic are usually credited to his friend Coke La Rock, often called hip hop&#x27;s first MC. Herc gave hip hop its beat. Coke La Rock helped give it its voice 🗽
+
+#gangstashorts #KoolHerc #HipHopHistory #TheBronx #CokeLaRock #OldSchoolHipHop #MythBusted #fyp</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy all</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>Facebook Reels</h2><div class="field"><div class="flabel">Title</div><pre class="copy">Myth Busted: Kool Herc Was the DJ, Not the Rapper</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">Hip hop&#x27;s founding father didn&#x27;t do the rapping that night. On August 11, 1973, at 1520 Sedgwick Avenue in the Bronx, Cindy Campbell threw a back-to-school party in her building&#x27;s rec room, and her big brother Clive played the records. You know him as DJ Kool Herc, a teenager who had moved to the Bronx from Jamaica as a kid. Herc&#x27;s big idea was using two copies of the same record, switching between them to stretch the drum break so the dancers never stopped. Those dancers became known as b-boys and b-girls. The rhymes on the mic are usually credited to Herc&#x27;s friend Coke La Rock, who shouted out names and party lines over the beat, and many call him hip hop&#x27;s first MC. So Herc gave hip hop its beat, and Coke La Rock helped give it its voice. Follow gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #KoolHerc #HipHopHistory #TheBronx #OldSchoolHipHop #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>YouTube Shorts</h2><div class="field"><div class="flabel">Title · 57/100 characters</div><pre class="copy">Kool Herc Was the DJ, Not the Rapper: Myth Busted #Shorts</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">Hip hop&#x27;s founding father didn&#x27;t do the rapping that night.
+
+Aug 11, 1973: Cindy Campbell&#x27;s back-to-school party in the rec room of 1520 Sedgwick Avenue, the Bronx.
+Her brother Clive Campbell, DJ Kool Herc (born in Jamaica), plays the records, using two copies of the same record to extend the drum break for the dancers, the b-boys and b-girls.
+On the mic: Herc&#x27;s friend Coke La Rock, usually credited as hip hop&#x27;s first MC.
+
+Background beat: original instrumental, made for this video.
+Sources: NPR, Rolling Stone, Wikipedia, Wax Poetics, Rock &amp; Roll Hall of Fame.
+Subscribe to gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #Shorts #KoolHerc #HipHopHistory #TheBronx #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section>
+  <h2><span class="n">5</span>Songs</h2>
+  <div class="songs"><div class="song"><div class="when">Background · 0:00–0:56</div><div class="t">"Original boom-bap beat" by synthesized for this video</div><div class="why">Already mixed in, no vocals, no samples.</div></div><div class="song"><div class="when">Middle · 0:04–0:32</div><div class="t">"Apache" by Incredible Bongo Band</div><div class="why">Optional in-app pick: a Herc-era break.</div></div><div class="song"><div class="when">Middle · 0:32–0:36</div><div class="t">"It&#x27;s Just Begun" by The Jimmy Castor Bunch</div><div class="why">Optional b-boy anthem.</div></div></div>
+  <div class="note">The first row is the beat already in the video. The others are optional picks from each app's licensed library.</div>
+</section>
+<section>
+  <h2><span class="n">3</span>Listen to the narration</h2>
+  <audio controls preload="none" src="files/gangstashorts_kool_herc_narration.mp3"></audio>
+</section>
+<section>
+  <h2>Double-check these</h2>
+  <ol><li>Some sources (incl. Wikipedia) describe Herc as both DJ and MC that night, and Stereogum says &quot;maybe Coke La Rock, maybe Kool Herc himself&quot; rapped. The script says the rhymes are &quot;usually credited&quot; to Coke La Rock and that &quot;many call him&quot; the first MC, not that Herc never touched the mic.</li><li>Date and place: Aug 11, 1973, rec room of 1520 Sedgwick Avenue — widely agreed.</li><li>Herc&#x27;s technique: two copies of the same record to extend the break (&quot;merry-go-round&quot;).</li><li>Herc was born in Kingston, Jamaica, and moved to the Bronx as a child.</li><li>&quot;Hip Hop Blvd&quot; street sign in the outro: Sedgwick Avenue&#x27;s stretch is co-named Hip Hop Boulevard.</li><li>Depictions, not documented facts: the history guide, outfits and dancers are illustrations; looks approximate, not likenesses.</li></ol>
+</section>
+<section>
+  <h2>Sources</h2>
+  <ul><li><a href="https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop" target="_blank" rel="noopener">NPR, &quot;50 years ago, teenagers partied in the Bronx and gave rise to hip hop&quot;</a></li><li><a href="https://www.rollingstone.com/music/music-features/kool-herc-hip-hop-50-august-11-1973-1234802035/" target="_blank" rel="noopener">Rolling Stone, &quot;Kool Herc and the history (and mystery) of hip-hop&#x27;s first day&quot;</a></li><li><a href="https://Www.Wikipedia.org/wiki/Coke_La_Rock" target="_blank" rel="noopener">Coke La Rock, Wikipedia</a></li><li><a href="https://www.wikipedia.org/wiki/Kool_Herc" target="_blank" rel="noopener">DJ Kool Herc, Wikipedia</a></li><li><a href="https://magazine.waxpoetics.com/article/coke-la-rock" target="_blank" rel="noopener">Wax Poetics, Coke La Rock</a></li></ul>
+</section>
+</div></details><details class="prev"><summary>Myth busted: Jay-Z and Nas ended their beef in 2005 · 28 Nov 2026</summary><div class="muted" style="margin-bottom:16px">Speko narration source link expired 04:06 UTC (11:06 UTC+7). The audio is saved here.</div>
+<div class="vid" data-vid="v2">
+<div class="hero">
+  <video src="files/gangstashorts_jay_nas_FINAL.mp4" poster="files/gangstashorts_jay_nas_poster.jpg" controls playsinline preload="none"></video>
+  <div class="side">
+    <button class="big js-save" type="button" data-path="files/gangstashorts_jay_nas_FINAL.mp4" data-name="gangstashorts_jay_nas_FINAL.mp4">⬇ Download finished video (15.1 MB)</button>
+    <div class="status" role="status"></div>
+    <div class="muted">gangstashorts_jay_nas_FINAL.mp4 · MP4 · 1080×1920 · 58.2 s · narration + original beat mixed in</div>
+    <div class="note">The background beat is original (no vocals, no samples), so it's safe to post as is. If you add a song in-app, mute or lower the beat.</div>
+  </div>
+</div>
+<div class="js-sections" data-files="[{&quot;num&quot;: &quot;1&quot;, &quot;title&quot;: &quot;Video&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_jay_nas_FINAL.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 58.2 s \u00b7 with narration + beat&quot;, &quot;desc&quot;: &quot;Finished video, ready to upload&quot;, &quot;size&quot;: &quot;15.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_FINAL.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_slide01_hook.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 01 \u00b7 hook&quot;, &quot;size&quot;: &quot;1.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_slide01_hook.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_slide02_summer_jam.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 02 \u00b7 summer jam&quot;, &quot;size&quot;: &quot;1.7 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_slide02_summer_jam.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_slide03_takeover_ether.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 03 \u00b7 takeover ether&quot;, &quot;size&quot;: &quot;2.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_slide03_takeover_ether.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_slide04_i_declare_war.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 04 \u00b7 i declare war&quot;, &quot;size&quot;: &quot;4.3 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_slide04_i_declare_war.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_slide05_label_mates.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 05 \u00b7 label mates&quot;, &quot;size&quot;: &quot;2.3 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_slide05_label_mates.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_slide06_stay_tuned.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 06 \u00b7 stay tuned&quot;, &quot;size&quot;: &quot;0.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_slide06_stay_tuned.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_silent_combined.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 58.2 s \u00b7 no audio&quot;, &quot;desc&quot;: &quot;All slides combined, silent&quot;, &quot;size&quot;: &quot;8.5 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_silent_combined.mp4&quot;}]}, {&quot;num&quot;: &quot;2&quot;, &quot;title&quot;: &quot;Thumbnails&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_jay_nas_thumbnail_vertical_1080x1920.jpg&quot;, &quot;type&quot;: &quot;JPG image \u00b7 1080\u00d71920&quot;, &quot;desc&quot;: &quot;Vertical thumbnail (Shorts / Reels / TikTok cover)&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_thumbnail_vertical_1080x1920.jpg&quot;}]}, {&quot;num&quot;: &quot;3&quot;, &quot;title&quot;: &quot;Narration&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_jay_nas_narration_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 57.5 s&quot;, &quot;desc&quot;: &quot;Narration audio (Sulafat voice)&quot;, &quot;size&quot;: &quot;1.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_narration_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_script.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Script, 138 words&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_script.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_transcript_notes.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Transcript notes: fixes, slide timing, word timestamps&quot;, &quot;size&quot;: &quot;3 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_transcript_notes.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_subtitles_srt.txt&quot;, &quot;type&quot;: &quot;Text (SRT format)&quot;, &quot;desc&quot;: &quot;Subtitle file: rename to .srt to use&quot;, &quot;size&quot;: &quot;2 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_subtitles_srt.txt&quot;}]}, {&quot;num&quot;: &quot;4&quot;, &quot;title&quot;: &quot;Copy&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_jay_nas_copy.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;TikTok, Facebook Reels and YouTube Shorts copy (title, description, hashtags)&quot;, &quot;size&quot;: &quot;2 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_copy.txt&quot;}]}, {&quot;num&quot;: &quot;5&quot;, &quot;title&quot;: &quot;Songs&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_jay_nas_background_beat_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 original instrumental&quot;, &quot;desc&quot;: &quot;Background beat on its own (no vocals, no samples)&quot;, &quot;size&quot;: &quot;1.3 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_background_beat_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_jay_nas_songs.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Background beat notes + optional in-app song picks&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_jay_nas_songs.txt&quot;}]}]"></div>
+<section class="plat">
+  <h2><span class="n">4</span>TikTok</h2><div class="field"><div class="flabel">Caption: title + description + hashtags</div><pre class="copy">Jay-Z and Nas are NOT still beefing 🤝
+
+2001: Jay-Z aimed lines at Nas at Hot 97&#x27;s Summer Jam, then dropped &quot;Takeover.&quot; Nas answered with &quot;Ether&quot; 🔥 Fans picked sides for four years. Then on Oct 27, 2005, at Jay-Z&#x27;s &quot;I Declare War&quot; concert in New Jersey, Jay brought out Nas, they performed together and Jay said the beef was done. In 2006 Nas signed to Def Jam (Jay-Z was president) and they teamed up on &quot;Black Republican.&quot; From rivals to label mates 👑
+
+#gangstashorts #JayZ #Nas #Ether #Takeover #HipHopHistory #MythBusted #fyp</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy all</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>Facebook Reels</h2><div class="field"><div class="flabel">Title</div><pre class="copy">Myth Busted: Jay-Z and Nas Ended Their Beef in 2005</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">Here&#x27;s the plot twist nobody saw coming: the Jay-Z and Nas beef is over, and it has been for years. It started in 2001 at Hot 97&#x27;s Summer Jam, where Jay-Z first aimed lines at Nas, then put it on record with &quot;Takeover.&quot; Nas answered with &quot;Ether,&quot; one of the most famous diss tracks ever, and for four years fans picked sides. Then on October 27, 2005, Jay-Z headlined a New Jersey concert billed as &quot;I Declare War.&quot; Everyone expected fireworks. Instead, Jay brought out Nas, they performed together, and Jay told the crowd the beef was done. The next year Nas signed to Def Jam, where Jay-Z was the president, and on Nas&#x27;s 2006 album they teamed up on &quot;Black Republican.&quot; From rivals to label mates. Follow gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #JayZ #Nas #HipHopHistory #90sHipHop #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>YouTube Shorts</h2><div class="field"><div class="flabel">Title · 59/100 characters</div><pre class="copy">Jay-Z and Nas Ended Their Beef in 2005: Myth Busted #Shorts</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">The Jay-Z vs. Nas beef is over, and has been since 2005.
+
+2001: Jay-Z aims lines at Nas at Hot 97&#x27;s Summer Jam, then releases &quot;Takeover&quot; on The Blueprint.
+Dec 2001: Nas answers with &quot;Ether&quot; on Stillmatic.
+Oct 27, 2005: at Jay-Z&#x27;s &quot;I Declare War&quot; concert in East Rutherford, New Jersey, Jay brings out Nas; they perform together and Jay says the beef is done.
+2006: Nas signs to Def Jam while Jay-Z is president; they team up on &quot;Black Republican&quot; from Nas&#x27;s Hip Hop Is Dead.
+
+Background beat: original instrumental, made for this video.
+Sources: MTV News, Village Voice, XXL, Complex, Wikipedia.
+Subscribe to gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #Shorts #JayZ #Nas #HipHopHistory #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section>
+  <h2><span class="n">5</span>Songs</h2>
+  <div class="songs"><div class="song"><div class="when">Background · 0:00–0:58</div><div class="t">"Original boom-bap beat" by synthesized for this video</div><div class="why">Already mixed in, no vocals, no samples.</div></div><div class="song"><div class="when">Middle · 0:14–0:24</div><div class="t">"Ether" by Nas</div><div class="why">Optional in-app pick, clean edit.</div></div><div class="song"><div class="when">Ending · 0:41–0:58</div><div class="t">"Black Republican" by Nas feat. Jay-Z</div><div class="why">Optional in-app pick.</div></div></div>
+  <div class="note">The first row is the beat already in the video. The others are optional picks from each app's licensed library.</div>
+</section>
+<section>
+  <h2><span class="n">3</span>Listen to the narration</h2>
+  <audio controls preload="none" src="files/gangstashorts_jay_nas_narration.mp3"></audio>
+</section>
+<section>
+  <h2>Double-check these</h2>
+  <ol><li>Concert: Oct 27, 2005, Continental Airlines Arena, East Rutherford, NJ. Some sources call it Power 105.1&#x27;s Powerhouse show; it was billed &quot;I Declare War.&quot;</li><li>Which songs they performed together varies by source (&quot;Dead Presidents&quot; / &quot;The World Is Yours&quot; / &quot;Dead Presidents II&quot;), so the script just says they performed together.</li><li>Jay-Z&#x27;s on-stage words are paraphrased (&quot;the beef is done&quot;); the exact quote contains profanity.</li><li>&quot;The next year Nas signs to Def Jam&quot;: signed in 2006 while Jay-Z was Def Jam president.</li><li>&quot;Black Republican&quot; appears on Nas&#x27;s Hip Hop Is Dead (Dec 2006).</li><li>Depictions, not documented facts: the basketball court fans, street cars and rooftop are illustrations; looks approximate, not likenesses.</li></ol>
+</section>
+<section>
+  <h2>Sources</h2>
+  <ul><li><a href="https://www.mtv.com/news/1512432/jay-z-and-nas-put-beef-to-sleep-in-onstage-show-of-unity/" target="_blank" rel="noopener">MTV News, &quot;Jay-Z and Nas put beef to sleep in onstage show of unity&quot;</a></li><li><a href="https://www.villagevoice.com/2005/10/28/jay-z-brings-nas-onstage-disses-no-one/" target="_blank" rel="noopener">Village Voice, &quot;Jay-Z brings Nas onstage, disses no one&quot; (Oct 28, 2005)</a></li><li><a href="https://www.xxlmag.com/the-7-biggest-moment-jay-z-nas-squash-beef/" target="_blank" rel="noopener">XXL, &quot;Jay-Z &amp; Nas squash beef&quot;</a></li><li><a href="https://www.complex.com/music/a/dimassanfiorenzo/jay-z-nas-rap-beef-history" target="_blank" rel="noopener">Complex, &quot;Jay-Z and Nas rap beef history&quot;</a></li><li><a href="https://Www.Wikipedia.org/wiki/Ether_(song)" target="_blank" rel="noopener">Ether (song), Wikipedia</a></li></ul>
+</section>
+</div></details><details class="prev"><summary>Myth busted: Dr. Dre didn&#x27;t find Eminem at the Rap Olympics · 28 Nov 2026</summary><div class="muted" style="margin-bottom:16px">Speko narration source link expired 03:44 UTC (10:44 UTC+7). The audio is saved here.</div>
+<div class="vid" data-vid="v3">
+<div class="hero">
+  <video src="files/gangstashorts_dre_eminem_FINAL.mp4" poster="files/gangstashorts_dre_eminem_poster.jpg" controls playsinline preload="none"></video>
+  <div class="side">
+    <button class="big js-save" type="button" data-path="files/gangstashorts_dre_eminem_FINAL.mp4" data-name="gangstashorts_dre_eminem_FINAL.mp4">⬇ Download finished video (14.0 MB)</button>
+    <div class="status" role="status"></div>
+    <div class="muted">gangstashorts_dre_eminem_FINAL.mp4 · MP4 · 1080×1920 · 55.5 s · narration + original beat mixed in</div>
+    <div class="note">The background beat is original (no vocals, no samples), so it's safe to post as is. If you add a song in-app, mute or lower the beat.</div>
+  </div>
+</div>
+<div class="js-sections" data-files="[{&quot;num&quot;: &quot;1&quot;, &quot;title&quot;: &quot;Video&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_dre_eminem_FINAL.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 55.5 s \u00b7 with narration + beat&quot;, &quot;desc&quot;: &quot;Finished video, ready to upload&quot;, &quot;size&quot;: &quot;14.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_FINAL.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_slide01_hook.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 01 \u00b7 hook&quot;, &quot;size&quot;: &quot;1.6 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_slide01_hook.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_slide02_rap_olympics.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 02 \u00b7 rap olympics&quot;, &quot;size&quot;: &quot;2.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_slide02_rap_olympics.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_slide03_the_intern.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 03 \u00b7 the intern&quot;, &quot;size&quot;: &quot;1.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_slide03_the_intern.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_slide04_the_mailroom.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 04 \u00b7 the mailroom&quot;, &quot;size&quot;: &quot;1.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_slide04_the_mailroom.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_slide05_dres_house.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 05 \u00b7 dres house&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_slide05_dres_house.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_slide06_the_deal.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 06 \u00b7 the deal&quot;, &quot;size&quot;: &quot;2.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_slide06_the_deal.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_slide07_the_truth.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 07 \u00b7 the truth&quot;, &quot;size&quot;: &quot;0.9 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_slide07_the_truth.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_slide08_stay_tuned.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 08 \u00b7 stay tuned&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_slide08_stay_tuned.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_silent_combined.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 55.5 s \u00b7 no audio&quot;, &quot;desc&quot;: &quot;All slides combined, silent&quot;, &quot;size&quot;: &quot;8.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_silent_combined.mp4&quot;}]}, {&quot;num&quot;: &quot;2&quot;, &quot;title&quot;: &quot;Thumbnails&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_dre_eminem_thumbnail_vertical_1080x1920.jpg&quot;, &quot;type&quot;: &quot;JPG image \u00b7 1080\u00d71920&quot;, &quot;desc&quot;: &quot;Vertical thumbnail (Shorts / Reels / TikTok cover)&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_thumbnail_vertical_1080x1920.jpg&quot;}]}, {&quot;num&quot;: &quot;3&quot;, &quot;title&quot;: &quot;Narration&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_dre_eminem_narration_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 54.8 s&quot;, &quot;desc&quot;: &quot;Narration audio (Sulafat voice)&quot;, &quot;size&quot;: &quot;1.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_narration_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_script.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Script, 130 words&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_script.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_transcript_notes.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Transcript notes: fixes, slide timing, word timestamps&quot;, &quot;size&quot;: &quot;3 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_transcript_notes.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_subtitles_srt.txt&quot;, &quot;type&quot;: &quot;Text (SRT format)&quot;, &quot;desc&quot;: &quot;Subtitle file: rename to .srt to use&quot;, &quot;size&quot;: &quot;2 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_subtitles_srt.txt&quot;}]}, {&quot;num&quot;: &quot;4&quot;, &quot;title&quot;: &quot;Copy&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_dre_eminem_copy.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;TikTok, Facebook Reels and YouTube Shorts copy (title, description, hashtags)&quot;, &quot;size&quot;: &quot;2 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_copy.txt&quot;}]}, {&quot;num&quot;: &quot;5&quot;, &quot;title&quot;: &quot;Songs&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_dre_eminem_background_beat_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 original instrumental&quot;, &quot;desc&quot;: &quot;Background beat on its own (no vocals, no samples)&quot;, &quot;size&quot;: &quot;1.3 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_background_beat_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_dre_eminem_songs.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Background beat notes + optional in-app song picks&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_dre_eminem_songs.txt&quot;}]}]"></div>
+<section class="plat">
+  <h2><span class="n">4</span>TikTok</h2><div class="field"><div class="flabel">Caption: title + description + hashtags</div><pre class="copy">Dr. Dre did NOT find Eminem at the Rap Olympics 📼
+
+1997: Eminem entered the Rap Olympics battle in LA and finished SECOND. After the battle, Interscope intern Dean Geistlinger asked him for a copy of the Slim Shady EP and passed it to label boss Jimmy Iovine. Iovine played it for Dre at his house, and Dre asked to meet him. 1998: signed to Aftermath. 1999: The Slim Shady LP made him a star ⭐ A tape and an intern did it.
+
+#gangstashorts #Eminem #DrDre #SlimShady #HipHopHistory #Aftermath #MythBusted #fyp</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy all</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>Facebook Reels</h2><div class="field"><div class="flabel">Title</div><pre class="copy">Myth Busted: Dr. Dre Didn&#x27;t Discover Eminem at the Rap Olympics</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">The real story starts with a loss. Fans say Dr. Dre discovered Eminem at the Rap Olympics, but he didn&#x27;t. In Los Angeles in 1997, a young Detroit rapper named Eminem entered the Rap Olympics battle and finished second. After the battle, an Interscope intern named Dean Geistlinger asked him for a copy of his tape, the Slim Shady EP, and passed it to the label&#x27;s boss, Jimmy Iovine. Iovine played the tape for Dr. Dre at his house. Dre had never heard of him and asked to meet him. In 1998 Dre signed Eminem to Aftermath, and in 1999 The Slim Shady LP made him a star. So Dre didn&#x27;t find him at the battle. A tape and an intern did. Follow gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #Eminem #DrDre #SlimShady #HipHopHistory #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>YouTube Shorts</h2><div class="field"><div class="flabel">Title · 71/100 characters</div><pre class="copy">Dr. Dre Didn&#x27;t Discover Eminem at the Rap Olympics: Myth Busted #Shorts</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">Dre didn&#x27;t find Eminem at the battle. A tape and an intern did.
+
+1997, Los Angeles: Eminem enters the Rap Olympics battle and finishes second (Otherwize wins).
+After the battle, Interscope intern Dean Geistlinger asks him for a copy of the Slim Shady EP and passes it to label head Jimmy Iovine.
+Iovine plays the tape for Dr. Dre at his house; Dre had never heard of him and asks to meet him.
+1998: Dre signs Eminem to Aftermath.
+1999: The Slim Shady LP makes him a star.
+
+Background beat: original instrumental, made for this video.
+Sources: Wikipedia (Rap Olympics), Rolling Stone, Highsnobiety, Far Out, AOL.
+Subscribe to gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #Shorts #Eminem #DrDre #SlimShady #HipHopHistory #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section>
+  <h2><span class="n">5</span>Songs</h2>
+  <div class="songs"><div class="song"><div class="when">Background · 0:00–0:55</div><div class="t">"Original boom-bap beat" by synthesized for this video</div><div class="why">Already mixed in (free generator; ElevenLabs credits ran out).</div></div><div class="song"><div class="when">Middle · 0:17–0:36</div><div class="t">"My Name Is" by Eminem</div><div class="why">Optional in-app pick.</div></div><div class="song"><div class="when">Ending · 0:36–0:55</div><div class="t">"Forgot About Dre" by Dr. Dre feat. Eminem</div><div class="why">Optional in-app pick.</div></div></div>
+  <div class="note">The first row is the beat already in the video. The others are optional picks from each app's licensed library.</div>
+</section>
+<section>
+  <h2><span class="n">3</span>Listen to the narration</h2>
+  <audio controls preload="none" src="files/gangstashorts_dre_eminem_narration.mp3"></audio>
+</section>
+<section>
+  <h2>Double-check these</h2>
+  <ol><li>Competing origin story: some accounts say Dre first heard Eminem on the Sway &amp; King Tech radio show. The script tells the most widely documented version (Rap Olympics → intern → Iovine → Dre), which Dre himself confirmed (&quot;I was at Jimmy&#x27;s house and he played the tape for me&quot;).</li><li>Eminem finished second at the 1997 Rap Olympics; Otherwize won.</li><li>Dean Geistlinger was a 19-year-old Interscope intern (Highsnobiety).</li><li>&quot;Dre had never heard of him and asks to meet him&quot;: the often-quoted &quot;Find him. Now.&quot; line is widely retold; the script paraphrases instead of quoting.</li><li>Signed to Aftermath in 1998 (AOL dates the anniversary to March 1998); The Slim Shady LP released February 1999.</li><li>Looks: Eminem is shown with a dark brown buzz cut in 1997–98 and bleached blond in 1999, per the era rule. Looks are approximate, not likenesses.</li><li>Depictions, not documented facts: the bus, stage door, mailroom and garage studio are illustrations; the bus riders are fictional.</li></ol>
+</section>
+<section>
+  <h2>Sources</h2>
+  <ul><li><a href="https://en.wikipedia.org/wiki/Rap_Olympics" target="_blank" rel="noopener">Rap Olympics, Wikipedia</a></li><li><a href="https://www.highsnobiety.com/p/highsnobiety-tbt-the-19-year-old-intern-who-discovered-eminem/" target="_blank" rel="noopener">Highsnobiety, &quot;The 19-year-old intern who discovered Eminem&quot;</a></li><li><a href="https://faroutmagazine.co.uk/when-dr-dre-discovered-eminem/" target="_blank" rel="noopener">Far Out, &quot;The moment Dr. Dre discovered Eminem&quot;</a></li><li><a href="https://www.rollingstone.com/music/music-lists/11-revealing-moments-from-eminems-early-days-14604/" target="_blank" rel="noopener">Rolling Stone, &quot;11 revealing moments from Eminem&#x27;s early days&quot;</a></li><li><a href="https://www.aol.com/articles/28-years-ago-today-detroit-001332222.html" target="_blank" rel="noopener">AOL, &quot;28 years ago today, a Detroit rapper was signed by Dr. Dre&quot;</a></li></ul>
+</section>
+</div></details><details class="prev"><summary>Myth busted: the B-word in &quot;99 Problems&quot; · 28 Nov 2026</summary><div class="muted" style="margin-bottom:16px">Speko narration source link expired 03:37 UTC (10:37 UTC+7). The audio is saved here.</div>
+<div class="vid" data-vid="v4">
+<div class="hero">
+  <video src="files/gangstashorts_99_problems_FINAL.mp4" poster="files/gangstashorts_99_problems_poster.jpg" controls playsinline preload="none"></video>
+  <div class="side">
+    <button class="big js-save" type="button" data-path="files/gangstashorts_99_problems_FINAL.mp4" data-name="gangstashorts_99_problems_FINAL.mp4">⬇ Download finished video (14.0 MB)</button>
+    <div class="status" role="status"></div>
+    <div class="muted">gangstashorts_99_problems_FINAL.mp4 · MP4 · 1080×1920 · 56.0 s · narration + original beat mixed in</div>
+    <div class="note">The background beat is original (no vocals, no samples), so it's safe to post as is. If you add a song in-app, mute or lower the beat.</div>
+  </div>
+</div>
+<div class="js-sections" data-files="[{&quot;num&quot;: &quot;1&quot;, &quot;title&quot;: &quot;Video&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_99_problems_FINAL.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 56.0 s \u00b7 with narration + beat&quot;, &quot;desc&quot;: &quot;Finished video, ready to upload&quot;, &quot;size&quot;: &quot;14.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_FINAL.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_slide01_hook.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 01 \u00b7 hook&quot;, &quot;size&quot;: &quot;2.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_slide01_hook.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_slide02_the_idea.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 02 \u00b7 the idea&quot;, &quot;size&quot;: &quot;1.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_slide02_the_idea.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_slide03_the_beat.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 03 \u00b7 the beat&quot;, &quot;size&quot;: &quot;1.6 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_slide03_the_beat.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_slide04_the_stop.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 04 \u00b7 the stop&quot;, &quot;size&quot;: &quot;2.7 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_slide04_the_stop.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_slide05_double_meaning.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 05 \u00b7 double meaning&quot;, &quot;size&quot;: &quot;2.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_slide05_double_meaning.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_slide06_the_grammy.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 06 \u00b7 the grammy&quot;, &quot;size&quot;: &quot;0.9 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_slide06_the_grammy.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_slide07_stay_tuned.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 07 \u00b7 stay tuned&quot;, &quot;size&quot;: &quot;0.9 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_slide07_stay_tuned.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_silent_combined.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 56.0 s \u00b7 no audio&quot;, &quot;desc&quot;: &quot;All slides combined, silent&quot;, &quot;size&quot;: &quot;8.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_silent_combined.mp4&quot;}]}, {&quot;num&quot;: &quot;2&quot;, &quot;title&quot;: &quot;Thumbnails&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_99_problems_thumbnail_vertical_1080x1920.jpg&quot;, &quot;type&quot;: &quot;JPG image \u00b7 1080\u00d71920&quot;, &quot;desc&quot;: &quot;Vertical thumbnail (Shorts / Reels / TikTok cover)&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_thumbnail_vertical_1080x1920.jpg&quot;}]}, {&quot;num&quot;: &quot;3&quot;, &quot;title&quot;: &quot;Narration&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_99_problems_narration_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 55.3 s&quot;, &quot;desc&quot;: &quot;Narration audio (Sulafat voice)&quot;, &quot;size&quot;: &quot;1.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_narration_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_script.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Script, 138 words&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_script.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_transcript_notes.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Transcript notes: fixes, slide timing, word timestamps&quot;, &quot;size&quot;: &quot;3 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_transcript_notes.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_subtitles_srt.txt&quot;, &quot;type&quot;: &quot;Text (SRT format)&quot;, &quot;desc&quot;: &quot;Subtitle file: rename to .srt to use&quot;, &quot;size&quot;: &quot;2 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_subtitles_srt.txt&quot;}]}, {&quot;num&quot;: &quot;4&quot;, &quot;title&quot;: &quot;Copy&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_99_problems_copy.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;TikTok, Facebook Reels and YouTube Shorts copy (title, description, hashtags)&quot;, &quot;size&quot;: &quot;3 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_copy.txt&quot;}]}, {&quot;num&quot;: &quot;5&quot;, &quot;title&quot;: &quot;Songs&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_99_problems_background_beat_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 original instrumental&quot;, &quot;desc&quot;: &quot;Background beat on its own (no vocals, no samples)&quot;, &quot;size&quot;: &quot;1.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_background_beat_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_99_problems_songs.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Background beat notes + optional in-app song picks&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_99_problems_songs.txt&quot;}]}]"></div>
+<section class="plat">
+  <h2><span class="n">4</span>TikTok</h2><div class="field"><div class="flabel">Caption: title + description + hashtags</div><pre class="copy">You&#x27;ve been hearing the &quot;99 Problems&quot; hook wrong 🐕
+
+Comedian Chris Rock pitched flipping Ice-T&#x27;s 1993 &quot;99 Problems,&quot; Rick Rubin built the rock-heavy beat, and Jay-Z dropped it in 2004. The second verse is based on a real 1990s traffic stop in New Jersey, and in that verse the B-word is the police drug-sniffing dog 🚔 In the last verse it means a coward. Jay-Z explained the double meaning himself in a 2010 talk with Cornel West. The song won the Grammy for Best Rap Solo Performance 🏆
+
+#gangstashorts #JayZ #99Problems #HipHopHistory #TheBlackAlbum #RickRubin #MythBusted #fyp</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy all</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>Facebook Reels</h2><div class="field"><div class="flabel">Title</div><pre class="copy">Myth Busted: The Real Meaning of Jay-Z&#x27;s &quot;99 Problems&quot; Hook</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">You&#x27;ve been hearing this hook wrong. Most fans think the B-word in &quot;99 Problems&quot; means a woman, but Jay-Z says it doesn&#x27;t. It started with comedian Chris Rock, who pitched the idea of flipping Ice-T&#x27;s 1993 song &quot;99 Problems.&quot; Producer Rick Rubin built a hard, rock-heavy beat, and in 2004 Jay-Z released it as a single from The Black Album. The second verse is based on a real experience from the 1990s: a traffic stop in New Jersey, where the officer wants to search the car and calls for a police dog. That drug-sniffing dog is the problem in the hook. In the last verse, the word means a coward. Jay-Z explained the double meaning himself in a 2010 talk with Cornel West, and the song won the Grammy for Best Rap Solo Performance. Follow gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #JayZ #99Problems #HipHopHistory #RickRubin #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>YouTube Shorts</h2><div class="field"><div class="flabel">Title · 67/100 characters</div><pre class="copy">The Real Meaning of Jay-Z&#x27;s &quot;99 Problems&quot; Hook: Myth Busted #Shorts</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">Most fans think the B-word in &quot;99 Problems&quot; means a woman. Jay-Z says it doesn&#x27;t.
+
+1993: Ice-T releases his own &quot;99 Problems.&quot;
+Comedian Chris Rock pitches the idea of flipping it; Rick Rubin produces a hard, rock-heavy beat.
+Apr 2004: Jay-Z releases &quot;99 Problems&quot; as a single from The Black Album.
+Verse 2 is based on a real 1990s traffic stop in New Jersey. There, the B-word is the police drug-sniffing dog. In the last verse it means a coward.
+2010: Jay-Z explains the double meaning in a talk with Cornel West.
+The song won the Grammy for Best Rap Solo Performance.
+
+Background beat: original instrumental, made for this video.
+Sources: Wikipedia, NME, American Songwriter, Caleb Mason&#x27;s law review article.
+Subscribe to gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #Shorts #JayZ #99Problems #HipHopHistory #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section>
+  <h2><span class="n">5</span>Songs</h2>
+  <div class="songs"><div class="song"><div class="when">Background · 0:00–0:56</div><div class="t">"Original boom-bap beat" by made for this video</div><div class="why">Already mixed in, no vocals, no samples.</div></div><div class="song"><div class="when">Opening · 0:00–0:16</div><div class="t">"99 Problems" by Ice-T</div><div class="why">Optional in-app pick: the 1993 original.</div></div><div class="song"><div class="when">Middle · 0:16–0:38</div><div class="t">"99 Problems" by Jay-Z</div><div class="why">Optional, clean edit.</div></div></div>
+  <div class="note">The first row is the beat already in the video. The others are optional picks from each app's licensed library.</div>
+</section>
+<section>
+  <h2><span class="n">3</span>Listen to the narration</h2>
+  <audio controls preload="none" src="files/gangstashorts_99_problems_narration.mp3"></audio>
+</section>
+<section>
+  <h2>Double-check these</h2>
+  <ol><li>&quot;The B-word doesn&#x27;t mean a woman&quot;: Jay-Z says it&#x27;s a double meaning. Per Wikipedia (citing his 2010 talk with Cornel West), in the second verse it&#x27;s the police dog and in the third verse a coward. The hook in other verses is open to interpretation; the script only says what Jay-Z explained.</li><li>&quot;Based on a real experience from the 1990s in New Jersey&quot;: Wikipedia&#x27;s wording. Some retellings say 1994; the script doesn&#x27;t give a year.</li><li>&quot;Drug-sniffing dog&quot;: the police K-9 in the verse. The video doesn&#x27;t show or glamorize drugs.</li><li>Chris Rock&#x27;s idea: Rick Rubin&#x27;s account (NME). Ice-T&#x27;s 1993 song came first; Ice-T has said the phrase originally came from Brother Marquis of 2 Live Crew.</li><li>Release: recorded July 2003 on The Black Album (Nov 2003); released as a single April 27, 2004.</li><li>Grammy: Best Rap Solo Performance at the 47th Grammy Awards (2005).</li><li>Depictions, not documented facts: the karaoke bar, comedy club, amp room, roadside scene, talk stage and press wall are illustrations. Looks are approximate, not likenesses; the trophy is generic (no Grammy gramophone).</li></ol>
+</section>
+<section>
+  <h2>Sources</h2>
+  <ul><li><a href="https://en.wikipedia.org/wiki/99_Problems" target="_blank" rel="noopener">99 Problems, Wikipedia</a></li><li><a href="https://www.nme.com/news/music/various-artists-2237-1240908" target="_blank" rel="noopener">NME, Rick Rubin on how Chris Rock came up with the idea for &quot;99 Problems&quot;</a></li><li><a href="https://americansongwriter.com/meaning-behind-jay-zs-99-problems" target="_blank" rel="noopener">American Songwriter, &quot;The meaning behind Jay-Z&#x27;s 99 Problems&quot;</a></li><li><a href="https://stuff.mit.edu/afs/sipb.mit.edu/admin/text/LJ56-2_Mason_Article.pdf" target="_blank" rel="noopener">Caleb Mason, law review article on the verse&#x27;s traffic stop (PDF)</a></li><li><a href="https://www.complex.com/music/a/tara-mahadevan/ice-t-jay-z-ask-about-99-problems-interpolation-beef" target="_blank" rel="noopener">Complex, Ice-T on Jay-Z and &quot;99 Problems&quot;</a></li></ul>
+</section>
+</div></details><details class="prev"><summary>Myth busted: Tupac and Biggie were friends first · 28 Nov 2026</summary><div class="muted" style="margin-bottom:16px">Speko narration source link expired 03:32 UTC (10:32 UTC+7). The audio is saved here.</div>
+<div class="vid" data-vid="v5">
+<div class="hero">
+  <video src="files/gangstashorts_biggie_tupac_FINAL.mp4" poster="files/gangstashorts_biggie_tupac_poster.jpg" controls playsinline preload="none"></video>
+  <div class="side">
+    <button class="big js-save" type="button" data-path="files/gangstashorts_biggie_tupac_FINAL.mp4" data-name="gangstashorts_biggie_tupac_FINAL.mp4">⬇ Download finished video (14.7 MB)</button>
+    <div class="status" role="status"></div>
+    <div class="muted">gangstashorts_biggie_tupac_FINAL.mp4 · MP4 · 1080×1920 · 55.9 s · narration + original beat mixed in</div>
+    <div class="note">The background beat is original (no vocals, no samples), so it's safe to post as is. If you add a song in-app, mute or lower the beat.</div>
+  </div>
+</div>
+<div class="js-sections" data-files="[{&quot;num&quot;: &quot;1&quot;, &quot;title&quot;: &quot;Video&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_biggie_tupac_FINAL.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 55.9 s \u00b7 with narration + beat&quot;, &quot;desc&quot;: &quot;Finished video, ready to upload&quot;, &quot;size&quot;: &quot;14.7 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_FINAL.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_slide01_hook.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 01 \u00b7 hook&quot;, &quot;size&quot;: &quot;1.5 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_slide01_hook.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_slide02_los_angeles.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 02 \u00b7 los angeles&quot;, &quot;size&quot;: &quot;2.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_slide02_los_angeles.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_slide03_stay_with_puff.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 03 \u00b7 stay with puff&quot;, &quot;size&quot;: &quot;2.3 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_slide03_stay_with_puff.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_slide04_the_garden.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 04 \u00b7 the garden&quot;, &quot;size&quot;: &quot;2.5 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_slide04_the_garden.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_slide05_manhattan_1994.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 05 \u00b7 manhattan 1994&quot;, &quot;size&quot;: &quot;1.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_slide05_manhattan_1994.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_slide06_the_split.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 06 \u00b7 the split&quot;, &quot;size&quot;: &quot;0.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_slide06_the_split.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_slide07_stay_tuned.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 07 \u00b7 stay tuned&quot;, &quot;size&quot;: &quot;0.9 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_slide07_stay_tuned.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_silent_combined.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 1080\u00d71920 \u00b7 55.9 s \u00b7 no audio&quot;, &quot;desc&quot;: &quot;All slides combined, silent&quot;, &quot;size&quot;: &quot;8.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_silent_combined.mp4&quot;}]}, {&quot;num&quot;: &quot;2&quot;, &quot;title&quot;: &quot;Thumbnails&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_biggie_tupac_thumbnail_vertical_1080x1920.jpg&quot;, &quot;type&quot;: &quot;JPG image \u00b7 1080\u00d71920&quot;, &quot;desc&quot;: &quot;Vertical thumbnail (Shorts / Reels / TikTok cover)&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_thumbnail_vertical_1080x1920.jpg&quot;}]}, {&quot;num&quot;: &quot;3&quot;, &quot;title&quot;: &quot;Narration&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_biggie_tupac_narration_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 55.2 s&quot;, &quot;desc&quot;: &quot;Narration audio (Sulafat voice)&quot;, &quot;size&quot;: &quot;1.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_narration_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_script.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Script, 136 words&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_script.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_transcript_notes.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Transcript notes: fixes, slide timing, word timestamps&quot;, &quot;size&quot;: &quot;3 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_transcript_notes.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_subtitles_srt.txt&quot;, &quot;type&quot;: &quot;Text (SRT format)&quot;, &quot;desc&quot;: &quot;Subtitle file: rename to .srt to use&quot;, &quot;size&quot;: &quot;2 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_subtitles_srt.txt&quot;}]}, {&quot;num&quot;: &quot;4&quot;, &quot;title&quot;: &quot;Copy&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_biggie_tupac_copy.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;TikTok, Facebook Reels and YouTube Shorts copy (title, description, hashtags)&quot;, &quot;size&quot;: &quot;3 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_copy.txt&quot;}]}, {&quot;num&quot;: &quot;5&quot;, &quot;title&quot;: &quot;Songs&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_biggie_tupac_background_beat_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 original instrumental&quot;, &quot;desc&quot;: &quot;Background beat on its own (no vocals, no samples)&quot;, &quot;size&quot;: &quot;1.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_background_beat_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_biggie_tupac_songs.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Background beat notes + optional in-app song picks&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_biggie_tupac_songs.txt&quot;}]}]"></div>
+<section class="plat">
+  <h2><span class="n">4</span>TikTok</h2><div class="field"><div class="flabel">Caption: title + description + hashtags</div><pre class="copy">Tupac and Biggie were FRIENDS first 💔
+
+1993: Tupac kept playing Biggie&#x27;s debut single and gave him a bottle of Hennessy. Biggie reportedly crashed at Pac&#x27;s LA house and even asked him to be his manager. Pac said: stay with Puff, he&#x27;ll make you a star. That October they freestyled side by side at Madison Square Garden with Big Daddy Kane. Then came the November 1994 Manhattan studio shooting. Tupac came to believe Biggie&#x27;s camp was involved; Biggie always denied it. The friendship never recovered 🕊️
+
+#gangstashorts #Tupac #Biggie #2Pac #NotoriousBIG #HipHopHistory #90sHipHop #MythBusted #fyp</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy all</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>Facebook Reels</h2><div class="field"><div class="flabel">Title</div><pre class="copy">Myth Busted: Tupac and Biggie Were Friends Before the Beef</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">Few people know this: before the most famous beef in hip hop, Tupac and Biggie were friends. In 1993 in Los Angeles, a young Brooklyn rapper named Biggie Smalls met Tupac, who kept playing Biggie&#x27;s debut single and handed him a bottle of Hennessy. When Biggie visited LA he reportedly crashed at Tupac&#x27;s house, and he even asked Tupac to be his manager. Tupac said no: stay with Puff, he&#x27;ll make you a star. That October, Big Daddy Kane brought them both on stage at Madison Square Garden and they freestyled side by side, and they also recorded &quot;Runnin&#x27;&quot; together. Then in November 1994, Tupac was shot in the lobby of a Manhattan studio and came to believe Biggie&#x27;s camp was involved. Biggie always denied it, and the friendship never recovered. Follow gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #Tupac #Biggie #NotoriousBIG #HipHopHistory #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>YouTube Shorts</h2><div class="field"><div class="flabel">Title · 56/100 characters</div><pre class="copy">Tupac and Biggie Were Friends First: Myth Busted #Shorts</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">Before the most famous beef in hip hop, Tupac and Biggie were friends.
+
+1993, Los Angeles: Biggie meets Tupac, who keeps playing Biggie&#x27;s debut single and gives him a bottle of Hennessy (per Biggie&#x27;s 1996 Vibe interview).
+Biggie reportedly stays at Tupac&#x27;s LA house and asks him to be his manager. Tupac declines: &quot;Stay with Puff. He&#x27;ll make you a star.&quot;
+Oct 1993: Big Daddy Kane brings both on stage at Madison Square Garden for a famous freestyle.
+They also record &quot;Runnin&#x27;&quot; together.
+Nov 30, 1994: Tupac is shot in the lobby of Quad Studios in Manhattan and comes to believe Biggie&#x27;s camp was involved. Biggie always denied it.
+
+Background beat: original instrumental, made for this video.
+Sources: Vibe (1996), Capital XTRA, Vice, Biography.com, Rock The Bells, Wikipedia.
+Subscribe to gangstashorts for more Hip Hop legends&#x27; stories!</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #Shorts #Tupac #Biggie #NotoriousBIG #HipHopHistory #MythBusted</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section>
+  <h2><span class="n">5</span>Songs</h2>
+  <div class="songs"><div class="song"><div class="when">Background · 0:00–0:56</div><div class="t">"Original boom-bap beat" by made for this video</div><div class="why">Already mixed in, no vocals, no samples.</div></div><div class="song"><div class="when">Middle · 0:17–0:39</div><div class="t">"Runnin&#x27; (From tha Police)" by 2Pac &amp; The Notorious B.I.G.</div><div class="why">Optional in-app pick: the track they made together.</div></div><div class="song"><div class="when">Ending · 0:39–0:56</div><div class="t">"Runnin&#x27; (Dying to Live)" by 2Pac feat. The Notorious B.I.G.</div><div class="why">Optional, somber close.</div></div></div>
+  <div class="note">The first row is the beat already in the video. The others are optional picks from each app's licensed library.</div>
+</section>
+<section>
+  <h2><span class="n">3</span>Listen to the narration</h2>
+  <audio controls preload="none" src="files/gangstashorts_biggie_tupac_narration.mp3"></audio>
+</section>
+<section>
+  <h2>Double-check these</h2>
+  <ol><li>Where they first met: most accounts say Los Angeles in 1993 (often the set of &quot;Poetic Justice&quot;); Vice gives a different account (an introduction leading to a visit to Tupac&#x27;s house). The script only says they met in Los Angeles in 1993.</li><li>The debut single + Hennessy story comes from Biggie&#x27;s own 1996 Vibe interview, retold by later outlets.</li><li>&quot;Crashed at Tupac&#x27;s house&quot;: widely retold but secondhand, so the script says &quot;reportedly&quot;.</li><li>The manager request and &quot;Stay with Puff, he&#x27;ll make you a star&quot; come from Ben Westhoff&#x27;s book Original Gangstas as retold by Cheat Sheet.</li><li>Madison Square Garden freestyle: 1993 Budweiser Superfest, listed as Oct 24, 1993; one DJ Booth piece says 1994. Script says &quot;That October&quot;.</li><li>&quot;Runnin&#x27;&quot;: recording date is disputed (Nov 1993 vs 1994), so the script gives no date. Released 1995.</li><li>Nov 30, 1994 Quad Studios shooting: Tupac believed Biggie&#x27;s camp was involved; that was never proven and Biggie always denied it. Non-graphic in the video (police lights outside the building only).</li><li>Depictions, not documented facts: the Brooklyn stoop, LA backyard, living room, police officer and onlookers are illustrations. Looks are approximate, not likenesses. The bottle is drawn without a brand label.</li></ol>
+</section>
+<section>
+  <h2>Sources</h2>
+  <ul><li><a href="https://capitalxtra.com/features/lists/complete-history-of-tupac-and-biggie-relationship" target="_blank" rel="noopener">Capital XTRA, &quot;The complete history of Tupac and Biggie&#x27;s complicated relationship&quot;</a></li><li><a href="https://www.vice.com/en/article/tupac-biggie-friends-to-foes/" target="_blank" rel="noopener">Vice, &quot;Tupac and Biggie: friends to foes&quot;</a></li><li><a href="https://www.biography.com/musicians/biggie-tupac-friends-rivals-east-coast-west-coast" target="_blank" rel="noopener">Biography.com, &quot;Biggie and Tupac: friends, rivals&quot;</a></li><li><a href="https://www.cheatsheet.com/entertainment/notorious-big-wanted-tupac-shakur-to-be-his-manager.html/" target="_blank" rel="noopener">Cheat Sheet, &quot;Notorious B.I.G. wanted Tupac Shakur to be his manager&quot; (citing Ben Westhoff, Original Gangstas)</a></li><li><a href="https://rockthebells.com/articles/big-daddy-kane-biggie-tupac-freestyle-story" target="_blank" rel="noopener">Rock The Bells, Big Daddy Kane on the Biggie &amp; Tupac freestyle</a></li><li><a href="https://www.Wikipedia.org/wiki/Runnin%27_from_tha_Police" target="_blank" rel="noopener">Runnin&#x27; (From tha Police), Wikipedia</a></li><li><a href="https://www.musicgrotto.com/tupac-biggie-beef-friendship-rivalry-explored" target="_blank" rel="noopener">Music Grotto, &quot;How Tupac and Biggie went from friends to enemies&quot;</a></li></ul>
+</section>
+</div></details>
+</div>
+<script>
+let downloadsP = null;
+function getDownloads() {
+  if (!downloadsP) downloadsP = (window.claude && window.claude.use) ? window.claude.use('downloads') : Promise.resolve(null);
+  return downloadsP;
+}
+async function save(path, name, btn, st) {
+  btn.disabled = true; st.textContent = 'Preparing…';
+  try {
+    const dl = await getDownloads();
+    if (!dl) { st.textContent = 'Downloads are not available in this view. Open the page on claude.ai in a browser.'; return; }
+    const res = await fetch(path);
+    if (!res.ok) throw { message: 'File could not be loaded (' + res.status + ').' };
+    const blob = await res.blob();
+    st.textContent = 'Confirm the save in the prompt.';
+    await dl.save({ filename: name, data: blob });
+    st.textContent = 'Saved.';
+  } catch (e) {
+    const c = e && e.code;
+    st.textContent = c === 'declined' ? 'Save cancelled.' : c === 'rate_limited' ? 'Another save is in progress. Try again in a moment.'
+      : c === 'host_unavailable' ? 'This app cannot save files. Open the page in a browser or on a computer.'
+      : (e && e.message) ? e.message : 'Save failed. Try again.';
+  } finally { btn.disabled = false; }
+}
+for (const host of document.querySelectorAll('.js-sections')) {
+  const DATA = JSON.parse(host.dataset.files);
+  for (const s of DATA) {
+    const sec = document.createElement('section');
+    const h = document.createElement('h2');
+    const n = document.createElement('span'); n.className = 'n'; n.textContent = s.num;
+    h.append(n, document.createTextNode(s.title + (s.num === '4' || s.num === '5' ? ' (file)' : '')));
+    const list = document.createElement('div'); list.className = 'files';
+    for (const f of s.files) {
+      const row = document.createElement('div'); row.className = 'file';
+      const info = document.createElement('div');
+      const d = document.createElement('div'); d.className = 'desc'; d.textContent = f.desc;
+      const nm = document.createElement('div'); nm.className = 'name'; nm.textContent = f.name;
+      const ty = document.createElement('div'); ty.className = 'type'; ty.textContent = f.type + ' · ' + f.size + ' · link does not expire';
+      const st = document.createElement('div'); st.className = 'status'; st.setAttribute('role', 'status');
+      info.append(d, nm, ty, st);
+      const b = document.createElement('button'); b.className = 'dl'; b.type = 'button'; b.textContent = 'Download';
+      b.addEventListener('click', () => save(f.path, f.name, b, st));
+      row.append(info, b); list.append(row);
+    }
+    sec.append(h, list); host.append(sec);
+  }
+}
+for (const b of document.querySelectorAll('.js-save')) {
+  b.addEventListener('click', () => save(b.dataset.path, b.dataset.name, b, b.nextElementSibling));
+}
+for (const b of document.querySelectorAll('.js-copy')) {
+  b.addEventListener('click', async () => {
+    const pre = (b.closest('.field') || b.closest('section')).querySelector('pre');
+    const st = b.parentElement.querySelector('.status');
+    try { await navigator.clipboard.writeText(pre.textContent); st.textContent = 'Copied.'; }
+    catch { const r = document.createRange(); r.selectNodeContents(pre);
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r); st.textContent = 'Selected. Press Ctrl+C or Cmd+C to copy.'; }
+  });
+}
+</script>

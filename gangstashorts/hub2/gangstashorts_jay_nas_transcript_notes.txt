@@ -1,0 +1,67 @@
+GANGSTASHORTS — MYTH BUSTED: JAY-Z AND NAS ARE STILL BEEFING — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat', soft New York tour-guide delivery
+Edit: pauses trimmed to 0.5 s, no tempo change. Narration 57.5 s; video 57.9 s + 0.3 s cover frame = 58.2 s.
+Music: original boom-bap instrumental (ElevenLabs Music), mixed to the gangstashorts audio standard (-14 LUFS, beat 15-19 dB under the voice).
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio. SRT times include the 0.3 s cover frame.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  'Gangster Shorts' -> gangstashorts
+  'Hot 97 Summer Jam' -> Hot 97's Summer Jam
+
+HOOK STYLE (random this time): "Here's the plot twist nobody saw coming:"
+
+SLIDE TIMING (seconds, before the cover frame):
+  01_hook                   0.00 –   7.20   PLOT TWIST
+  02_summer_jam             7.20 –  13.75   SUMMER JAM
+  03_takeover_ether        13.75 –  24.10   THE BEEF
+  04_i_declare_war         24.10 –  41.40   THE PEACE
+  05_label_mates           41.40 –  53.80   LABEL MATES
+  06_stay_tuned            53.80 –  57.90   STAY TUNED
+
+SUBTITLE LINES:
+    0.00 →   0.97  Here's the plot twist
+    0.95 →   2.77  nobody saw coming: the
+    2.75 →   4.47  Jay-Z and Nas beef
+    4.45 →   5.37  is over,
+    5.35 →   5.97  and it has been
+    5.95 →   7.15  for years.
+    7.25 →   8.77  It starts in 2001,
+    8.75 →  10.17  at Hot 97's Summer
+   10.15 →  10.87  Jam,
+   10.85 →  12.27  where Jay-Z first aims
+   12.25 →  13.75  lines at Nas.
+   13.75 →  14.97  Then Jay-Z puts it
+   14.95 →  16.85  on record with "Takeover."
+   16.85 →  18.57  Nas answers with "Ether,"
+   18.55 →  19.27  one of the most
+   19.25 →  21.55  famous diss tracks ever.
+   21.55 →  22.77  For four years,
+   22.75 →  24.17  fans pick sides.
+   24.15 →  24.57  Then,
+   24.55 →  25.97  on October 27th,
+   25.95 →  27.37  2005,
+   27.35 →  28.67  Jay-Z headlines a New
+   28.65 →  30.27  Jersey concert billed as
+   30.25 →  32.63  "I Declare War." Everyone
+   32.61 →  34.03  expects fireworks.
+   34.01 →  34.93  Instead,
+   34.91 →  36.91  Jay brings out Nas.
+   36.91 →  38.23  They perform together,
+   38.21 →  39.13  and Jay tells the
+   39.11 →  40.53  crowd the beef is
+   40.51 →  41.31  done.
+   41.41 →  42.43  The next year,
+   42.41 →  43.43  Nas signs to Def
+   43.41 →  44.03  Jam,
+   44.01 →  45.03  where Jay-Z is the
+   45.01 →  45.93  president.
+   45.91 →  47.53  And on Nas's 2006
+   47.51 →  48.13  album,
+   48.11 →  49.53  they finally team up
+   49.51 →  51.41  on "Black Republican."
+   51.41 →  52.93  From rivals to label
+   52.91 →  53.81  mates.
+   53.81 →  55.33  Stay tuned to gangstashorts
+   55.31 →  56.23  for more Hip Hop
+   56.21 →  57.71  legends' stories!

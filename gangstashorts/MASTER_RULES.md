@@ -115,3 +115,10 @@ Done: #1 first rap record, #10 Eminem saved Rihanna. Remaining: #2 Kool Herc inv
 ## 15. PROJECT FILES (for the next session)
 - Everything lives in /home/user/gangstashorts: engine/ (renderer, scenes_*.py, audit_faces.py, thumb_overlay.py, mix_audio.py, channel_kit.py), build_final.sh, page_gen.py, videos.json (hub data), history.json (used hooks, hook styles, settings, music), RULES_ADDENDUM.md (dated rule log), this MASTER_RULES.md.
 - Cloud environment "gangstashorts" allows www.canva.com, media.canva.com, export-download.canva.com, elevenlabsusercontent.com.
+
+## Growth reports + monetization coaching (added 28 Nov 2026)
+- After every scheduled post: check it went live on TikTok, Facebook and YouTube, then send a short growth report: YouTube subscribers/views (vidIQ channel analytics), TikTok followers/likes (vidIQ TikTok profile), the new post's early numbers where available, the change since the last snapshot, and progress toward each platform's monetization target. Log every snapshot in GROWTH_LOG.md.
+- Each report ends with 1–3 concrete suggestions (topics that performed, hooks, posting times, length, captions) until the channel is monetized; after that, recommendations to grow earnings. The owner plans to reinvest earnings into this channel and a second channel.
+- Facebook Page analytics aren't readable with the current tools; report Facebook as "posted" with the link.
+## Download hubs (added 28 Nov 2026)
+- Every video's full material (final MP4, slides, silent video, thumbnail, narration, script, subtitles, copy, songs, sources, beat) stays on the private, non-expiring download hubs: Hub 1 https://claude.ai/artifact/CRSqAkckGZAJQ3z2tf2j2d (first 6 videos + channel kit + rules) and Hub 2 https://claude.ai/artifact/9QYkTqUqPsGfmtfqeKCkkq (from Tupac & Biggie on). Start Hub 3 when Hub 2 nears 256 MB; every hub links to the others.

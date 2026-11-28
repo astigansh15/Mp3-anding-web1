@@ -132,7 +132,9 @@ def channel_kit():
              ('gangstashorts_channel_watermark_150x150.png', 'PNG image · 150×150 · transparent', 'Video watermark (Branding → Video watermark)'),
              ('gangstashorts_channel_text.txt', 'Text', 'Channel name, handles, description, keywords, links + checklist'),
              ('gangstashorts_MASTER_RULES.txt', 'Text (Markdown)', 'MASTER RULES: every current gangstashorts rule in one file'),
-             ('gangstashorts_rules_log.txt', 'Text (Markdown)', 'Rule log: every rule addition, dated')]
+             ('gangstashorts_rules_log.txt', 'Text (Markdown)', 'Rule log: every rule addition, dated'),
+             ('gangstashorts_GROWTH_LOG.txt', 'Text (Markdown)', 'Growth log: channel stats after every post + monetization targets'),
+             ('gangstashorts_POSTING_QUEUE.txt', 'Text (Markdown)', 'Posting schedule: what goes out when, on all 3 platforms')]
     rows = [dict(name=n, type=t, desc=d, size=size(n), path='files/' + n) for n, t, d in names if os.path.exists(os.path.join(F, n))]
     if not rows:
         return ''

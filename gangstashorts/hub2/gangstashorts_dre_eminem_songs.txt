@@ -1,0 +1,11 @@
+BACKGROUND MUSIC (already in the video)
+An ORIGINAL instrumental made for this video: boom-bap in the Wu-Tang style (dusty minor piano stabs, swung drums, deep bass,
+kung-fu string swells, vinyl crackle, 90 BPM), triumphant mood for an underdog story. No vocals, no lyrics, no samples.
+ElevenLabs Music credits ran out, so this one was synthesized from scratch with gangstashorts' own free beat generator
+(engine/beatmaker.py). Mixed to the gangstashorts standard (-14 LUFS, beat 15-19 dB under the voice).
+The beat on its own: gangstashorts_dre_eminem_background_beat_audio.mp4
+
+OPTIONAL IN-APP SONG PICKS (add from each app's licensed library; if you add one, lower or mute the baked-in beat):
+1. OPENING (0:00–0:17, bus debate → Rap Olympics): "Just Don't Give a F***" by Eminem (Slim Shady EP era) — use a clean edit, or skip for "My Name Is".
+2. MIDDLE (0:17–0:36, intern → mailroom → Dre's house): "My Name Is" by Eminem (1999) — the single that broke him, produced by Dr. Dre.
+3. ENDING (0:36–0:56, the deal → the truth → outro): "Forgot About Dre" by Dr. Dre feat. Eminem (1999).

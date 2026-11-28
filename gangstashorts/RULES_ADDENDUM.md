@@ -61,3 +61,10 @@
 - Target 3 videos/day on TikTok + Facebook Page + YouTube Shorts (start at 2/day until a 7-day backlog exists). Slots: 12:00 pm, 5:00 pm, 8:00 pm US Eastern (2/day: 12:00 pm and 7:00 pm ET).
 - Posting is batched: one approval ("post it") schedules a whole batch with the standing settings; no per-video questions.
 - Produce in batches of 3-6 per session, keep a queue, never skip fact-checks/audits to hit the number. Back up the project to GitHub so resets don't lose the engine.
+
+## Growth reports + monetization coaching (added 28 Nov 2026)
+- After every scheduled post: check it went live on TikTok, Facebook and YouTube, then send a short growth report: YouTube subscribers/views (vidIQ channel analytics), TikTok followers/likes (vidIQ TikTok profile), the new post's early numbers where available, the change since the last snapshot, and progress toward each platform's monetization target. Log every snapshot in GROWTH_LOG.md.
+- Each report ends with 1–3 concrete suggestions (topics that performed, hooks, posting times, length, captions) until the channel is monetized; after that, recommendations to grow earnings. The owner plans to reinvest earnings into this channel and a second channel.
+- Facebook Page analytics aren't readable with the current tools; report Facebook as "posted" with the link.
+## Download hubs (added 28 Nov 2026)
+- Every video's full material (final MP4, slides, silent video, thumbnail, narration, script, subtitles, copy, songs, sources, beat) stays on the private, non-expiring download hubs: Hub 1 https://claude.ai/artifact/CRSqAkckGZAJQ3z2tf2j2d (first 6 videos + channel kit + rules) and Hub 2 https://claude.ai/artifact/9QYkTqUqPsGfmtfqeKCkkq (from Tupac & Biggie on). Start Hub 3 when Hub 2 nears 256 MB; every hub links to the others.
