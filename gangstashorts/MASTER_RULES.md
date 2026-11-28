@@ -125,3 +125,6 @@ Done: #1 first rap record, #10 Eminem saved Rihanna. Remaining: #2 Kool Herc inv
 
 ## "growth" command
 - When the user says **"growth"**, immediately give the channel report: YouTube analytics for UCvh4BlNf4XD8e_Gu95cgWhw (last 28 days views, engaged views, subs gained/lost, top videos), TikTok profile @gangstashorts (followers, likes, videos), the posting status of the latest posts, change vs the last row of GROWTH_LOG.md, progress toward each monetization target, and 1-3 next-step suggestions. Append the snapshot to GROWTH_LOG.md. Keep it short and simple.
+
+## Standing posting approval (2026-11-28)
+- The user said: "post all according to the schedule dont ask me pls". Every finished video is published straight to TikTok, YouTube Shorts and Facebook Reels at its scheduled slot with no confirmation question. Only report afterwards (post check + growth report).

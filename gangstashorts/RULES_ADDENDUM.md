@@ -71,3 +71,6 @@
 
 ## 2026-11-28 — "growth" command
 - Saying "growth" = instant channel report (YouTube + TikTok stats, latest post status, change since last report, monetization progress, 1-3 suggestions), logged to GROWTH_LOG.md.
+
+## 2026-11-28 — Standing posting approval
+- "post all according to the schedule dont ask me pls": publish every finished video at its slot on all 3 platforms without asking; report after.
