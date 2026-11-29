@@ -1,0 +1,223 @@
+[   0.0-   2.9] This man was locked in solitary confinement for eight months
+[   2.9-   6.0] because he said a judge was told he could start a nuclear war
+[   6.0-   7.4] just by whistling into a phone.
+[   7.4-   8.6] For more than two years,
+[   8.6-  10.4] he was the most wanted hacker in America.
+[  10.4-  12.4] The FBI chased him across the country
+[  12.4-  14.0] and he was always one step ahead.
+[  14.0-  16.1] In the end, it wasn't the FBI that caught him.
+[  16.1-  17.3] And what he did after prison
+[  17.3-  18.7] is the craziest part of the story.
+[  18.7-  21.9] His name was Kevin Mitnick, Los Angeles, the 1970s.
+[  21.9-  24.6] Kevin is 12 years old and he has no money for the bus.
+[  24.6-  27.3] So he walks up to a bus driver and asks a simple question.
+[  27.3-  29.0] Where can I buy one of those ticket punches?
+[  29.0-  30.8] It's for a school project, the driver tells him.
+[  30.8-  32.0] Kevin buys the punch,
+[  32.0-  34.0] digs used transfer tickets out of a dumpster
+[  34.0-  36.2] and rides every bus in Los Angeles for free.
+[  36.2-  38.2] He didn't break anything, he didn't steal anything.
+[  38.2-  40.4] He just asked the right person the right question.
+[  40.4-  42.1] Most people would have just paid for the ticket.
+[  42.1-  43.9] Kevin wanted to know how the system worked
+[  43.9-  44.8] and how to get around it.
+[  44.8-  46.4] And that became his greatest weapon.
+[  46.4-  48.6] Hackers have a name for it, social engineering.
+[  48.6-  50.3] Forget the code, hack the people
+[  50.3-  52.0] because the weakest lock in any building
+[  52.0-  53.4] is the person holding the key.
+[  53.4-  55.6] At home, he spends hours on a ham radio
+[  55.6-  57.3] talking to strangers all over the world.
+[  57.3-  59.1] He gives himself a nickname, Condor,
+[  59.1-  61.4] after a movie hero who outsmarts the CIA
+[  61.4-  63.1] and spends the whole film on the run.
+[  63.1-  65.7] He had no idea how close that would come to his own life.
+[  65.7-  67.2] Then Kevin discovers the telephone.
+[  67.2-  68.7] In the 70s, the phone network
+[  68.7-  70.2] is the biggest machine on the planet
+[  70.2-  72.1] and a group of teenagers called phone freaks
+[  72.1-  73.1] have learned how to play it.
+[  73.1-  75.2] They can make free calls to anywhere in the world
+[  75.2-  76.7] and play pranks on the whole system.
+[  76.7-  78.5] Kevin joins them and he learns fast.
+[  78.5-  80.7] He learns how the phone company works from the inside.
+[  80.7-  82.8] Which buttons to press, which numbers to call
+[  82.8-  84.2] and above all, what to say.
+[  84.2-  85.9] He calls phone company employees,
+[  85.9-  87.1] pretends to be a coworker
+[  87.1-  88.8] and they hand him whatever he asked for.
+[  88.8-  91.0] Passwords, phone numbers, secrets.
+[  91.0-  93.0] At 16, a friend gives him a phone number
+[  93.0-  94.1] for a computer system
+[  94.1-  95.9] at one of the biggest tech companies in the world.
+[  95.9-  98.3] Kevin gets in and copies their secret software.
+[  98.3- 100.9] Software later valued at around a million dollars.
+[ 100.9- 102.5] Not long after, he and his friends
+[ 102.5- 104.7] walk right into a phone company building in Los Angeles.
+[ 104.7- 107.1] They walk out with passwords and secret information.
+[ 107.1- 108.9] This time, the police follow the trail.
+[ 108.9- 110.6] And as a teenager, Kevin ends up
+[ 110.6- 112.9] in a juvenile detention center, but it doesn't stop him.
+[ 112.9- 114.4] And that old break-in at the tech company
+[ 114.4- 115.3] catches up with him.
+[ 115.3- 117.8] In 1988, he's sentenced to a year in prison
+[ 117.8- 119.5] then three years of supervised release.
+[ 119.5- 121.7] He's not allowed to touch a computer without permission.
+[ 121.7- 122.9] He's even sent to treatment
+[ 122.9- 124.2] as if hacking were an addiction.
+[ 124.2- 125.5] But near the end of his release,
+[ 125.5- 127.9] investigators say he broke into the voicemail system
+[ 127.9- 128.7] of a phone company.
+[ 128.7- 130.2] A warrant goes out for his arrest
+[ 130.2- 131.8] and Kevin Mitnick disappears.
+[ 131.8- 134.3] For two and a half years, nobody knows where he is.
+[ 134.3- 135.4] He changes his name.
+[ 135.4- 137.1] One of his favorites is Eric Weiss,
+[ 137.1- 138.5] the real name of Harry Houdini,
+[ 138.5- 140.3] the greatest escape artist who ever lived.
+[ 140.3- 141.7] He moves from city to city.
+[ 141.7- 143.8] In Denver, he even gets a job at a law firm
+[ 143.8- 144.7] under a fake name.
+[ 144.7- 146.1] He works in their computer department,
+[ 146.1- 147.9] fixing the machines of the people around him.
+[ 147.9- 150.6] Nobody at the office has any idea who he really is.
+[ 150.6- 152.1] And he never uses his own phone.
+[ 152.1- 153.7] He uses cloned cell phones.
+[ 153.7- 155.9] So every call looks like it's coming from somebody else.
+[ 155.9- 157.4] He later said he even listened in
+[ 157.4- 158.6] on the agents who were hunting him.
+[ 158.6- 160.9] Every time they got close, he was already gone.
+[ 160.9- 162.3] In Seattle, he later said,
+[ 162.3- 164.7] a helicopter started circling low over his building.
+[ 164.7- 166.0] He didn't wait to find out why.
+[ 166.0- 167.5] He packed up and ran again.
+[ 167.5- 169.0] But a fugitive needs something more,
+[ 169.0- 170.9] a phone that nobody can ever trace.
+[ 170.9- 172.7] And for that, he needs the secret code
+[ 172.7- 174.7] hidden inside Motorola's newest cell phone.
+[ 174.7- 176.2] So Kevin does what he does best.
+[ 176.2- 177.2] He picks up the phone.
+[ 177.2- 178.7] He calls Motorola and pretends
+[ 178.7- 180.0] to be one of their own employees.
+[ 180.0- 181.0] And a few calls later,
+[ 181.0- 183.0] an engineer sends him the secret code.
+[ 183.0- 184.7] No break-in, no virus.
+[ 184.7- 186.1] Just a friendly voice on the phone.
+[ 186.1- 187.8] Meanwhile, he keeps getting into the systems
+[ 187.8- 189.4] of huge phone and computer companies,
+[ 189.4- 191.5] copying their software, reading their email.
+[ 191.5- 193.7] In July 1994, the New York Times
+[ 193.7- 194.9] puts him on the front page
+[ 194.9- 196.9] as the most wanted hacker in cyberspace.
+[ 196.9- 198.3] Overnight, he's famous.
+[ 198.3- 199.5] His face is on the news.
+[ 199.5- 201.3] Every hacker in the country knows his name.
+[ 201.3- 203.9] And now, every agent wants to be the one who catches him.
+[ 203.9- 205.7] The FBI is looking everywhere
+[ 205.7- 207.2] and he's always one step ahead.
+[ 207.2- 208.7] But his luck is about to run out.
+[ 208.7- 211.0] Then, on Christmas Day 1994,
+[ 211.0- 212.5] someone makes a huge mistake.
+[ 212.5- 215.0] In San Diego, someone breaks into the home computer
+[ 215.0- 217.4] of a security expert named Tsutomu Shimomura.
+[ 217.4- 218.4] Files are stolen.
+[ 218.4- 220.4] Mocking voice messages are left on his phone.
+[ 220.4- 221.9] Whoever did it wanted him to know.
+[ 221.9- 223.8] Shimomura is convinced it's Mitnick.
+[ 223.8- 225.4] And for him, this is personal.
+[ 225.4- 226.9] Because Shimomura isn't a cop.
+[ 226.9- 228.8] He's one of the best computer security experts
+[ 228.8- 229.6] in the country.
+[ 229.6- 231.3] He builds the kind of tools that hackers use
+[ 231.8- 232.7] and the kind that stop them.
+[ 232.7- 234.5] And now, someone has made a fool of him.
+[ 234.5- 236.7] Mitnick has spent years outsmarting the FBI.
+[ 236.7- 238.9] But this time, he's not being hunted by an agent.
+[ 238.9- 240.4] He's being hunted by a hacker.
+[ 240.4- 243.3] Shimomura starts following the trail, computer by computer.
+[ 243.3- 245.5] The stolen files show up on an online service
+[ 245.5- 246.4] near San Francisco.
+[ 246.4- 248.6] Shimomura and his team watch them quietly
+[ 248.6- 249.7] without touching a thing.
+[ 249.7- 251.5] Every night, the intruder comes back.
+[ 251.5- 253.5] And every night, Shimomura is watching.
+[ 253.5- 255.9] From there, the connections lead to the phone company.
+[ 255.9- 257.7] And the phone company leads to one city,
+[ 257.7- 259.0] Raleigh, North Carolina.
+[ 259.0- 261.0] Somewhere in that city, a clone cell phone
+[ 261.0- 263.1] is connecting to the internet, night after night.
+[ 263.1- 266.0] Kevin has no idea that someone is getting closer every day.
+[ 266.0- 267.3] With help from the phone company,
+[ 267.3- 269.7] Shimomura narrows it down to a single cell tower.
+[ 269.7- 271.1] Shimomura flies to Raleigh.
+[ 271.1- 272.7] Late at night, he drives around the city
+[ 272.7- 273.6] with a cell phone tracker.
+[ 273.6- 275.6] Following the signal, street by street,
+[ 275.6- 277.7] until it leads him to one apartment complex.
+[ 277.7- 281.6] February 15th, 1995, FBI agents knock on the door.
+[ 281.6- 283.3] Inside, they find cloned phones,
+[ 283.3- 286.3] more than 100 stolen phone codes and fake IDs.
+[ 286.3- 288.5] After two and a half years on the run, it's over.
+[ 288.5- 290.3] Kevin Mitnick is 31 years old.
+[ 290.3- 292.7] The most wanted hacker in America is finally caught,
+[ 292.7- 295.5] not by the FBI, by the man he was accused of hacking.
+[ 295.5- 297.5] Shimomura later wrote a book about the chase
+[ 297.5- 298.9] and Hollywood turned it into a movie.
+[ 298.9- 300.0] But here's the strange part.
+[ 300.0- 302.5] Mitnick always said he never wrote the Christmas attack
+[ 302.5- 303.7] and he was never charged for it.
+[ 303.7- 305.4] So did the most wanted hacker in America
+[ 305.4- 307.1] get caught for a crime he never committed?
+[ 307.1- 309.4] We may never know, but the story is far from over.
+[ 309.4- 311.8] Kevin is held without trial for four and a half years,
+[ 311.8- 313.6] eight months of it in solitary confinement.
+[ 313.6- 315.7] No trial, no bail, just waiting.
+[ 315.7- 316.5] Remember the whistle?
+[ 316.5- 318.3] He said prosecutors convinced the judge
+[ 318.3- 319.7] he could whistle into a payphone
+[ 319.7- 320.9] and launch a nuclear war.
+[ 320.9- 323.4] That's why, he said, they kept him away from phones.
+[ 323.4- 325.1] Outside, his fans start a movement.
+[ 325.1- 328.3] Free Kevin, bumper stickers, websites, protests.
+[ 328.3- 329.5] To them, he's a hero.
+[ 329.5- 331.9] To the government, he's the most wanted computer criminal
+[ 331.9- 332.9] in American history.
+[ 332.9- 335.0] In 1999, he pleads guilty.
+[ 335.0- 337.4] In January 2000, he walks out of prison.
+[ 337.4- 339.6] At first, he isn't even allowed to use a cell phone,
+[ 339.6- 340.6] only a landline.
+[ 340.6- 342.8] For seven years, he isn't allowed to make money
+[ 342.8- 343.6] from his own story.
+[ 343.6- 345.9] And this is where the story takes its strangest turn.
+[ 345.9- 347.9] So what does the most wanted hacker in America
+[ 347.9- 349.0] do with the rest of his life?
+[ 349.0- 351.5] First, he gets his own radio show in Los Angeles,
+[ 351.5- 353.1] talking about hacking every week.
+[ 353.1- 355.5] The government even gives him back his ham radio license.
+[ 355.5- 357.7] Then, in 2003, he's sitting in front
+[ 357.7- 358.9] of the United States Congress.
+[ 358.9- 360.2] The man the government locked up
+[ 360.2- 361.9] is now explaining how to stop hackers.
+[ 361.9- 363.2] And then he goes back to hacking.
+[ 363.2- 365.1] Big banks, giant companies.
+[ 365.1- 367.5] He breaks into their systems, again and again.
+[ 367.5- 369.8] He calls their employees pretending to be someone else.
+[ 369.8- 372.0] He tricks them, just like he tricked that bus driver.
+[ 372.0- 372.9] The only difference?
+[ 372.9- 374.5] Now they're the ones paying him to do it.
+[ 374.5- 376.9] Companies that once feared him now called him for help.
+[ 376.9- 378.0] If Kevin could get in,
+[ 378.0- 379.5] they knew a real criminal could too.
+[ 379.5- 381.3] Kevin Mitnick became one of the most famous
+[ 381.3- 382.5] security experts in the world.
+[ 382.5- 384.7] His company said that even the FBI hired him.
+[ 384.7- 386.7] He wrote bestselling books about the art of deception.
+[ 386.7- 388.5] He traveled the world showing crowds
+[ 388.5- 389.9] how easily he could fool them.
+[ 389.9- 392.9] He was on 60 Minutes, on CNN, on the BBC.
+[ 392.9- 394.8] The hacker the whole country once feared
+[ 394.8- 396.7] was now the one explaining how to stay safe.
+[ 396.7- 399.5] And his job title said it all, Chief Hacking Officer.
+[ 399.5- 401.7] He died in 2023 at 59.
+[ 401.7- 404.5] The most wanted hacker in America never stopped breaking in.
+[ 404.5- 406.1] He just started knocking first.
