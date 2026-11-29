@@ -45,9 +45,9 @@ def files_for(v):
         core = s[len(p) + 6:-4]
         return 'Slide ' + core[:2] + ' · ' + core[3:].replace('_', ' ')
     return [
-        ('1', 'Video', [row(f'{p}_FINAL.mp4', f"MP4 video · 1080×1920 · {v['duration']} · with narration" + (' + beat' if v.get('beat') else ''), 'Finished video, ready to upload')]
-         + [row(s, 'MP4 video · 1080×1920 · silent', slide_label(s)) for s in slides]
-         + [row(f'{p}_silent_combined.mp4', f"MP4 video · 1080×1920 · {v['duration']} · no audio", 'All slides combined, silent')]),
+        ('1', 'Video', [row(f'{p}_FINAL.mp4', f"MP4 video · {v.get('res', '1080×1920')} · {v['duration']} · with narration" + (' + beat' if v.get('beat') else ''), 'Finished video, ready to upload')]
+         + [row(s, f"MP4 video · {v.get('res', '1080×1920')} · silent", slide_label(s)) for s in slides]
+         + [row(f'{p}_silent_combined.mp4', f"MP4 video · {v.get('res', '1080×1920')} · {v['duration']} · no audio", 'All slides combined, silent')]),
         ('2', 'Thumbnails', [row(f'{p}_thumbnail_vertical_1080x1920.jpg', 'JPG image · 1080×1920', 'Vertical thumbnail (Shorts / Reels / TikTok cover)')]
          + ([row(f'{p}_thumbnail_horizontal_3840x2160.jpg', 'JPG image · 3840×2160 (4K)', 'Horizontal thumbnail (YouTube / Facebook)')]
             if os.path.exists(os.path.join(F, f'{p}_thumbnail_horizontal_3840x2160.jpg')) else [])),

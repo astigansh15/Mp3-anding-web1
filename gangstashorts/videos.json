@@ -1,5 +1,49 @@
 [
  {
+  "prefix": "gangstashorts_nwa_ftp",
+  "date": "29 Nov 2026",
+  "headline": "Full story: N.W.A and <em>the song the FBI tried to stop</em>",
+  "meta": "6:48 (0.3 s cover frame + 6:48.5) · 24 scenes · soft New York narration (Sulafat, faster story pace) · original tense boom-bap beat · long-form vertical story · hub copies are 720×1280; full 1080×1920 final is in the GitHub backup",
+  "duration": "6:48",
+  "slides_n": 24,
+  "narr_dur": "6:48",
+  "words": 1076,
+  "beat": true,
+  "res": "720×1280 (hub copy)",
+  "speko_expiry": "Speko narration links expired ~05:30 UTC on 29 Nov 2026. The audio is saved here.",
+  "songs": [
+   [
+    "Background · 0:00–6:48",
+    "Original boom-bap beat",
+    "synthesized for this video",
+    "Already mixed in, no vocals, no samples."
+   ],
+   [
+    "Mentioned only",
+    "F*** tha Police",
+    "N.W.A",
+    "Not played in the video."
+   ]
+  ],
+  "copy": {
+   "tiktok": {
+    "title": "Police said don't play it. The FBI wrote a letter. 🎤",
+    "desc": "The full story of N.W.A's most dangerous song: Torrance 1988, the courtroom song, the FBI letter, Detroit 1989, platinum with almost no radio, and the letter now on display in the Rock and Roll Hall of Fame. Follow for a new hip hop story every day.",
+    "tags": "#gangstashorts #nwa #icecube #eazye #drdre #hiphophistory #straightouttacompton #truestory #rap #90shiphop"
+   },
+   "facebook": {
+    "title": "Detroit, 1989. Police warned N.W.A: do not play that song.",
+    "desc": "They played it anyway. How one song got a letter from the FBI, went platinum with almost no radio, and ended up in the Rock and Roll Hall of Fame. Full story (6 min). Follow gangstashorts for a new hip hop legend story every day.",
+    "tags": "#gangstashorts #NWA #IceCube #EazyE #DrDre #HipHopHistory #StraightOuttaCompton"
+   },
+   "youtube": {
+    "title": "The Song the FBI Tried to Stop: N.W.A's \"F*** tha Police\" | Full Story",
+    "desc": "Police said don't play it. The FBI wrote a letter. Today that letter is on display in the same museum that honors N.W.A. Disputed details are labelled in the video. Subscribe for a new hip hop story every day.",
+    "tags": "#gangstashorts #nwa #icecube #hiphophistory #straightouttacompton"
+   }
+  }
+ },
+ {
   "prefix": "gangstashorts_the_message",
   "date": "28 Nov 2026",
   "headline": "Myth busted: Grandmaster Flash isn't on <em>\"The Message\"</em>",

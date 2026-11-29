@@ -1,0 +1,489 @@
+<title>gangstashorts Download Hub</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one narrow column, record-sleeve styling, the finished video first, then sections 1-5 */
+:root {
+  --bg:#0d0a09; --panel:#17110f; --line:#3a2a1e; --fg:#f6ecd9; --muted:#b9a88e;
+  --gold:#f2c14e; --red:#c1121f; --red-soft:#ff4d6d;
+  --display:"Anton","Impact","Arial Narrow",sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+body { background:var(--bg); color:var(--fg); font-family:var(--body); font-size:15px; line-height:1.5; }
+.wrap { max-width:760px; margin:0 auto; padding-block:28px 64px; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); display:grid; gap:28px; }
+header { border:3px solid var(--gold); outline:2px solid var(--red); outline-offset:-9px; border-radius:22px; padding:22px; background:linear-gradient(160deg,#241713,#0d0a09 70%); display:grid; gap:10px; }
+.eyebrow { font-family:var(--mono); font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+h1 { font-family:var(--display); font-weight:400; font-size:clamp(34px,7vw,52px); line-height:1.02; margin:0; letter-spacing:.01em; text-wrap:balance; }
+h1 em { font-style:normal; color:var(--gold); }
+.meta { color:var(--muted); font-size:14px; }
+.expiry { font-family:var(--mono); font-size:12.5px; color:var(--fg); background:#1f1612; border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+.hero { display:grid; grid-template-columns:minmax(0,220px) minmax(0,1fr); gap:20px; align-items:center; }
+.hero video { width:100%; aspect-ratio:9/16; border-radius:14px; border:2px solid var(--gold); background:#000; }
+.hero .side { display:grid; gap:12px; min-width:0; }
+.big { font:700 17px/1 var(--body); background:var(--gold); color:#1a1208; border:0; border-radius:999px; padding:18px 22px; cursor:pointer; box-shadow:0 0 0 3px var(--red) inset; }
+.big:hover { filter:brightness(1.08); }
+button:focus-visible, a:focus-visible { outline:3px solid var(--red-soft); outline-offset:2px; }
+.status { font-size:13px; color:var(--muted); min-height:1.2em; }
+section { display:grid; gap:12px; }
+h2 { font-family:var(--display); font-weight:400; font-size:28px; margin:0; display:flex; gap:12px; align-items:baseline; letter-spacing:.02em; }
+h2 .n { color:var(--red-soft); font-size:22px; }
+.files { display:grid; gap:8px; }
+.file { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:12px; align-items:center; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+.file .name { font-family:var(--mono); font-size:12.5px; word-break:break-all; color:var(--fg); }
+.file .desc { font-size:14px; font-weight:600; }
+.file .type { font-size:12.5px; color:var(--muted); }
+.dl { font:600 14px var(--body); background:transparent; color:var(--gold); border:1.5px solid var(--gold); border-radius:999px; padding:9px 16px; cursor:pointer; white-space:nowrap; }
+.dl:hover { background:var(--gold); color:#1a1208; }
+.dl[disabled] { opacity:.5; cursor:default; }
+pre.copy { white-space:pre-wrap; word-break:break-word; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; margin:0; font:14px/1.55 var(--body); }
+.row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.songs { display:grid; gap:8px; }
+.song { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; display:grid; gap:2px; }
+.song .when { font-family:var(--mono); font-size:12px; color:var(--gold); text-transform:uppercase; letter-spacing:.06em; }
+.song .t { font-weight:700; }
+.song .why { color:var(--muted); font-size:14px; }
+.note { border-left:3px solid var(--red); padding:4px 0 4px 12px; color:var(--fg); font-size:14px; }
+audio { width:100%; }
+ol, ul { margin:0; padding-left:20px; display:grid; gap:6px; }
+a { color:var(--gold); }
+.muted { color:var(--muted); font-size:13px; }
+@media (max-width:520px) { .hero { grid-template-columns:1fr; } .hero video { max-width:260px; margin:0 auto; } .file { grid-template-columns:1fr; } .dl { justify-self:start; } }
+@media (prefers-reduced-motion:reduce) { * { transition:none!important; } }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+
+details.prev { border:1px solid var(--line); border-radius:16px; padding:14px 16px; background:#120d0b; }
+details.prev > summary { cursor:pointer; font-weight:700; font-size:16px; }
+details.prev[open] > summary { margin-bottom:18px; }
+.vid { display:grid; gap:28px; }
+h3.vh { font-family:var(--display); font-weight:400; font-size:30px; margin:0; text-wrap:balance; }
+section.plat { border:1px solid var(--line); border-radius:16px; padding:16px; background:#140e0c; }
+.field { display:grid; gap:6px; }
+.flabel { font-family:var(--mono); font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--gold); }
+h3.vh em { font-style:normal; color:var(--gold); }
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">gangstashorts · latest video · 29 Nov 2026</div>
+  <h1>Full story: N.W.A and <em>the song the FBI tried to stop</em></h1>
+  <div class="meta">6:48 (0.3 s cover frame + 6:48.5) · 24 scenes · soft New York narration (Sulafat, faster story pace) · original tense boom-bap beat · long-form vertical story · hub copies are 720×1280; full 1080×1920 final is in the GitHub backup</div>
+  <div class="muted" style="margin:10px 0">Earlier videos: <a href="https://claude.ai/artifact/9QYkTqUqPsGfmtfqeKCkkq" target="_blank">Hub 2</a> (Tupac &amp; Biggie to The Message) · <a href="https://claude.ai/artifact/CRSqAkckGZAJQ3z2tf2j2d" target="_blank">Hub 1</a> (first videos, channel kit, rules, growth log).</div>
+  <div class="expiry">Links on this page do not expire. They stay private to you until you share or delete the page.<br>Speko narration links expired ~05:30 UTC on 29 Nov 2026. The audio is saved here.</div>
+</header>
+<div class="vid" id="sched"><h2>Posting schedule</h2>
+<div class="muted" style="margin-bottom:10px">Shown in <b>your phone's current time zone</b> (<span id="tzname"></span>). It updates automatically if you travel.</div>
+<div id="schedrows"></div></div>
+<script>(function(){const d=[{"title": "\"Rapper's Delight\" wasn't the first rap record", "utc": "2026-11-29T00:00:00Z"}, {"title": "Tupac & Biggie were friends first", "utc": "2026-11-29T17:00:00Z"}, {"title": "The real meaning of \"99 Problems\"", "utc": "2026-11-30T00:00:00Z"}, {"title": "Dre didn't find Eminem at the Rap Olympics", "utc": "2026-11-30T17:00:00Z"}, {"title": "Jay-Z & Nas ended their beef in 2005", "utc": "2026-12-01T00:00:00Z"}, {"title": "Kool Herc was the DJ, not the rapper", "utc": "2026-12-01T17:00:00Z"}, {"title": "Grandmaster Flash isn't on \"The Message\"", "utc": "2026-12-02T00:00:00Z"}, {"title": "N.W.A: the song the FBI tried to stop (full story)", "utc": "2026-12-02T17:00:00Z"}];const tz=Intl.DateTimeFormat().resolvedOptions().timeZone;document.getElementById('tzname').textContent=tz;
+const now=Date.now();const f=new Intl.DateTimeFormat(undefined,{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+document.getElementById('schedrows').innerHTML=d.map(x=>{const t=new Date(x.utc);const done=t.getTime()<now;return '<div style="display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid rgba(127,127,127,.25)"><span>'+(done?'✅ ':'🕒 ')+x.title.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span><b style="white-space:nowrap">'+f.format(t)+'</b></div>';}).join('');})();</script>
+
+<div class="vid" data-vid="v0">
+<div class="hero">
+  <video src="files/gangstashorts_nwa_ftp_FINAL.mp4" poster="files/gangstashorts_nwa_ftp_poster.jpg" controls playsinline preload="none"></video>
+  <div class="side">
+    <button class="big js-save" type="button" data-path="files/gangstashorts_nwa_ftp_FINAL.mp4" data-name="gangstashorts_nwa_ftp_FINAL.mp4">⬇ Download finished video (14.6 MB)</button>
+    <div class="status" role="status"></div>
+    <div class="muted">gangstashorts_nwa_ftp_FINAL.mp4 · MP4 · 1080×1920 · 6:48 · narration + original beat mixed in</div>
+    <div class="note">The background beat is original (no vocals, no samples), so it's safe to post as is. If you add a song in-app, mute or lower the beat.</div>
+  </div>
+</div>
+<div class="js-sections" data-files="[{&quot;num&quot;: &quot;1&quot;, &quot;title&quot;: &quot;Video&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_nwa_ftp_FINAL.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 6:48 \u00b7 with narration + beat&quot;, &quot;desc&quot;: &quot;Finished video, ready to upload&quot;, &quot;size&quot;: &quot;14.6 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_FINAL.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide01_detroit_hook.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 01 \u00b7 detroit hook&quot;, &quot;size&quot;: &quot;2.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide01_detroit_hook.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide02_one_song.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 02 \u00b7 one song&quot;, &quot;size&quot;: &quot;0.7 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide02_one_song.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide03_torrance.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 03 \u00b7 torrance&quot;, &quot;size&quot;: &quot;1.3 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide03_torrance.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide04_ice_cube.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 04 \u00b7 ice cube&quot;, &quot;size&quot;: &quot;0.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide04_ice_cube.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide05_los_angeles.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 05 \u00b7 los angeles&quot;, &quot;size&quot;: &quot;1.9 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide05_los_angeles.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide06_the_trash.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 06 \u00b7 the trash&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide06_the_trash.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide07_eazy_and_dre.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 07 \u00b7 eazy and dre&quot;, &quot;size&quot;: &quot;1.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide07_eazy_and_dre.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide08_the_courtroom.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 08 \u00b7 the courtroom&quot;, &quot;size&quot;: &quot;2.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide08_the_courtroom.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide09_the_studio.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 09 \u00b7 the studio&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide09_the_studio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide10_no_radio.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 10 \u00b7 no radio&quot;, &quot;size&quot;: &quot;1.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide10_no_radio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide11_fbi_letter.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 11 \u00b7 fbi letter&quot;, &quot;size&quot;: &quot;1.6 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide11_fbi_letter.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide12_think_about_it.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 12 \u00b7 think about it&quot;, &quot;size&quot;: &quot;1.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide12_think_about_it.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide13_the_tour.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 13 \u00b7 the tour&quot;, &quot;size&quot;: &quot;0.9 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide13_the_tour.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide14_joe_louis_arena.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 14 \u00b7 joe louis arena&quot;, &quot;size&quot;: &quot;1.9 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide14_joe_louis_arena.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide15_the_hotel.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 15 \u00b7 the hotel&quot;, &quot;size&quot;: &quot;1.5 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide15_the_hotel.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide16_platinum.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 16 \u00b7 platinum&quot;, &quot;size&quot;: &quot;1.5 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide16_platinum.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide17_triple_j.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 17 \u00b7 triple j&quot;, &quot;size&quot;: &quot;1.7 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide17_triple_j.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide18_cube_leaves.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 18 \u00b7 cube leaves&quot;, &quot;size&quot;: &quot;1.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide18_cube_leaves.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide19_1991.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 19 \u00b7 1991&quot;, &quot;size&quot;: &quot;2.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide19_1991.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide20_legacy.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 20 \u00b7 legacy&quot;, &quot;size&quot;: &quot;1.5 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide20_legacy.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide21_forever.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 21 \u00b7 forever&quot;, &quot;size&quot;: &quot;1.4 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide21_forever.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide22_the_museum.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 22 \u00b7 the museum&quot;, &quot;size&quot;: &quot;1.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide22_the_museum.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide23_full_circle.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 23 \u00b7 full circle&quot;, &quot;size&quot;: &quot;0.8 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide23_full_circle.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_slide24_stay_tuned.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 silent&quot;, &quot;desc&quot;: &quot;Slide 24 \u00b7 stay tuned&quot;, &quot;size&quot;: &quot;0.3 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_slide24_stay_tuned.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_silent_combined.mp4&quot;, &quot;type&quot;: &quot;MP4 video \u00b7 720\u00d71280 (hub copy) \u00b7 6:48 \u00b7 no audio&quot;, &quot;desc&quot;: &quot;All slides combined, silent&quot;, &quot;size&quot;: &quot;12.6 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_silent_combined.mp4&quot;}]}, {&quot;num&quot;: &quot;2&quot;, &quot;title&quot;: &quot;Thumbnails&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_nwa_ftp_thumbnail_vertical_1080x1920.jpg&quot;, &quot;type&quot;: &quot;JPG image \u00b7 1080\u00d71920&quot;, &quot;desc&quot;: &quot;Vertical thumbnail (Shorts / Reels / TikTok cover)&quot;, &quot;size&quot;: &quot;1.0 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_thumbnail_vertical_1080x1920.jpg&quot;}]}, {&quot;num&quot;: &quot;3&quot;, &quot;title&quot;: &quot;Narration&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_nwa_ftp_narration_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 6:48&quot;, &quot;desc&quot;: &quot;Narration audio (Sulafat voice)&quot;, &quot;size&quot;: &quot;5.1 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_narration_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_script.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Script, 1076 words&quot;, &quot;size&quot;: &quot;6 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_script.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_transcript_notes.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Transcript notes: fixes, slide timing, word timestamps&quot;, &quot;size&quot;: &quot;15 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_transcript_notes.txt&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_subtitles_srt.txt&quot;, &quot;type&quot;: &quot;Text (SRT format)&quot;, &quot;desc&quot;: &quot;Subtitle file: rename to .srt to use&quot;, &quot;size&quot;: &quot;18 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_subtitles_srt.txt&quot;}]}, {&quot;num&quot;: &quot;4&quot;, &quot;title&quot;: &quot;Copy&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_nwa_ftp_copy.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;TikTok, Facebook Reels and YouTube Shorts copy (title, description, hashtags)&quot;, &quot;size&quot;: &quot;1 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_copy.txt&quot;}]}, {&quot;num&quot;: &quot;5&quot;, &quot;title&quot;: &quot;Songs&quot;, &quot;files&quot;: [{&quot;name&quot;: &quot;gangstashorts_nwa_ftp_background_beat_audio.mp4&quot;, &quot;type&quot;: &quot;M4A audio in MP4 \u00b7 original instrumental&quot;, &quot;desc&quot;: &quot;Background beat on its own (no vocals, no samples)&quot;, &quot;size&quot;: &quot;5.2 MB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_background_beat_audio.mp4&quot;}, {&quot;name&quot;: &quot;gangstashorts_nwa_ftp_songs.txt&quot;, &quot;type&quot;: &quot;Text&quot;, &quot;desc&quot;: &quot;Background beat notes + optional in-app song picks&quot;, &quot;size&quot;: &quot;0 KB&quot;, &quot;path&quot;: &quot;files/gangstashorts_nwa_ftp_songs.txt&quot;}]}]"></div>
+<section class="plat">
+  <h2><span class="n">4</span>TikTok</h2><div class="field"><div class="flabel">Caption: title + description + hashtags</div><pre class="copy">Police said don&#x27;t play it. The FBI wrote a letter. 🎤
+
+The full story of N.W.A&#x27;s most dangerous song: Torrance 1988, the courtroom song, the FBI letter, Detroit 1989, platinum with almost no radio, and the letter now on display in the Rock and Roll Hall of Fame. Follow for a new hip hop story every day.
+
+#gangstashorts #nwa #icecube #eazye #drdre #hiphophistory #straightouttacompton #truestory #rap #90shiphop</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy all</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>Facebook Reels</h2><div class="field"><div class="flabel">Title</div><pre class="copy">Detroit, 1989. Police warned N.W.A: do not play that song.</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">They played it anyway. How one song got a letter from the FBI, went platinum with almost no radio, and ended up in the Rock and Roll Hall of Fame. Full story (6 min). Follow gangstashorts for a new hip hop legend story every day.</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #NWA #IceCube #EazyE #DrDre #HipHopHistory #StraightOuttaCompton</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section class="plat">
+  <h2><span class="n">4</span>YouTube Shorts</h2><div class="field"><div class="flabel">Title · 70/100 characters</div><pre class="copy">The Song the FBI Tried to Stop: N.W.A&#x27;s &quot;F*** tha Police&quot; | Full Story</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy title</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Description</div><pre class="copy">Police said don&#x27;t play it. The FBI wrote a letter. Today that letter is on display in the same museum that honors N.W.A. Disputed details are labelled in the video. Subscribe for a new hip hop story every day.</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy description</button><span class="status" role="status"></span></div></div><div class="field"><div class="flabel">Hashtags</div><pre class="copy">#gangstashorts #nwa #icecube #hiphophistory #straightouttacompton</pre>
+<div class="row"><button class="dl js-copy" type="button">Copy hashtags</button><span class="status" role="status"></span></div></div>
+</section>
+<section>
+  <h2><span class="n">5</span>Songs</h2>
+  <div class="songs"><div class="song"><div class="when">Background · 0:00–6:48</div><div class="t">"Original boom-bap beat" by synthesized for this video</div><div class="why">Already mixed in, no vocals, no samples.</div></div><div class="song"><div class="when">Mentioned only</div><div class="t">"F*** tha Police" by N.W.A</div><div class="why">Not played in the video.</div></div></div>
+  <div class="note">The first row is the beat already in the video. The others are optional picks from each app's licensed library.</div>
+</section>
+<section>
+  <h2><span class="n">3</span>Listen to the narration</h2>
+  <audio controls preload="none" src="files/gangstashorts_nwa_ftp_narration.mp3"></audio>
+</section>
+<section>
+  <h2>Double-check these</h2>
+  <ol><li>Album release date conflicts (Aug 1988 vs Jan 25, 1989 per RIAA) - left out of the video.</li><li>Exact date of the Detroit show conflicts (June 19 vs Aug 6, 1989) - video says &quot;summer of 1989&quot; and notes sources disagree.</li><li>The Torrance police stop comes from manager Jerry Heller&#x27;s book - attributed in the video.</li><li>Heller&#x27;s &quot;one angry official&quot; view is his claim - attributed in the video.</li><li>Triple J being the only station playing it - said as &quot;reportedly&quot;.</li></ol>
+</section>
+<section>
+  <h2>Sources</h2>
+  <ul><li><a href="https://en.wikipedia.org/wiki/Fuck_tha_Police" target="_blank" rel="noopener">Wikipedia - Fuck tha Police</a></li><li><a href="https://en.wikipedia.org/wiki/Straight_Outta_Compton" target="_blank" rel="noopener">Wikipedia - Straight Outta Compton (album)</a></li><li><a href="https://en.wikipedia.org/wiki/N.W.A" target="_blank" rel="noopener">Wikipedia - N.W.A</a></li><li><a href="https://www.xxlmag.com/today-in-hip-hop-n-w-a-arrested-fuck-tha-police/" target="_blank" rel="noopener">XXL - Today in Hip-Hop: N.W.A arrested for performing the song in Detroit</a></li><li><a href="https://news.pollstar.com/2015/08/14/how-n-w-a-embarrassed-detroits-gang-squad/" target="_blank" rel="noopener">Pollstar - How N.W.A embarrassed Detroit&#x27;s gang squad (promoter on firecrackers)</a></li><li><a href="https://www.metrotimes.com/music/the-real-story-behind-nwas-straight-outta-compton-detroit-riot-2362596" target="_blank" rel="noopener">Metro Times - The real story behind the Detroit riot scene</a></li><li><a href="https://www.rollingstone.com/music/music-news/fuck-tha-police-streams-protest-songs-george-floyd-1009277/" target="_blank" rel="noopener">Rolling Stone - Streams nearly quadruple amid protests (2020, +272%)</a></li><li><a href="https://www.loc.gov/item/prn-20-023/" target="_blank" rel="noopener">Library of Congress - National Recording Registry</a></li><li><a href="https://www.onetwoonetwo.com/the-fbi-letter-sent-to-n-w-a-in-1989/" target="_blank" rel="noopener">The FBI letter sent to N.W.A in 1989</a></li></ul>
+</section>
+</div>
+
+<h2>Earlier videos</h2>
+
+</div>
+<script>
+let downloadsP = null;
+function getDownloads() {
+  if (!downloadsP) downloadsP = (window.claude && window.claude.use) ? window.claude.use('downloads') : Promise.resolve(null);
+  return downloadsP;
+}
+async function save(path, name, btn, st) {
+  btn.disabled = true; st.textContent = 'Preparing…';
+  try {
+    const dl = await getDownloads();
+    if (!dl) { st.textContent = 'Downloads are not available in this view. Open the page on claude.ai in a browser.'; return; }
+    const res = await fetch(path);
+    if (!res.ok) throw { message: 'File could not be loaded (' + res.status + ').' };
+    const blob = await res.blob();
+    st.textContent = 'Confirm the save in the prompt.';
+    await dl.save({ filename: name, data: blob });
+    st.textContent = 'Saved.';
+  } catch (e) {
+    const c = e && e.code;
+    st.textContent = c === 'declined' ? 'Save cancelled.' : c === 'rate_limited' ? 'Another save is in progress. Try again in a moment.'
+      : c === 'host_unavailable' ? 'This app cannot save files. Open the page in a browser or on a computer.'
+      : (e && e.message) ? e.message : 'Save failed. Try again.';
+  } finally { btn.disabled = false; }
+}
+for (const host of document.querySelectorAll('.js-sections')) {
+  const DATA = JSON.parse(host.dataset.files);
+  for (const s of DATA) {
+    const sec = document.createElement('section');
+    const h = document.createElement('h2');
+    const n = document.createElement('span'); n.className = 'n'; n.textContent = s.num;
+    h.append(n, document.createTextNode(s.title + (s.num === '4' || s.num === '5' ? ' (file)' : '')));
+    const list = document.createElement('div'); list.className = 'files';
+    for (const f of s.files) {
+      const row = document.createElement('div'); row.className = 'file';
+      const info = document.createElement('div');
+      const d = document.createElement('div'); d.className = 'desc'; d.textContent = f.desc;
+      const nm = document.createElement('div'); nm.className = 'name'; nm.textContent = f.name;
+      const ty = document.createElement('div'); ty.className = 'type'; ty.textContent = f.type + ' · ' + f.size + ' · link does not expire';
+      const st = document.createElement('div'); st.className = 'status'; st.setAttribute('role', 'status');
+      info.append(d, nm, ty, st);
+      const b = document.createElement('button'); b.className = 'dl'; b.type = 'button'; b.textContent = 'Download';
+      b.addEventListener('click', () => save(f.path, f.name, b, st));
+      row.append(info, b); list.append(row);
+    }
+    sec.append(h, list); host.append(sec);
+  }
+}
+for (const b of document.querySelectorAll('.js-save')) {
+  b.addEventListener('click', () => save(b.dataset.path, b.dataset.name, b, b.nextElementSibling));
+}
+for (const b of document.querySelectorAll('.js-copy')) {
+  b.addEventListener('click', async () => {
+    const pre = (b.closest('.field') || b.closest('section')).querySelector('pre');
+    const st = b.parentElement.querySelector('.status');
+    try { await navigator.clipboard.writeText(pre.textContent); st.textContent = 'Copied.'; }
+    catch { const r = document.createRange(); r.selectNodeContents(pre);
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r); st.textContent = 'Selected. Press Ctrl+C or Cmd+C to copy.'; }
+  });
+}
+</script>

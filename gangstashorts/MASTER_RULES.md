@@ -140,3 +140,13 @@ Done: #1 first rap record, #10 Eminem saved Rihanna. Remaining: #2 Kool Herc inv
 - Update: times follow the **time zone the user's iPhone is currently set to** (default PHT). If the user mentions travel, or a screenshot's clock shows a different zone, switch to it. The hub's "Posting schedule" (from schedule.json) is shown automatically in the phone's own time zone; keep schedule.json updated with every new post.
 - Update: the user works on a ship and changes time zones often. Always give times as **"in X hours"** (works in any zone) plus the clock time in the last known zone, e.g. "in 6 h (8:00 AM PHT)". Whenever a screenshot shows the phone clock, work out the current zone from it and use that. The user may say "my time is now 3:15 PM" to update it. Point to the hub's Posting schedule for exact local times. Keep messages readable on slow ship internet (short, few images).
 - Last known user time zone: UTC-4 (from screenshot clock 12:49 at 16:49 UTC, 2026-11-28; on ship)
+
+## Story style (from the reference-video analysis, user said "apply", 2026-11-29)
+1. **Cold open at the wildest moment** of the story, then jump back ("Queens, 1986...").
+2. **Promise a payoff in the hook** and **call back to it** near the end ("Remember the ...?").
+3. **An open-loop line every ~20 s** ("his luck is about to run out", "here's the twist") and a **mirror one-liner** to close.
+4. **Fact label cards** for every date, number and name (white bold line + small gold line, red edge) and **big punchline text with one red word**.
+5. **Faster narration**: Sulafat at speed 1.1, pauses trimmed to ~0.35-0.55 s, short present-tense sentences.
+6. **Long-form deep stories** are allowed when the user asks (e.g. "same length" as a reference = ~6-7 min). Script ~1,050-1,150 words, ~20-25 scenes, narration made in ~7 chunks (check each chunk's transcript for TTS repeats), transcribed locally with faster-whisper (free). On YouTube a video over 3 min posts as a regular vertical video, not a Short.
+
+- Hub 3 (from the N.W.A full story on): https://claude.ai/artifact/U1dp2w6EeepNzEsatuMtob . Hub files are capped at 15 MB each, so long videos go on the hub as a 720x1280 copy (FINAL two-pass ~210 kbps, slides crf 30); the full 1080x1920 FINAL is kept in the GitHub backup (gangstashorts/videos/).

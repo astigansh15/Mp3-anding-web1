@@ -1,0 +1,388 @@
+GANGSTASHORTS — N.W.A - THE SONG THE FBI TRIED TO STOP — TRANSCRIPT NOTES
+
+Voice: Speko, Google TTS gemini-3.8-flash-lite-tts, voice 'Sulafat', soft New York tour-guide delivery
+Long-form story (6:48), 24 scenes, label cards + red-word punchlines (reference style)
+Music: original boom-bap instrumental (ElevenLabs Music), mixed to the gangstashorts audio standard (-14 LUFS, beat 15-19 dB under the voice).
+Transcription: Speko audio.transcribe with word timestamps, remapped onto the edited audio. SRT times include the 0.3 s cover frame.
+
+MISHEARINGS FIXED IN SUBTITLES:
+  TTS repeated one paragraph in chunk 2 - duplicate cut
+  Narration speed 1.1, pauses trimmed to 0.55 s
+
+HOOK STYLE (random this time): Cold open at the climax (Detroit 1989), then jump back a year; open loops every ~20 s; callback ending
+
+SLIDE TIMING (seconds, before the cover frame):
+  01_detroit_hook           0.00 –  20.70   DETROIT, 1989
+  02_one_song              20.70 –  30.80   ONE SONG
+  03_torrance              30.80 –  45.00   TORRANCE, 1988
+  04_ice_cube              45.00 –  56.20   ICE CUBE
+  05_los_angeles           56.20 –  77.80   L.A. BACK THEN
+  06_the_trash             77.80 –  91.50   ALMOST GONE
+  07_eazy_and_dre          91.50 – 108.20   EAZY & DRE
+  08_the_courtroom        108.20 – 136.60   THE COURTROOM
+  09_the_studio           136.60 – 150.00   THE STUDIO
+  10_no_radio             150.00 – 168.00   NO RADIO
+  11_fbi_letter           168.00 – 190.80   THE FBI LETTER
+  12_think_about_it       190.80 – 210.30   THINK ABOUT IT
+  13_the_tour             210.30 – 223.60   THE TOUR
+  14_joe_louis_arena      223.60 – 238.30   JOE LOUIS ARENA
+  15_the_hotel            238.30 – 257.60   THE HOTEL
+  16_platinum             257.60 – 278.90   THE TWIST
+  17_triple_j             278.90 – 300.50   TRIPLE J
+  18_cube_leaves          300.50 – 314.90   THE SPLIT
+  19_1991                 314.90 – 338.30   1991 – 1992
+  20_legacy               338.30 – 359.60   THE LEGACY
+  21_forever              359.60 – 379.70   FOREVER
+  22_the_museum           379.70 – 394.50   THE MUSEUM
+  23_full_circle          394.50 – 405.00   FULL CIRCLE
+  24_stay_tuned           405.00 – 408.48   STAY TUNED
+
+SUBTITLE LINES:
+    0.00 →   0.73  Detroit.
+    0.77 →   3.07  The summer of 1989.
+    3.49 →   4.53  Thousands of fans are
+    4.51 →   6.01  screaming one name.
+    6.09 →   7.29  N.W.A.
+    7.36 →   8.36  Backstage,
+    8.64 →   9.56  police gave them one
+    9.54 →  10.58  warning.
+   10.78 →  11.92  Do not play that
+   11.90 →  12.62  song.
+   12.81 →  13.91  The lights go down.
+   13.89 →  14.73  The group steps to
+   14.71 →  15.39  the mic.
+   15.49 →  16.51  And they start it
+   16.49 →  17.45  anyway.
+   18.03 →  18.77  Seconds later,
+   18.75 →  20.33  police storm the stage.
+   20.67 →  21.63  How did one song
+   21.61 →  23.03  scare the police,
+   23.01 →  23.69  get a letter from
+   23.67 →  24.71  the FBI,
+   24.71 →  25.83  and end up in
+   25.81 →  26.81  a museum?
+   26.81 →  28.37  To understand that,
+   28.35 →  29.03  we have to go
+   29.01 →  30.33  back one year.
+   30.77 →  31.19  Torrance,
+   31.17 →  32.21  California.
+   32.41 →  33.33  1988.
+   33.93 →  34.83  A few young guys
+   34.81 →  36.03  from Compton are standing
+   36.01 →  37.85  outside a recording studio.
+   37.97 →  39.17  According to their manager's
+   39.15 →  39.73  book,
+   39.71 →  40.79  police pull up,
+   40.77 →  41.67  order them onto their
+   41.65 →  42.09  knees,
+   42.07 →  43.49  and demand their IDs.
+   43.51 →  44.55  No reason given.
+   44.95 →  45.75  One of those young
+   45.73 →  47.17  men is nineteen.
+   47.25 →  48.29  His name is O'Shea
+   48.27 →  49.07  Jackson.
+   49.13 →  50.27  You know him as
+   50.25 →  51.29  Ice Cube.
+   51.29 →  53.05  He is furious.
+   53.13 →  54.05  So he does what
+   54.03 →  55.05  he does best.
+   55.03 →  55.83  He writes.
+   56.14 →  57.32  Now picture Los Angeles
+   57.30 →  58.32  back then.
+   58.38 →  59.66  In 1987,
+   59.66 →  60.92  Police Chief Daryl Gates
+   60.90 →  63.00  launched Operation Hammer,
+   63.12 →  64.42  a massive crackdown on
+   64.40 →  65.06  gangs.
+   65.42 →  66.66  By 1990,
+   66.78 →  67.94  more than fifty thousand
+   67.92 →  68.78  people had been arrested
+   68.76 →  69.78  in those sweeps.
+   70.08 →  70.70  For a lot of
+   70.68 →  71.42  young Black men in
+   71.40 →  72.08  L.A.,
+   72.06 →  73.30  getting stopped wasn't
+   73.28 →  73.96  rare.
+   74.02 →  74.58  It was a normal
+   74.56 →  75.30  day.
+   75.90 →  76.68  Cube puts all of
+   76.66 →  77.54  it on paper.
+   77.79 →  78.53  But here's the crazy
+   78.51 →  79.25  part.
+   79.29 →  80.31  He almost threw it
+   80.29 →  80.93  away.
+   81.51 →  82.49  Cube visits a rapper
+   82.47 →  83.77  friend in Phoenix and
+   83.75 →  84.57  shows him the lyrics.
+   84.55 →  86.25  Then he gets nervous
+   86.23 →  87.63  and tosses the pages
+   87.61 →  88.73  in the trash.
+   88.98 →  89.94  His friend pulls them
+   89.92 →  91.18  right back out.
+   91.40 →  92.30  Back home,
+   92.38 →  93.64  Eazy-E reads them.
+   93.62 →  95.16  And he loves it.
+   95.57 →  95.89  Dr.
+   95.87 →  97.21  Dre is nervous too.
+   97.45 →  98.11  At the time,
+   98.09 →  99.09  he's spending weekends
+   99.07 → 100.55  in jail over traffic
+  100.53 → 101.43  tickets.
+  101.49 → 102.47  The last thing he
+  102.45 → 103.59  wants is more trouble
+  103.57 → 104.61  with the police.
+  104.85 → 105.77  But once that sentence
+  105.75 → 106.69  is over,
+  106.91 → 108.01  Dre is in.
+  108.18 → 109.06  And the song they
+  109.04 → 110.68  build is unlike anything
+  110.66 → 111.48  in rap.
+  111.50 → 112.54  It's a courtroom.
+  112.64 → 113.30  Dr.
+  113.28 → 114.42  Dre is the judge.
+  114.84 → 115.72  And this time,
+  115.70 → 116.60  the police are the
+  116.58 → 117.72  ones on trial.
+  118.05 → 118.81  Ice Cube takes the
+  118.79 → 119.53  stand.
+  119.57 → 120.73  Then MC Ren.
+  120.81 → 121.93  Then Eazy-E.
+  122.03 → 123.09  One by one,
+  123.07 → 124.09  they testify about being
+  124.07 → 124.99  stopped,
+  124.97 → 126.27  searched and pushed around
+  126.25 → 127.73  just for being young
+  127.71 → 128.73  and Black.
+  128.71 → 129.57  In between,
+  129.65 → 130.73  short skits act out
+  130.71 → 131.75  a police stop gone
+  131.73 → 132.45  wrong.
+  132.74 → 133.58  At the end,
+  133.56 → 134.54  the jury reaches its
+  134.52 → 135.22  verdict.
+  135.42 → 136.10  Guilty.
+  136.59 → 137.55  Dre and DJ Yella
+  137.53 → 138.77  produce the beat.
+  139.05 → 139.89  Dre later said the
+  139.87 → 141.15  whole album came together
+  141.13 → 142.69  in about six weeks,
+  142.67 → 144.10  for around twelve thousand
+  144.08 → 144.75  dollars.
+  145.21 → 146.19  And the title?
+  146.27 → 147.15  We can't say it
+  147.13 → 147.91  on here.
+  148.11 → 148.83  Let's just call it
+  148.81 → 149.81  Eff tha Police.
+  149.97 → 150.81  The album is called
+  150.79 → 152.31  Straight Outta Compton.
+  152.71 → 153.83  Most radio won't touch
+  153.81 → 154.43  it.
+  154.43 → 155.61  MTV bans the video
+  155.59 → 156.99  for the title track.
+  157.14 → 158.24  No radio hit.
+  158.22 → 159.74  No big ad campaign.
+  159.94 → 161.18  It doesn't matter.
+  161.28 → 162.62  The album spreads hand
+  162.60 → 163.48  to hand,
+  163.46 → 164.64  tape to tape,
+  164.66 → 165.66  car to car.
+  165.89 → 167.19  And then it reaches
+  167.17 → 168.57  someone who was definitely
+  168.55 → 170.13  not a fan.
+  170.18 → 172.14  In August 1989,
+  172.48 → 173.48  a letter arrives at
+  173.46 → 174.98  the group's record company.
+  175.06 → 176.68  It's from Milt Ahlerich,
+  176.70 → 177.86  an assistant director at
+  177.84 → 178.84  the FBI.
+  179.12 → 180.40  It says that advocating
+  180.38 → 181.74  violence and assault is
+  181.72 → 182.10  wrong,
+  182.08 → 183.74  and that law enforcement
+  183.72 → 185.70  takes exception to it.
+  185.81 → 186.63  It points out that
+  186.61 → 187.71  seventy-eight officers
+  187.69 → 188.69  were killed in the
+  188.67 → 189.45  line of duty in
+  189.43 → 190.49  1988.
+  190.70 → 192.10  The letter never names
+  192.08 → 193.00  the song.
+  193.02 → 194.48  But Ahlerich later confirmed
+  194.46 → 195.94  exactly which one he
+  195.92 → 196.60  meant.
+  196.74 → 197.44  Think about that.
+  197.42 → 198.48  The FBI.
+  198.46 → 200.04  Writing to a rap
+  200.02 → 200.42  group.
+  200.40 → 201.82  About a song.
+  202.04 → 202.70  Their manager,
+  202.68 → 203.40  Jerry Heller,
+  203.38 → 204.28  later claimed it was
+  204.26 → 205.82  one angry official,
+  205.80 → 206.96  not the whole Bureau.
+  207.14 → 207.92  But the message was
+  207.90 → 208.26  clear.
+  208.24 → 209.88  And it spread.
+  210.25 → 211.25  Police in some cities
+  211.23 → 212.91  refuse to work security
+  212.89 → 214.33  at N.W.A shows.
+  214.37 → 215.47  Some venues won't book
+  215.45 → 216.43  them at all.
+  216.49 → 217.17  And the group gets
+  217.15 → 218.13  one rule for the
+  218.11 → 218.77  tour.
+  218.99 → 220.55  Do not play that
+  220.53 → 221.29  song.
+  221.40 → 222.32  Which brings us back
+  222.30 → 223.22  to Detroit.
+  223.57 → 224.71  Joe Louis Arena.
+  224.69 → 226.07  The crowd wants the
+  226.05 → 226.41  song.
+  226.39 → 227.67  The group starts the
+  227.65 → 228.81  first lines.
+  229.35 → 230.87  Police rush the stage.
+  230.85 → 231.63  The show is shut
+  231.61 → 232.33  down.
+  232.47 → 233.55  In the chaos,
+  233.65 → 235.09  loud bangs go off.
+  235.09 → 236.13  The promoter later said
+  236.11 → 237.01  he believed they were
+  236.99 → 238.01  firecrackers.
+  238.23 → 239.05  The group gets out
+  239.03 → 239.87  and makes it back
+  239.85 → 240.85  to their hotel.
+  240.99 → 241.65  But when they come
+  241.63 → 242.79  down to the lobby,
+  242.89 → 244.47  police are waiting.
+  244.51 → 245.45  They're detained.
+  245.51 → 246.73  But never charged.
+  247.47 → 248.41  Sources still disagree
+  248.39 → 249.45  on the exact date
+  249.43 → 250.49  of that night.
+  250.51 → 252.03  But everyone agrees on
+  252.01 → 253.05  what it did.
+  253.07 → 254.57  It made N.W.A the
+  254.55 → 255.93  most talked about group
+  255.91 → 257.09  in America.
+  257.59 → 259.21  Because here's the twist.
+  259.47 → 261.51  All that pressure backfired.
+  261.73 → 262.81  Every warning,
+  262.79 → 263.91  every ban,
+  263.89 → 265.43  every headline was free
+  265.41 → 266.41  promotion.
+  266.63 → 268.25  In July 1989,
+  268.53 → 269.33  Straight Outta Compton
+  269.31 → 270.83  goes platinum.
+  270.97 → 272.95  One million copies.
+  273.11 → 274.41  With almost no radio
+  274.39 → 275.13  play.
+  275.26 → 276.58  It's the first gangsta
+  276.56 → 277.92  rap album ever to
+  277.90 → 278.68  do it.
+  278.86 → 279.96  The song even caused
+  279.94 → 281.64  trouble across the world.
+  281.88 → 282.90  In Australia,
+  283.10 → 284.20  a youth radio station
+  284.18 → 285.94  called Triple J played
+  285.92 → 287.14  it for months.
+  287.48 → 287.68  Reportedly,
+  287.66 → 289.18  the only station on
+  289.16 → 290.50  Earth doing it.
+  290.48 → 291.50  When management banned
+  291.48 → 292.04  it,
+  292.02 → 293.14  the staff went on
+  293.12 → 293.94  strike.
+  294.00 → 295.02  And they played another
+  295.00 → 296.32  N.W.A song,
+  296.30 → 297.56  Express Yourself,
+  298.12 → 299.72  eighty-two times in a
+  299.70 → 300.38  row.
+  300.47 → 302.21  But inside the group,
+  302.21 → 303.55  things are falling apart.
+  303.85 → 304.83  Ice Cube wrote almost
+  304.81 → 305.95  half the lyrics on
+  305.93 → 306.73  the album.
+  306.73 → 307.49  He says he isn't
+  307.47 → 308.23  getting his fair share
+  308.21 → 309.07  of the money.
+  309.39 → 310.69  In late 1989,
+  310.83 → 312.05  he walks away.
+  312.14 → 313.12  The voice that started
+  313.10 → 314.66  it all is gone.
+  314.83 → 315.55  Then,
+  315.87 → 317.39  March 1991.
+  317.93 → 318.97  A man named Rodney
+  318.95 → 320.29  King is beaten by
+  320.27 → 322.03  Los Angeles police officers,
+  322.15 → 323.47  and someone catches it
+  323.45 → 324.53  all on video.
+  324.73 → 326.09  The whole world sees
+  326.07 → 326.80  it.
+  326.78 → 327.92  A year later,
+  327.90 → 329.74  the officers are acquitted,
+  330.02 → 331.78  and Los Angeles explodes
+  331.76 → 333.12  into riots.
+  333.52 → 333.96  And a lot of
+  333.94 → 334.72  people look back at
+  334.70 → 335.54  a song from three
+  335.52 → 337.08  years earlier and say,
+  337.10 → 338.25  they told you.
+  338.23 → 339.41  The song never went
+  339.39 → 340.11  away.
+  340.25 → 341.27  In 2015,
+  341.27 → 342.45  the movie Straight Outta
+  342.43 → 343.53  Compton tells the story
+  343.51 → 344.43  to a whole new
+  344.41 → 345.29  generation.
+  345.57 → 346.69  That same year,
+  346.67 → 347.91  the album goes triple
+  347.89 → 348.75  platinum.
+  349.13 → 350.31  In 2016,
+  350.45 → 352.15  N.W.A is inducted into
+  352.13 → 352.85  the Rock and Roll
+  352.83 → 353.85  Hall of Fame.
+  354.01 → 355.25  That same year,
+  355.33 → 355.95  Straight Outta Compton
+  355.93 → 357.27  becomes the first rap
+  357.25 → 358.29  album in the Grammy
+  358.27 → 359.49  Hall of Fame.
+  359.59 → 361.01  In 2017,
+  361.15 → 362.37  the Library of Congress
+  362.35 → 363.27  adds it to the
+  363.25 → 364.63  National Recording Registry,
+  364.61 → 366.45  to be preserved forever.
+  366.77 → 367.75  In 2020,
+  367.73 → 368.71  during protests across
+  368.69 → 369.27  America,
+  369.25 → 370.65  streams of the song
+  370.63 → 372.08  jump about two hundred
+  372.06 → 373.29  seventy percent in less
+  373.27 → 374.21  than a week.
+  374.41 → 375.61  And Rolling Stone later
+  375.59 → 376.51  ranks it among the
+  376.49 → 377.85  greatest protest songs
+  377.83 → 379.31  of all time.
+  379.69 → 381.11  But remember that letter?
+  381.09 → 382.69  Here's the strangest part.
+  382.85 → 383.93  The FBI letter that
+  383.91 → 384.73  was supposed to shut
+  384.71 → 386.77  them down never disappeared.
+  387.07 → 387.55  Today,
+  387.53 → 388.61  it's on display at
+  388.59 → 389.33  the Rock and Roll
+  389.31 → 390.27  Hall of Fame in
+  390.25 → 391.13  Cleveland.
+  391.27 → 392.33  In the same museum
+  392.31 → 394.11  that honors N.W.A.
+  394.42 → 395.40  The police told them
+  395.38 → 396.04  not to play the
+  396.02 → 396.32  song.
+  396.30 → 398.18  The FBI wrote a
+  398.16 → 399.60  letter to stop it.
+  399.71 → 400.55  And now that letter
+  400.53 → 401.81  sits in a museum,
+  402.03 → 403.07  honoring the very group
+  403.05 → 404.47  it tried to silence.
+  404.98 → 406.34  Stay tuned to gangstashorts
+  406.32 → 407.22  for more Hip Hop
+  407.20 → 408.32  legends' stories!

@@ -85,3 +85,7 @@
 - All times shown to the user in Philippine time (UTC+8). Slots: 1:00 AM and 8:00 AM PHT.
 - Update: times follow the iPhone's current time zone (default PHT); hub schedule auto-converts to the phone's zone.
 - Update: user works on a ship; give relative times ("in X hours") + last known zone; re-detect zone from screenshot clocks or "my time is now ...".
+
+## 2026-11-29 — Story style applied ("apply")
+- Cold open, payoff promise + callback, open loop every ~20 s, mirror ending, fact label cards, red-word punchlines, faster narration; long-form deep stories allowed on request. First: N.W.A "F*** tha Police" (6:48).
+- 2026-11-29: Hub 3 started (https://claude.ai/artifact/U1dp2w6EeepNzEsatuMtob); long videos: 720p hub copy + full 1080p in GitHub backup.
