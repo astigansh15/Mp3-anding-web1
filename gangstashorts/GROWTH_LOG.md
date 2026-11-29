@@ -14,3 +14,4 @@
 
 | 2026-11-28 (FB screenshot) | — | — | — | — | — | FB: 51 followers, 8,263 views/28d, 3 of 6 criteria | Facebook is the strongest platform for views right now |
 | 2026-11-29 00:20 | (no credits) | (no credits) | (no credits) | — | — | — | "Rapper's Delight" live on YouTube, TikTok, Facebook. Stats skipped: vidIQ at 2 credits until Dec 18 |
+| 2026-11-29 05:58 | (no key/credits) | (no key/credits) | 390 | 1.9K (1,882) | 111 | — | Free TikTok check: "Rapper's Delight" 161 views / 1 like in ~6 h; recent videos average ~230 views |
