@@ -13,3 +13,4 @@
 | 2026-11-28 04:35 | 164 | 8 (2 engaged) | 390 | 1.9K | 110 | 0 new subs | On-demand "growth" check; first scheduled post goes live tonight |
 
 | 2026-11-28 (FB screenshot) | — | — | — | — | — | FB: 51 followers, 8,263 views/28d, 3 of 6 criteria | Facebook is the strongest platform for views right now |
+| 2026-11-29 00:20 | (no credits) | (no credits) | (no credits) | — | — | — | "Rapper's Delight" live on YouTube, TikTok, Facebook. Stats skipped: vidIQ at 2 credits until Dec 18 |
