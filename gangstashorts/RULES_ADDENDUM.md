@@ -92,3 +92,4 @@
 
 ## 2026-11-29 — Review before posting, SFX, proper attire
 - User checks every video before it posts. Original SFX (rewind on flashbacks + scene SFX). Correct uniforms (police with gun holsters/badge/radio, FBI jackets, judge robes).
+- 2026-11-29: Albums in true colours (no logos); no text-only screens - every moment has graphics or characters.

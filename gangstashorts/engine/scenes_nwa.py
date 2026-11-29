@@ -130,9 +130,11 @@ def cassette(ctx, x, y, s, t, txt='STRAIGHT OUTTA COMPTON'):
     ctx.translate(x, y)
     ctx.scale(s, s)
     fill_rrect(ctx, -200, -125, 400, 250, 18, '#1b1b1b')
-    fill_rrect(ctx, -170, -100, 340, 120, 8, '#e63946')
-    text(ctx, txt, 0, -70, 20, '#ffffff')
-    text(ctx, 'N.W.A', 0, -36, 34, '#ffffff')
+    # Straight Outta Compton colour scheme: black-and-white cover, white type
+    fill_rrect(ctx, -170, -100, 340, 120, 8, '#f1f1f1')
+    rect(ctx, -170, -100, 340, 40, '#0a0a0a')
+    text(ctx, txt, 0, -80, 18, '#ffffff')
+    text(ctx, 'N.W.A', 0, -36, 34, '#0a0a0a')
     for k in (-1, 1):
         ctx.save()
         ctx.translate(k * 80, 60)

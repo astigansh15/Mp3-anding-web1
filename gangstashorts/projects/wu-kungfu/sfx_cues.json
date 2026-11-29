@@ -1,0 +1,13 @@
+[[0.0, "riser", -24], [3.8, "crowd", -26], [18.5, "impact"], [21.1, "boom", -16], [25.0, "whoosh"], [31.8, "heartbeat"],
+ [36.2, "rewind"], [43.3, "scratch"], [47.1, "scratch"], [59.2, "paper"], [64.6, "tape_stop"],
+ [66.2, "door"], [72.6, "gavel"], [82.8, "ding"],
+ [86.7, "whoosh"], [90.1, "bang", -18], [97.9, "paper"], [110.9, "whoosh"], [125.3, "impact"],
+ [128.8, "impact"], [133.4, "bang", -16], [135.1, "flash", -18], [137.9, "heartbeat"], [146.8, "impact"], [150.4, "boom", -16], [154.2, "ding"],
+ [159.5, "whoosh"], [162.8, "flash", -22], [176.6, "ding"], [181.8, "whoosh"], [185.6, "cash"],
+ [192.8, "whoosh"], [197.7, "cash"], [202.2, "scratch"], [207.2, "bang", -16], [211.5, "beep", -24], [213.6, "cheer"],
+ [217.2, "riser"], [222.2, "impact"], [235.6, "door"], [242.3, "ding"],
+ [247.6, "whoosh"], [253.7, "bang", -18], [257.6, "scratch"], [266.4, "bang", -16], [272.0, "ding"], [283.6, "impact"],
+ [286.2, "whoosh"], [290.4, "ding"], [294.0, "cash"], [298.0, "ding"],
+ [305.7, "whoosh"], [311.7, "flash"], [314.4, "flash"], [317.7, "flash"], [323.3, "impact"], [328.2, "beep", -22],
+ [335.1, "cheer"], [338.4, "crowd", -24],
+ [350.6, "whoosh"], [358.9, "impact"], [360.6, "bang", -16], [362.7, "paper"], [366.5, "whoosh"]]
