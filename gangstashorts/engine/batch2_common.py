@@ -54,3 +54,17 @@ def outro_lines(ctx, t, gold, red):
         ctx.scale(pp, pp)
         text(ctx, s, 0, 0, sz, c, outline='#000000', ow=7, shadow=True)
         ctx.restore()
+
+
+# ---- standard uniforms (rule: proper attire; police always with cap, duty belt + holster, badge, radio)
+def police_uniform(color='#1d3557', tag='POLICE', **kw):
+    return O_(shirt=color, pants=color, shoes='#111', hat=('police', color), tag=tag, collar=True, sleeves='long',
+              acc=('duty_belt', 'badge'), **kw)
+
+
+def fbi_agent(**kw):
+    return O_(shirt='#f1faee', jacket='#1b263b', pants='#2b2d42', shoes='#111', collar=True, acc=('fbi',), tag='FBI', **kw)
+
+
+def judge_robe(tag='JUDGE'):
+    return O_(shirt='#f1faee', jacket='#0b0b0b', pants='#0b0b0b', shoes='#111', tag=tag, collar=True, sleeves='long')

@@ -89,3 +89,6 @@
 ## 2026-11-29 — Story style applied ("apply")
 - Cold open, payoff promise + callback, open loop every ~20 s, mirror ending, fact label cards, red-word punchlines, faster narration; long-form deep stories allowed on request. First: N.W.A "F*** tha Police" (6:48).
 - 2026-11-29: Hub 3 started (https://claude.ai/artifact/U1dp2w6EeepNzEsatuMtob); long videos: 720p hub copy + full 1080p in GitHub backup.
+
+## 2026-11-29 — Review before posting, SFX, proper attire
+- User checks every video before it posts. Original SFX (rewind on flashbacks + scene SFX). Correct uniforms (police with gun holsters/badge/radio, FBI jackets, judge robes).

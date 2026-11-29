@@ -1193,6 +1193,36 @@ def draw_person(ctx, P, O, x, y, h, facing='front', t=0.0, action='stand', expr=
         rect(ctx, tx, ty, tw_, 2.2 * u, '#c1121f')
         text(ctx, tg, tx + tw_ / 2, ty + 4.6 * u, tsz, '#111111')
 
+    # ---------------------------------------------------- uniform accessories
+    _acc = O.get('acc', ())
+    if 'duty_belt' in _acc:
+        bwid = hipw * 2.35
+        by_ = hip_y - 3.2 * u
+        rect(ctx, -bwid / 2 - ow * 0.6, by_ - ow * 0.6, bwid + ow * 1.2, 4.2 * u + ow * 1.2, OUTLINE)
+        rect(ctx, -bwid / 2, by_, bwid, 4.2 * u, '#141414')
+        fill_rrect(ctx, -2.2 * u, by_ + 0.4 * u, 4.4 * u, 3.4 * u, 0.6 * u, '#c9ccd1')
+        gs = -1 if facing == 'l' else 1
+        hx = gs * bwid * 0.42
+        # holster with pistol grip
+        fill_rrect(ctx, hx - 2.6 * u, by_ + 1.5 * u, 5.2 * u, 11 * u, 1.2 * u, '#0d0d0d')
+        fill_rrect(ctx, hx - 1.6 * u, by_ - 3.2 * u, 3.4 * u, 5.4 * u, 0.8 * u, '#2a2a2a')
+        rect(ctx, hx - 2.6 * u, by_ + 3.5 * u, 5.2 * u, 1.0 * u, '#3a3a3a')
+        # radio + cuff pouch on the other side
+        fill_rrect(ctx, -gs * bwid * 0.38 - 2 * u, by_ + 1 * u, 4 * u, 6.5 * u, 0.8 * u, '#1f1f1f')
+        line(ctx, -gs * bwid * 0.38 + 1 * u, by_ + 1 * u, -gs * bwid * 0.38 + 1 * u, by_ - 4 * u, 0.7 * u, '#1f1f1f')
+        fill_rrect(ctx, -gs * bwid * 0.18 - 1.6 * u, by_ + 0.8 * u, 3.2 * u, 3.6 * u, 0.6 * u, '#262626')
+    if 'badge' in _acc and not back:
+        bx_ = shw * 0.68
+        star(ctx, bx_, sh_y + 9 * u, 3.4 * u, 1.8 * u, 7, 0, '#f2c14e')
+        fill_ellipse(ctx, bx_, sh_y + 9 * u, 1.1 * u, 1.1 * u, '#b8860b')
+        # shoulder radio mic
+        fill_rrect(ctx, -bx_ * 0.9 - 1.2 * u, sh_y + 1.5 * u, 2.4 * u, 3.6 * u, 0.6 * u, '#1a1a1a')
+    if 'fbi' in _acc:
+        if back:
+            text(ctx, 'FBI', 0, sh_y + 16 * u, 9 * u, '#ffd60a')
+        else:
+            text(ctx, 'FBI', shw * 0.4, sh_y + 9 * u, 3.6 * u, '#ffd60a')
+
     # ---------------------------------------------------- head
     hood_up = O.get('hood_up') and not O['shirtless']
     if hood_up:
@@ -1422,6 +1452,22 @@ def draw_head(ctx, P, O, cx, cy, rx, ry, facing, t, expr, phase, gaze, talk):
                 line(ctx, xx, cy - ry * 0.55, xx, cy - ry * 0.26, max(0.4, rx * 0.02), shade(hcol, 0.6), 0.6)
                 line(ctx, xx, cy - ry * 0.6, xx + rx * 0.05 * (1 if xx > cx else -1), cy - ry * 1.2, max(0.4, rx * 0.02), shade(hcol, 1.2), 0.35)
             ctx.restore()
+        elif kind == 'police':
+            # peaked police cap: crown, band, badge, black visor
+            ctx.move_to(cx - rx * 1.05, cy - ry * 0.55)
+            ctx.curve_to(cx - rx * 1.35, cy - ry * 1.55, cx + rx * 1.35, cy - ry * 1.55, cx + rx * 1.05, cy - ry * 0.55)
+            ctx.close_path()
+            col(ctx, OUTLINE)
+            ctx.set_line_width(max(1.0, rx * 0.06))
+            ctx.stroke_preserve()
+            col(ctx, hcol)
+            ctx.fill()
+            fill_rrect(ctx, cx - rx * 1.07, cy - ry * 0.78, rx * 2.14, ry * 0.26, ry * 0.06, '#0d0d0d')
+            if not back:
+                star(ctx, cx + fo * rx * 0.5, cy - ry * 1.02, rx * 0.2, rx * 0.11, 7, 0, '#f2c14e')
+                ellipse(ctx, cx + fo * rx * 0.9, cy - ry * 0.52, rx * (1.0 if fo == 0 else 0.85), ry * 0.13)
+                col(ctx, '#0a0a0a')
+                ctx.fill()
         elif kind == 'cap':
             ctx.move_to(cx - rx * 1.02, cy - ry * 0.4)
             ctx.curve_to(cx - rx * 1.02, cy - ry * 1.35, cx + rx * 1.02, cy - ry * 1.35, cx + rx * 1.02, cy - ry * 0.4)

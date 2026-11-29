@@ -17,3 +17,9 @@ YouTube uploads (private until their slot, then public automatically):
 
 Music decision (28 Nov 2026): option A — the original beat baked into every video on all three platforms, fully automatic.
 TikTok trending sounds can't be added by posting tools; send a single video to the TikTok inbox only if asked.
+
+## Production queue (long-form, user reviews each before posting) - 2026-11-29
+1. Eminem + Boo-Yaa T.R.I.B.E. / Samoan brothers protection story (2003) - in production
+2. Every 50 Cent beef
+3. Drake vs Kendrick beef
+4. How Wu-Tang Clan fused Shaolin kung fu with rap

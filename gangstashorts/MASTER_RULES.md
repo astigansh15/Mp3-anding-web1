@@ -151,3 +151,8 @@ Done: #1 first rap record, #10 Eminem saved Rihanna. Remaining: #2 Kool Herc inv
 
 - Hub 3 (from the N.W.A full story on): https://claude.ai/artifact/U1dp2w6EeepNzEsatuMtob . Hub files are capped at 15 MB each, so long videos go on the hub as a 720x1280 copy (FINAL two-pass ~210 kbps, slides crf 30); the full 1080x1920 FINAL is kept in the GitHub backup (gangstashorts/videos/).
 - Free stats fallback (no vidIQ credits): TikTok followers/likes/videos from the public profile page (curl www.tiktok.com/@gangstashorts, read followerCount/heartCount/videoCount) and per-video views with yt-dlp -j on the video URL. YouTube needs the free Data API key (Network secret for www.googleapis.com, header X-Goog-Api-Key) or vidIQ credits. Facebook: ask the user for a screenshot.
+
+## Review + sound effects + proper attire (user, 2026-11-29) - applies immediately
+- **Review before posting:** finish every video and send it to the user to check (preview copy in chat + hub link). Schedule/post only after the user OKs it. (This replaces "post without asking" for new videos.)
+- **Sound effects:** add original, synthesized SFX (no copyright): a **rewind** sound whenever the story jumps back in time (flashback/back story), plus effects that fit the scene: police siren, crowd cheer, camera flash, record scratch, whoosh on scene changes, gavel knock, phone ring, shotgun-style boom for "Boo-Yaa", typewriter, cash register, etc. SFX sit under the voice (never cover words) and the master stays at -14 LUFS.
+- **Proper uniforms and attire:** police in full uniform with duty belt, **gun holster**, badge, radio and police cap; FBI agents in FBI jackets; judges in robes; soldiers, doctors, security, etc. in their correct outfits. No real logos; generic but accurate.
